@@ -45,6 +45,7 @@ Rudi's rule (24 Nov 2026): ONE post every day on the Jax Tech Facebook Page and 
 - No politics, no knocking competitors by name, no fear-mongering.
 
 ## Lessons log (newest first)
+- 2026-11-29: render.py does not unescape HTML entities in stat 'big' ("&lt;" printed literally), and a 3-line big number pushes the body into the footer. Keep stat 'big' to ~7 characters (e.g. "87 kbps") and use plain text. Cisco: G.711 call ~87 kbps each way (used for the clear-voice quiz).
 - 2026-11-29 (analytics): IG Reels now beat IG carousels every day (reach 5/5/7 vs 2/2/1, 26-28 Nov); the 28 Nov festive Reel reached 7, the best IG post yet. On FB the 10:30 carousel always beats the 16:15 Reel (4 vs 1 on 28 Nov). Keep carousel-first on FB, Reel-first on IG, and put the stronger hook on the IG Reel.
 - 2026-11-29 (analytics): Saturday 28 Nov FB page reach fell to 6 (vs 14-20 on weekdays) and the festive posts reached 4 and 1 vs 21 for the Telkom copper carousel. Weekend posts get little organic reach for this B2B page: keep weekend posts light and save the strongest urgency hook (deadline/local news) for Monday 10:30. Still 0 reactions/comments on all 19 posts this week.
 - 2026-11-28: Used the December shutdown as a calendar/urgency hook for the weekend post (call routing over the holidays: cellphone app, holiday greeting, voicemail-to-email, ring groups). Public holidays checked: 16 Dec (Wed), 25 Dec (Fri), 26 Dec (Sat), 1 Jan (Fri). Good seasonal angle to repeat in early Dec with a 'set it before you close' CTA.
