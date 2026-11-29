@@ -11,3 +11,7 @@ date,platform,followers,follower_change,reach,impressions_or_views,engagements,p
 2026-11-27,instagram,57,,6,32,0,,0,,"follower_change n/a (<100 followers); profile_links_taps used for website_clicks; BF carousel reach 2/views 12, BF Reel reach 4/views 5; 7d views 37 vs 0"
 2026-11-27,google_business,,,,0,,,0,0,"views=impressions; 0 directions; 0 reviews all-time; 25-27 Nov all 0 (likely GBP lag); 7d impressions 10 vs 17 prev 7d"
 2026-11-27,tiktok,,,,,,,,,"not connected in Windsor"
+2026-11-28,facebook,166,0,6,,0,0,,,"reach=page_total_media_view_unique; page impressions fields null from API; 2 posts: festive carousel 4 viewers/7 imp, festive Reel 1/1; 7d reach 75 vs 11 prev 7d"
+2026-11-28,instagram,57,,8,12,0,,0,,"follower_change n/a (<100 followers); profile_links_taps used for website_clicks; festive Reel reach 7/views 8 (best IG post yet), festive carousel reach 1/views 2; 7d views 49 vs 0; 26 Nov revised to reach 4"
+2026-11-28,google_business,,,,0,,,0,0,"views=impressions; 0 directions; 0 reviews all-time; 26-28 Nov all 0 (likely GBP lag); 7d impressions 11 vs 17 prev 7d"
+2026-11-28,tiktok,,,,,,,,,"not connected in Windsor"
