@@ -1,0 +1,15 @@
+{
+ "date": "2026-11-29",
+ "pillar": "Weekend quiz: clearer calls",
+ "slides": [
+  {"type": "cover", "kicker": "SUNDAY QUIZ", "title": "Choppy call? <em>Guess the culprit.</em>", "sub": "It's usually not what people think.", "photo": "woman-laptop-call"},
+  {"type": "stat", "big": "87 kbps", "title": "is all one clear call needs", "body": "Each way, for a standard-quality call (Cisco). So it's rarely your speed. It's a shaky connection."},
+  {"type": "point", "n": 1, "title": "Wi-Fi <em>two walls away</em>", "body": "Weak Wi-Fi drops bits of your voice. Plug your desk phone or laptop into the router with a cable, or move closer."},
+  {"type": "point", "n": 2, "title": "Someone's <em>uploading</em>", "body": "Big cloud backups and video uploads crowd out your call. Schedule them for after hours."},
+  {"type": "point", "n": 3, "title": "The <em>laptop mic</em>", "body": "Built-in mics pick up the whole room and echo. A basic headset makes you sound crystal clear."},
+  {"type": "point", "n": 4, "title": "A tired <em>router</em>", "body": "Restart it now and then, and keep it out of a cupboard. Old routers struggle when the whole office is online."},
+  {"type": "cta", "title": "Want crystal-clear calls?", "body": "Tell us how many people answer phones and we'll show you what it costs: R59 per extension, no contract."}
+ ],
+ "caption": "Choppy call? Guess the culprit. 🕵️📞\n\nMost people blame their internet speed. But one clear voice call needs less than 100 kbps each way: about 87 kbps for a standard-quality call, according to Cisco. When a call breaks up, it's usually one of these:\n\n1️⃣ Wi-Fi two walls away: plug in with a cable or move closer to the router\n2️⃣ Someone uploading big files or cloud backups: schedule them for after hours\n3️⃣ The laptop mic: a basic headset sounds far clearer\n4️⃣ A tired router: restart it now and then and keep it out of the cupboard\n\nFix those and VoIP calls sound crystal clear, which is exactly how ours sound every day.\n\nSunday quiz 👇\nWhat do you usually blame for a bad call: the Wi-Fi or the other person's phone?\n\n🌐 Need business internet too? Fibre & LTE for your office: send us your address and we'll check what reaches your building.\n\n📲 Free bill check: WhatsApp us or call 021 002 5637\n🌐 jaxtech.co.za",
+ "hashtags": ["#BusinessVoIP", "#CapeTownBusiness", "#ClearCalls", "#OfficeTips", "#JaxTech"]
+}
