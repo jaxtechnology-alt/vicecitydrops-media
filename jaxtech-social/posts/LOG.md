@@ -13,3 +13,4 @@
 | 2026-11-28 reel | Festive season call routing | Locking up for the holidays? Don't lock out your callers. | 114173681294938_1142601451859447 | 18118216862195735 |
 | 2026-11-29 | Weekend quiz: clearer calls | Choppy call? Guess the culprit. | scheduled 12:30 SAST, photo id 1143324128453846 | 17946062301392987 |
 | 2026-11-29 reel | Clear calls: choppy-call culprits | Calls breaking up? Don't upgrade your internet just yet. | 114173681294938_1143655101754082 | 17973748535961028 |
+| 2026-11-30 | Landline to VoIP: keep your number | Copper's going. Your number stays. | scheduled 12:30 SAST, photo id 1144363918349867 | 18133270511482355 |

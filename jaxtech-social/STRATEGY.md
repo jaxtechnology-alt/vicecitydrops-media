@@ -45,6 +45,7 @@ Rudi's rule (24 Nov 2026): ONE post every day on the Jax Tech Facebook Page and 
 - No politics, no knocking competitors by name, no fear-mongering.
 
 ## Lessons log (newest first)
+- 2026-11-30: Fresh Telkom copper search only turned up 2022 TechCentral figures (CEO: exit copper within 18-24 months; 882k copper lines Sep 2022). Used the CEO estimate as a dated stat ('In 2022... that window has passed') rather than citing old line counts as current. No formal switch-off date found.
 - 2026-11-30 (analytics): Weekend FB page reach stayed low (Sat 6, Sun 8 vs 14-20 weekdays). Sunday's choppy-call quiz carousel reached 6 on FB, beating Saturday's festive carousel (5); FB weekend Reels reached only 2 both days. Quiz/'guess the culprit' framing works better than seasonal tips on weekends; on FB the 16:15 Reel adds little, so put effort into the 10:30 carousel.
 - 2026-11-30 (analytics): Still 0 reactions/comments/shares on all 12 FB posts and 11 IG posts in the last 7 days; IG 29 Nov posts showed reach 0 the next morning. Monday 30 Nov: use the strongest deadline/local-news hook (Telkom copper switch-off style, best post so far at reach 21) for the 10:30 carousel and make the IG Reel the lead on IG.
 - 2026-11-29 (reel): Reel built and both platforms published first try; reel.py still ~23.2 s with end card at ~22 s. Reel caption reused the lunch stat (87 kbps, Cisco) with a new 'don't upgrade your internet yet' hook and a spelled-out either/or question (Wi-Fi or cable).
