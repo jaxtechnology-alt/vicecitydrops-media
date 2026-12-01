@@ -15,3 +15,4 @@
 | 2026-11-29 reel | Clear calls: choppy-call culprits | Calls breaking up? Don't upgrade your internet just yet. | 114173681294938_1143655101754082 | 17973748535961028 |
 | 2026-11-30 | Landline to VoIP: keep your number | Copper's going. Your number stays. | scheduled 12:30 SAST, photo id 1144363918349867 | 18133270511482355 |
 | 2026-11-30 reel | Landline to VoIP: keep your number | Leaving the copper landline behind? Your clients won't even notice. | 114173681294938_1144691104983815 | 17999190620841252 |
+| 2026-12-01 | Never miss a call | Out for lunch? Your phone isn't. | scheduled 12:30 SAST, photo id 1145424374910488 | 18102012407663035 |
