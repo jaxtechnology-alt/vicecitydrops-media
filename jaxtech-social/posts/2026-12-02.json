@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-02",
+ "pillar": "Myth vs fact",
+ "slides": [
+  {"type": "cover", "kicker": "MYTH VS FACT", "title": "Landlines sound better? <em>Myth.</em>", "sub": "Why a good VoIP call can sound clearer than copper.", "photo": "photo-man-call"},
+  {"type": "stat", "big": "2x", "title": "the sound range of an old landline", "body": "A copper line carries 300 to 3,400 Hz. HD voice (ITU G.722) carries 50 to 7,000 Hz between VoIP phones and apps."},
+  {"type": "point", "n": 1, "title": "Bad VoIP is <em>a setup problem</em>", "body": "Robotic or choppy calls come from shaky Wi-Fi, an overloaded connection or cheap routing. Not from VoIP itself."},
+  {"type": "point", "n": 2, "title": "Clear voice is <em>our standard</em>", "body": "We set up every line for crystal-clear calls, on desk phones and on our cellphone app."},
+  {"type": "point", "n": 3, "title": "Better sound, <em>lower bill</em>", "body": "R59 per extension a month, calls 33c a minute billed per second. No contract."},
+  {"type": "cta", "title": "Hear the difference?", "body": "Send us a photo of your latest phone bill and we'll show you what you'd pay on VoIP. Free, no obligation."}
+ ],
+ "caption": "\"Landlines sound better than VoIP.\" Myth. 🎧\n\nAn old copper line only carries sound from 300 to 3,400 Hz. HD voice on VoIP (the ITU G.722 standard) carries 50 to 7,000 Hz between VoIP phones and apps, more than double the range. That's why voices sound fuller and \"s\" and \"f\" stop getting mixed up.\n\nSo why do some VoIP calls sound robotic? Shaky Wi-Fi, an overloaded connection or cheap call routing. It's the setup, not the technology.\n\n✅ We set up every line for crystal-clear calls, on desk phones and on our cellphone app\n✅ R59 per extension a month, R27 per app user, calls 33c a minute billed per second\n✅ No contract\n\nSwipe through, then tell us 👇\nWhich sounds clearer to you right now: your office line or your cellphone?\n\n🌐 Need business internet too? Fibre & LTE for your office: send us your address and we'll check what reaches your building.\n\n📲 Free bill check: WhatsApp us or call 021 002 5637\n🌐 jaxtech.co.za",
+ "hashtags": ["#BusinessVoIP", "#CapeTownBusiness", "#ClearCalls", "#MythVsFact", "#JaxTech"]
+}
