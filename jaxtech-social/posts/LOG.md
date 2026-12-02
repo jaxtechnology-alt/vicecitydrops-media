@@ -18,3 +18,4 @@
 | 2026-12-01 | Never miss a call | Out for lunch? Your phone isn't. | scheduled 12:30 SAST, photo id 1145424374910488 | 18102012407663035 |
 | 2026-12-01 reel | Never miss a call | Empty desk, ringing phone? That call can still land in your hand. | 114173681294938_1145764658209793 | 17999677578052102 |
 | 2026-12-02 | Myth vs fact | "Landlines sound better than VoIP." Myth. | scheduled 12:30 SAST, photo id 1146474768138782 | 18094022663306682 |
+| 2026-12-02 reel | Myth vs fact | Still think the old landline sounds better? Listen again. | 114173681294938_1146819768104282 | 18119947937178451 |
