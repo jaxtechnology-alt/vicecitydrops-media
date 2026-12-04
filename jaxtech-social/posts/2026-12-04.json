@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-04",
+ "pillar": "Myth vs fact: you need new phones",
+ "slides": [
+  {"type": "cover", "kicker": "MYTH VS FACT", "title": "Need new phones? <em>Myth.</em>", "sub": "Switching to VoIP can start with the phone already in your pocket.", "photo": "photo-man-call"},
+  {"type": "stat", "big": "99.5%", "title": "of South Africans have 4G/LTE coverage", "body": "ICASA, State of the ICT Sector Report 2026 (figures to Sept 2025). Our app turns that signal into your office line."},
+  {"type": "point", "n": 1, "title": "Your cellphone <em>is the desk phone</em>", "body": "Install our app and make and take calls on your office number, wherever you are. R27 per app user a month."},
+  {"type": "point", "n": 2, "title": "Like your desk phones? <em>Ask first.</em>", "body": "Before you buy anything, tell us what's on your desks now. We'll check what you can keep."},
+  {"type": "point", "n": 3, "title": "Clear voice, <em>not robotic</em>", "body": "Set up right, calls sound crystal clear on decent Wi-Fi or a good 4G signal."},
+  {"type": "point", "n": 4, "title": "Pay for <em>what you use</em>", "body": "Calls 33c a minute billed per second, R59 per extension a month, and no contract."},
+  {"type": "cta", "title": "Thinking of switching?", "body": "WhatsApp us what phones you use now and we'll tell you what you can keep. Free bill check too."}
+ ],
+ "caption": "Switching to VoIP means buying new phones? Myth. 📱\n\nFact: 99.5% of South Africans live under 4G/LTE coverage (source: ICASA, State of the ICT Sector Report 2026). The phone in your pocket can already be your office line.\n\n✅ Install our app and answer your office number on your cellphone, R27 per app user a month\n✅ Like your desk phones? Tell us what you have before you buy anything, and we'll check what you can keep\n✅ Set up right, calls sound crystal clear on decent Wi-Fi or a good 4G signal\n✅ Calls 33c a minute billed per second, R59 per extension a month, no contract\n\nSwipe through, then tell us 👇\nDesk phone or cellphone: which one do you answer most at work?\n\n🌐 Need business internet too? Fibre & LTE for your office: send us your address and we'll check what reaches your building.\n\n📲 Free bill check: WhatsApp us or call 021 002 5637\n🌐 jaxtech.co.za",
+ "hashtags": ["#BusinessVoIP", "#MythVsFact", "#CapeTownBusiness", "#WorkFromAnywhere", "#JaxTech"]
+}
