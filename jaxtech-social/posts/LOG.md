@@ -22,3 +22,4 @@
 | 2026-12-03 | Quick wins & how-to: December close-down checklist | Before you close: 4 phone settings | scheduled 12:30 SAST, photo id 1147555188030740 | 18587000260077914 |
 | 2026-12-03 reel | Quick wins & how-to: December close-down checklist | Office shut from 16 December? Your clients will still call. | 114173681294938_1147872827998976 | 18037605581902587 |
 | 2026-12-04 | Myth vs fact: you need new phones | Need new phones? Myth. | scheduled 12:30 SAST, photo id 1148604134592512 | 18137953963780730 |
+| 2026-12-04 reel | Myth vs fact: you need new phones | Holding off on VoIP because of the cost of new phones? Check your pocket first. | 114173681294938_1148942394558686 | 18032645240921081 |
