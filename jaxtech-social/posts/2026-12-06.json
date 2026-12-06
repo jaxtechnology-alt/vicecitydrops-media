@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-06",
+ "pillar": "Weekend checklist: clear voice quality",
+ "slides": [
+  {"type": "cover", "kicker": "SUNDAY CHECKLIST", "title": "\"Sorry, say again?\" <em>Fix it.</em>", "sub": "4 quick habits so every client hears you crystal clear.", "photo": "woman-call-desk"},
+  {"type": "stat", "big": "150 ms", "title": "the delay limit for natural talk", "body": "ITU-T G.114: keep one-way delay under about 150 ms and a call feels like a normal conversation."},
+  {"type": "point", "n": 1, "title": "Headset over <em>speakerphone</em>", "body": "A speakerphone picks up the whole room: echo, keyboards, the kettle. A headset sends just your voice."},
+  {"type": "point", "n": 2, "title": "Plug in, <em>don't roam</em>", "body": "Desk phone on a network cable, or stay close to the Wi-Fi router when you use the app."},
+  {"type": "point", "n": 3, "title": "Pause the <em>big downloads</em>", "body": "Backups, updates and video streams on the same line can make calls choppy. Schedule them after hours."},
+  {"type": "point", "n": 4, "title": "Mute when <em>you're not talking</em>", "body": "On group calls, one open mic in a busy office drowns everyone else out."},
+  {"type": "cta", "title": "Want calls that sound this clear?", "body": "WhatsApp us for a free bill check. R59 per extension, 33c/min billed per second, no contract."}
+ ],
+ "caption": "\"Sorry, can you say that again?\" If clients keep asking, try this. 🎧📞\n\nGood VoIP should sound crystal clear. The international standard for phone calls (ITU-T G.114) says keep one-way delay under about 150 milliseconds and a call feels like a normal face-to-face chat. Most of what makes a call sound bad happens in your office, so here's a quick Sunday checklist:\n\n1️⃣ Use a headset, not the speakerphone: it sends your voice, not the room's echo and keyboard noise\n2️⃣ Plug the desk phone into a network cable, or stay near the Wi-Fi router when you use the app\n3️⃣ Schedule big backups, updates and video streams for after hours\n4️⃣ Mute on group calls when you're not talking\n\nOur calls: R59 per extension a month, R27 per app user, 33c a minute billed per second, no contract.\n\nSunday question 👇\nHow do you take most work calls? Reply 🎧 for headset or 🔊 for speakerphone.\n\n🌐 Need business internet too? Fibre & LTE for your office: send us your address and we'll check what reaches your building.\n\n📲 Free bill check: WhatsApp us or call 021 002 5637\n🌐 jaxtech.co.za",
+ "hashtags": ["#BusinessVoIP", "#CapeTownBusiness", "#ClearCalls", "#OfficeTips", "#JaxTech"]
+}
