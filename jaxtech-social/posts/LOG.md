@@ -26,3 +26,4 @@
 | 2026-12-05 | Weekend checklist: resilience | Power trips. Calls don't. | scheduled 12:30 SAST, photo id 1149718247814434 | 18181379209443981 |
 | 2026-12-05 reel | Weekend checklist: resilience | Lights out at the office? Your clients shouldn't hear silence. | 114173681294938_1150062924446633 | 18361057822168812 |
 | 2026-12-06 | Weekend checklist: clear voice quality | "Sorry, say again?" Fix it. | scheduled 12:30 SAST, photo id 1150843841035208 | 18141677476632851 |
+| 2026-12-06 reel | Weekend checklist: clear voice quality | Your clients shouldn't have to press the phone to their ear to hear you. | 114173681294938_1151206157665643 | 18135554128766741 |
