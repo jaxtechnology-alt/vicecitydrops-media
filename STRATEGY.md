@@ -1,43 +1,47 @@
 # Vice City Drops — current strategy (updated by the weekly review; daily runs follow it)
 
-Last updated: Sun 29 Nov 2026 (weekly review #3)
+Last updated: Sun 6 Dec 2026 (weekly review #4)
 
-## What to make now (week 30 Nov - 6 Dec, launch +11 to +17)
-- #1 PRIORITY: POST EVERY DAY. 26-29 Nov had ZERO Shorts on every network (daily task fired but made nothing). Nothing else matters if we don't post.
-  The daily run must commit each Short to videos/YYYY-MM-DD_<slug>.mp4 (a free watchdog GitHub Action is proposed to Rudi).
-- ANCHOR FORMAT = "Real or GTA 6?" / real life vs Leonida. Best post 2 weeks running: TikTok "Real life or GTA 6? 3/3" 170 views (top this week),
-  IG "1 week of GTA 6 and real life looks like Leonida" 153 plays, 65% watched. SA version: Cape Town or GTA 6? (Camps Bay, Chapman's Peak, waterfront).
-- LENGTH: 13-16 s for POV/comparison/news (IG: 11-12 s reels kept 45-96% watched; 18-20 s reels only 19-40%, skip rate 64-68%).
-  One ~20 s gameplay/action montage per day max. Text readability rules below still apply (fewer, longer-held cards).
-- NEWS = secrets & Easter eggs + "what's missing" debates (fresh, every outlet covers them): PS2 Vice City portal (VGC 23 Nov), tower egg cutscene,
-  Marbelle Hotel horror egg (no safe code), no mission replay (Engadget/BGR), darts cut (VGC). Big-number stat hooks flopped (39M players: 27% watched).
-- RUDI 24 Nov (keep): every Short ends with a 1.5-2 s "FOLLOW for daily GTA 6 drops" card + comment question; caption format = hook+emoji / either-or
-  question 👇 / 👉 Follow for daily GTA 6 drops! / 4-5 hashtags / one credit line. Cards >= 0.4 s/word + 0.6 s (min 1.8 s), max ~8 words.
-  Music: credited NCS first (music/ncs_*.mp3), Mixkit synthwave/hip-hop backup, no polka. Gameplay = official trailer safe windows (tools/README.md 2/2b).
-- People + joke over facts. SA twist where natural (Ma, dad, taxi, braai, load-shedding). Never re-upload other creators' clips or leaks:
-  YouTube cut reach for unoriginal/re-uploaded Shorts (Oct 2026) — our own edits + text + SA angle are the originality.
-- Rumours stay out: GTA 6 Online date, PC date, PC "repacks"/ports. No guns, no spoilers.
+## What to make now (week 7-13 Dec, launch +18 to +24)
+- #1 PRIORITY: SHIP 3 SHORTS BEFORE ANYTHING ELSE. Last GTA Short went out 25 Nov — 29 Nov-6 Dec had ZERO posts on every network
+  (vidIQ post list, Metricool, yt-uploads/done.json, videos/ all agree). Order of work each run: render 3 -> commit -> schedule all 4 networks
+  -> verify. Only THEN comments, analytics, footage rotation. Max ~15 min research; if ideas/LATEST.md is dated today, use its PICKs as-is.
+- SIMPLE IS FINE: a Short = 4-6 text cards over 2-4 safe trailer/Pixabay shots + music + FOLLOW card. No new footage imports this week.
+  If a render fails twice, ship a simpler version (cards over one clip) rather than nothing.
+- GAME AWARDS WEEK: TGA Thu 10 Dec 19:30 ET = ~02:30 SAST Fri 11 Dec; GTA VI has 8 noms incl. GOTY; live GTA music performance (Keighley).
+  Justice's official GTA VI score out Fri 11 Dec. Plan: Wed/Thu "staying up till 2:30am?" SA countdown; Fri 12:00 = results Short
+  (only after checking winners); Fri 16:00 = score-is-out Short. Never claim a win before it's announced.
+- FORMATS (in order): (1) relationship/people POV — launch-week top TikToks from <6k-follower accounts were "your man is on a date with Lucia"
+  (15.9M), Lucia selfies, couples (TikFuel 21 Nov); (2) "Cape Town or GTA 6?" quiz — our best post 3 weeks running (TT "Real or GTA 6 3/3" 177 views);
+  (3) Rockstar-confirmed facts WITH a joke/person: 33,000+ NPCs, 1,000+ enterable buildings, 100+ bars (Rob Nelson via Washington Post);
+  prone was planned then cut (Rockstar staff); (4) "players say" tips (outfit change drops wanted level) — always say "players say".
+- LENGTH: 15-18 s (Rudi's ~20 s rule, but our 11-12 s IG reels held 45-96% vs 19-40% at 18-20 s). Payoff by second 2. Ends with FOLLOW card.
+- Keep RUDI 24 Nov rules: FOLLOW end card + caption format (hook+emoji / question 👇 / 👉 Follow / 4-5 hashtags / credit), card timing
+  >= 0.4 s/word + 0.6 s, NCS/Mixkit music with credit, official-trailer safe windows only (tools/README.md 2/2b), SA twist where natural.
+- Out: leaks/rumours ($39.99 Online price, Liberty City DLC, 3rd protagonist files, PC ports), guns, spoilers, other creators' clips.
 
 ## Posting
 - RUDI'S RULE (21 Nov, until he says stop): 3 Shorts EVERY day on ALL networks (YouTube, Instagram, Facebook, TikTok)
   at 12:00, 16:00, 19:00 SAST. Weekly review may change topics/times but not drop below 3/day. Never swap a Short for a text post.
-- YouTube: yt-uploads Action with publishAt per slot (25 Nov all 3 went live at once at 08:31 via vidIQ — don't bunch). FB/IG/TikTok: vidIQ social
-  posting with publishAt per slot. Metricool free plan (20 posts/month) resets 1 Dec — use only as a backup.
-- After scheduling, check vidiq_social_post_list + yt-uploads/done.json: 3 per network today, fix gaps the same run.
+- YouTube: yt-uploads Action with publishAt per slot (don't bunch). FB/IG/TikTok: vidIQ social posting with publishAt per slot.
+  Metricool (free, 20/month, reset 1 Dec, 0 used this month) = backup if vidIQ posting fails.
+- Behind on a day? Schedule what you have now; a late Short beats a missing one. Then check vidiq_social_post_list + done.json: 3 per network.
 
 ## Stop doing
-- 20 s trailer-only montages and stat/number hooks without a person or a question (chaos montage IG 19% watched; 39M 27%).
-- Runs that end without a committed video. Bunching all 3 YouTube uploads at the same minute.
+- Runs that research/plan and end with no video. Footage imports or analytics before today's 3 are scheduled.
+- Stat-only hooks with no person or question (39M-players Short: TT 125 views, IG 27% watched). Trailer-only montages over 18 s.
 
-## Targets (week to 6 Dec)
-- 21 Shorts per network, zero gap days (this week: 2 of 7 days posted).
-- YouTube +10 subs (5 -> 15), 5,000 views. TikTok 1,500 views, +5 followers. IG 1,500 reel plays. FB 3,000 reel views.
-- YPP: 5 / 1,000 subs, ~10k Shorts views in 14 days of 10M/90 days. Path = consistency first; 1,000 subs is months away at this rate.
+## Targets (week to 13 Dec)
+- 21 Shorts per network, zero gap days (last 2 weeks: 2 of 14 days posted).
+- YouTube 1,000 views, +3 subs (5 -> 8). TikTok 1,000 views, +3 followers (26). FB 1,000 reel views. IG: read via vidIQ when credits return 14 Dec.
+- YPP: 5 / 1,000 subs; Shorts views far below 10M/90 days. Honest path = 21 posts/week for 4 straight weeks first, then judge formats.
 
 ## Lessons log (newest first)
-- 29 Nov: week 3. Posted only 24-25 Nov (YT 3-7/day, FB 3-6, IG 3-4, TT 3); 23 and 26-29 Nov = 0 everywhere. YT 4,096 views (23-25 Nov reported) vs 6,281;
-  subs 5 flat. TikTok 789 views/6 videos vs 1,805/8. FB reel views 1,814 vs 2,075, followers 4. IG reach ~710 vs ~772, 860 plays on 7 reels, IG API shows 1 follower.
-  Best: TT "Real or GTA 6 3/3" 170, IG "real life looks like Leonida" 153 (65% watched). Worst: "Ma lets you play" IG 69 / TT 102 (20 s, 19% watched).
-  Short (11-12 s) reels hold viewers far better than 20 s. Windsor's IG link for vicecitydropsza (rudster000) needs re-sign-in. Proposed a free posting-watchdog Action (needs OK).
+- 6 Dec: week 4. ZERO Shorts 29 Nov-6 Dec on all 4 networks (daily task fires 08:13 but no run is recorded and nothing commits; ideas task
+  runs fine). YT 185 views 29 Nov-3 Dec (4-5 Dec not reported yet) vs 4,901 22-28 Nov; subs 5 flat. FB page media views 57 vs 2,216; followers 4.
+  TikTok followers 26 flat, 0 posts. IG: Metricool has no IG data, Windsor still only sees jaxtech.co.za, vidIQ 0 credits -> unread.
+  Lifetime TikTok: Real or GTA 6 3/3 177 > queer-rep 130 = chaos 127 > 39M 125 > Ma lets you play 102. Without posting, reach dies within ~3 days.
+- 29 Nov: week 3. Posted only 24-25 Nov. YT 4,096 vs 6,281; TikTok 789 vs 1,805. Best: TT "Real or GTA 6 3/3", IG "real life looks like Leonida"
+  (65% watched). Worst: "Ma lets you play" (20 s, 19% watched). 11-12 s reels hold far better than 20 s.
 - 22 Nov: week 2. YT 6,278 views, subs 1->5. IG reach 881. FB reel views 2,402. TikTok 3,275 views. Launch days 19-20 got 0 Shorts on YT/FB/TikTok.
 - 15 Nov: week 1. Countdown/POV reels ~115 IG reach; promo-style post flopped.

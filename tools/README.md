@@ -101,3 +101,11 @@ Pick the track by mood, don't reuse the same track on consecutive Shorts:
 - Trending sounds (e.g. "Suzuki") can't be added through Metricool or legally ripped: use our own track; note in the report
   that Rudi may swap the TikTok/IG sound by hand in-app if he wants the trend.
 Mix music at about -14 dB under nothing (no voiceover), fade in 0.3 s and out 0.5 s.
+
+## 10. Automation notes (weekly review 6 Dec 2026)
+- Biggest gap: the daily content task fires but produced no Short 26 Nov-6 Dec. Free fix proposed again: a GitHub Action watchdog
+  (cron ~13:00 SAST) that checks videos/<today>_*.mp4 + yt-uploads/done.json and opens a GitHub issue (emails Rudi) when today has < 3.
+  Needs Rudi's OK because it emails him daily on misses. Also free: a one-command renderer (scripts/quick_short.py, JSON of cards + clip
+  windows + track -> mp4) so a run can't stall on hand-built ffmpeg chains; build it in a run that has spare time AFTER posting.
+- Still manual/blocked: IG analytics + IG comment replies (Windsor sees only jaxtech.co.za — Rudi must add @vicecitydropsza at
+  https://onboard.windsor.ai?datasource=instagram); FB comment replies (needs a free Meta app/Page token as GitHub secret); TikTok replies (no free API).
