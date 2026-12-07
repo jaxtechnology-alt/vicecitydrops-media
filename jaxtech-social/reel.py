@@ -2,9 +2,12 @@
 
 Usage: python3 reel.py 2026-11-24 [music/mixkit_xxx.mp3]
 Reads out/<date>-N.jpg, writes out/<date>-reel.mp4.
-Music: Mixkit Stock Music Free License (commercial use OK, no credit needed).
+Music: Mixkit Stock Music Free License (commercial use OK, no credit needed),
+normalised to -14 LUFS (the Instagram/Facebook loudness target).
+Each slide stays up long enough to read its headline (0.4 s per word + 0.6 s, max 4.5 s);
+WARNING lines are printed when a headline is too long or the Reel falls outside 15-25 s.
 """
-import glob, os, random, subprocess, sys, tempfile
+import glob, json, os, random, re, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -60,6 +63,30 @@ def endcard(out_path):
     bg.save(out_path, quality=95)
 
 
+def headline_words(slide):
+    """Words a viewer must read on a slide: kicker + big number + title (HTML stripped)."""
+    txt = " ".join(str(slide.get(k, "")) for k in ("kicker", "big", "title"))
+    return len(re.sub(r"<[^>]+>", " ", txt).split())
+
+
+def slide_durations(date, n):
+    """Default 3.2 / 2.8 s per slide, stretched (max 4.5 s) so each headline gets 0.4 s/word + 0.6 s."""
+    durs = [3.2] + [2.8] * (n - 2) + [3.2]
+    jp = os.path.join(HERE, f"posts/{date}.json")
+    if not os.path.exists(jp):
+        print(f"WARNING: {jp} not found, readability not checked")
+        return durs
+    data = json.load(open(jp))
+    slides = data.get("slides", [])
+    for i, sl in enumerate(slides[:n]):
+        need = round(0.4 * headline_words(sl) + 0.6, 1)
+        if need > durs[i]:
+            durs[i] = min(need, 4.5)
+            if need > 4.5:
+                print(f"WARNING: slide {i+1} headline needs {need:.1f}s to read, capped at 4.5s - shorten it")
+    return durs
+
+
 def main():
     date = sys.argv[1]
     slides = sorted(glob.glob(os.path.join(HERE, f"out/{date}-[0-9]*.jpg")),
@@ -68,7 +95,9 @@ def main():
         sys.exit("need at least 2 slides")
     track = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, "music", random.choice(TRACKS) + ".mp3")
     tmp = tempfile.mkdtemp()
-    durs = [3.2] + [2.8] * (len(slides) - 2) + [3.2] + [2.8]  # last = internet end card
+    durs = slide_durations(date, len(slides)) + [2.8]  # last = internet end card
+    if not 15 <= sum(durs) <= 25:
+        print(f"WARNING: Reel is {sum(durs):.1f}s, outside 15-25 s")
     frames = []
     for i, sp in enumerate(slides):
         fp = os.path.join(tmp, f"f{i}.jpg"); frame(sp, fp); frames.append(fp)
@@ -88,7 +117,8 @@ def main():
         last = out
     total = sum(durs)
     a = len(slides)
-    filt = ";".join(fparts + chain) + f";[{a}:a]atrim=0:{total},afade=t=in:d=0.5,afade=t=out:st={total-1.2}:d=1.2,volume=0.8[a]"
+    filt = ";".join(fparts + chain) + (f";[{a}:a]atrim=0:{total},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,"
+                                       f"afade=t=in:d=0.5,afade=t=out:st={total-1.2:.2f}:d=1.2[a]")
     out = os.path.join(HERE, f"out/{date}-reel.mp4")
     cmd = ["ffmpeg", "-y", *inputs, "-ss", "8", "-i", track, "-filter_complex", filt,
            "-map", f"[{last}]", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "veryfast",
