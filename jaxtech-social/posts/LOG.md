@@ -28,3 +28,4 @@
 | 2026-12-06 | Weekend checklist: clear voice quality | "Sorry, say again?" Fix it. | scheduled 12:30 SAST, photo id 1150843841035208 | 18141677476632851 |
 | 2026-12-06 reel | Weekend checklist: clear voice quality | Your clients shouldn't have to press the phone to their ear to hear you. | 114173681294938_1151206157665643 | 18135554128766741 |
 | 2026-12-07 | Save money: per-second billing | A 61-second call. Billed as 2 minutes? | scheduled 12:30 SAST, photo id 1152004910919101 | 18459311800135035 |
+| 2026-12-07 reel | Save money: per-second billing | Every "call you back in a sec" call could be costing you a full extra minute. | 114173681294938_1152365670883025 | 18211016476373358 |
