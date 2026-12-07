@@ -57,5 +57,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-07_only-1-7-percent-finished.mp4",
+  "ok": true,
+  "videoId": "NrqLFLBR9VE",
+  "url": "https://www.youtube.com/shorts/NrqLFLBR9VE",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-07T20:10:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-07_she-found-out-lucia.mp4",
+  "ok": true,
+  "videoId": "M4DhyLxCMXU",
+  "url": "https://www.youtube.com/shorts/M4DhyLxCMXU",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-07T20:40:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-07_which-ride-first.mp4",
+  "ok": true,
+  "videoId": "wOoGRQgah3U",
+  "url": "https://www.youtube.com/shorts/wOoGRQgah3U",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-07T21:10:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
