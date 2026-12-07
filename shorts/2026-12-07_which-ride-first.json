@@ -1,0 +1,95 @@
+{
+ "out": "videos/2026-12-07_which-ride-first.mp4",
+ "music": "music/ncs_invincible.mp3",
+ "music_start": 15,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar Games trailers | Music: NCS",
+ "shots": [
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 140.2,
+   "crop": "1920:864:0:108",
+   "text": [
+    "WHAT ARE YOU",
+    "STEALING FIRST?"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ],
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.45,
+   "hold": true,
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.85,
+   "beats": 2,
+   "text": [
+    "BRIDGE CRUISE"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 66.8,
+   "beats": 1,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.75,
+   "text": [
+    "DIRT BIKE"
+   ],
+   "colors": [
+    "#ffd65a"
+   ],
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.5,
+   "text": [
+    "RED MUSCLE CAR"
+   ],
+   "colors": [
+    "#ff3caa"
+   ],
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 141.95,
+   "crop": "1920:864:0:108",
+   "text": [
+    "MOTORBIKE vs PLANE"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ],
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.8,
+   "text": [
+    "Vice City nights"
+   ],
+   "colors": [
+    "#ff3caa"
+   ],
+   "beats": 4
+  }
+ ],
+ "end_card": {
+  "question": "Boat, bike or muscle car?",
+  "seconds": 2.0
+ }
+}

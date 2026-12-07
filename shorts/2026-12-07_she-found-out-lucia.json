@@ -1,0 +1,100 @@
+{
+ "out": "videos/2026-12-07_she-found-out-lucia.mp4",
+ "music": "music/mixkit_hip-hop_224.mp3",
+ "music_start": 30,
+ "beats_per_shot": 4,
+ "credit": "Footage: Rockstar trailer + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/angry_woman_phone_1.mp4",
+   "start": 1,
+   "text": [
+    "POV: SHE FOUND OUT",
+    "WHO LUCIA IS"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ],
+   "beats": 5
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 96.3,
+   "crop": "1920:864:0:108",
+   "hold": true,
+   "beats": 5
+  },
+  {
+   "src": "footage/couple_couch_tv_1.mp4",
+   "start": 1,
+   "text": [
+    "HER: who's Lucia?"
+   ],
+   "colors": [
+    "#ff3caa"
+   ],
+   "beats": 4
+  },
+  {
+   "src": "footage/angry_woman_phone_2.mp4",
+   "start": 1,
+   "hold": true,
+   "beats": 4
+  },
+  {
+   "src": "footage/frustrated_gamer_1.mp4",
+   "start": 1,
+   "text": [
+    "ME: a... colleague"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ],
+   "beats": 4
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 98.6,
+   "crop": "1920:864:0:108",
+   "hold": true,
+   "beats": 4
+  },
+  {
+   "src": "footage/couple_couch_tv_2.mp4",
+   "start": 1,
+   "text": [
+    "HER: unplugs the PS5",
+    "at 23:00"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 5
+  },
+  {
+   "src": "footage/loading_progress_bar_1.mp4",
+   "start": 1,
+   "hold": true,
+   "beats": 4
+  },
+  {
+   "src": "footage/city_skyline_night_2.mp4",
+   "start": 1,
+   "text": [
+    "Load-shedding",
+    "did it first"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 7
+  }
+ ],
+ "end_card": {
+  "question": "Is a GTA crush cheating? YES or NO",
+  "seconds": 2.0
+ }
+}

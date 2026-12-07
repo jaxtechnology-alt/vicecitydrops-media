@@ -1,0 +1,96 @@
+{
+ "out": "videos/2026-12-07_only-1-7-percent-finished.mp4",
+ "music": "music/mixkit_synthwave_173.mp3",
+ "music_start": 40,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar trailer + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/man_sleeping_couch_1.mp4",
+   "start": 1,
+   "text": [
+    "ONLY 1.7%",
+    "HAVE FINISHED GTA 6"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 30.7,
+   "hold": true,
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.5,
+   "text": [
+    "PlayStation trophy data",
+    "by 28 Nov"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.8,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "text": [
+    "XBOX: ABOUT 2%"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ],
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.7,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "footage/sports_car_night_1.mp4",
+   "start": 1,
+   "text": [
+    "ME ON CHAPTER 2",
+    "buying outfits + cars"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.5,
+   "hold": true,
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.8,
+   "text": [
+    "No spoilers in the comments"
+   ],
+   "pos": "middle",
+   "beats": 4
+  }
+ ],
+ "end_card": {
+  "question": "What chapter are you on?",
+  "seconds": 2.0
+ }
+}
