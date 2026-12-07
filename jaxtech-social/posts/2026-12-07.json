@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-07",
+ "pillar": "Save money: per-second billing",
+ "slides": [
+  {"type": "cover", "kicker": "MONDAY MONEY CHECK", "title": "61 seconds. <em>Billed as 2 minutes?</em>", "sub": "How per-minute rounding quietly inflates your phone bill.", "photo": "woman-laptop-call"},
+  {"type": "stat", "big": "61 sec", "title": "charged as 2 full minutes", "body": "On per-minute billing, a call that runs one second past the minute is charged as two. Per-second billing charges what you actually used."},
+  {"type": "point", "n": 1, "title": "Check how you're <em>billed</em>", "body": "Look on your bill or contract for 'per second' or 'per minute'. If it doesn't say, ask your provider."},
+  {"type": "point", "n": 2, "title": "Count the <em>short calls</em>", "body": "Quick 'I'm on my way' and 'call me back' calls are where rounding up costs the most."},
+  {"type": "point", "n": 3, "title": "Spot unused <em>line rental</em>", "body": "Monthly charges for lines or phones nobody uses add up quietly. Cancel what you don't need."},
+  {"type": "point", "n": 4, "title": "Know your <em>contract end date</em>", "body": "Check whether it renews automatically, so you can choose before it rolls over."},
+  {"type": "cta", "title": "Pay only for the seconds you talk", "body": "WhatsApp us for a free bill check. R59 per extension, 33c/min billed per second, no contract."}
+ ],
+ "caption": "A 61-second call. Billed as 2 minutes? 🧾📞\n\nOn per-minute billing, a call that runs one second past the minute is charged as two full minutes. Do the sum at 33c a minute: that 61-second call costs 66c per-minute, or about 34c billed per second. Small on one call, but it adds up over hundreds of quick calls a month.\n\nA 5-minute Monday check of your phone bill:\n\n1️⃣ Find out if you're billed per second or per minute\n2️⃣ Count the short calls: that's where rounding up costs the most\n3️⃣ Spot line rental for lines or phones nobody uses\n4️⃣ Check whether your contract renews automatically\n\nOur calls are crystal clear and billed per second: 33c a minute, R59 per extension a month, R27 per app user, no contract.\n\nMonday question 👇\nDo you know how your calls are billed? Reply ⏱️ for per second or 🤷 for no idea.\n\n🌐 Need business internet too? Fibre & LTE for your office: send us your address and we'll check what reaches your building.\n\n📲 Free bill check: WhatsApp us or call 021 002 5637\n🌐 jaxtech.co.za",
+ "hashtags": ["#BusinessVoIP", "#CapeTownBusiness", "#PhoneBill", "#SaveMoney", "#JaxTech"]
+}
