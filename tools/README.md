@@ -109,3 +109,13 @@ Mix music at about -14 dB under nothing (no voiceover), fade in 0.3 s and out 0.
   windows + track -> mp4) so a run can't stall on hand-built ffmpeg chains; build it in a run that has spare time AFTER posting.
 - Still manual/blocked: IG analytics + IG comment replies (Windsor sees only jaxtech.co.za — Rudi must add @vicecitydropsza at
   https://onboard.windsor.ai?datasource=instagram); FB comment replies (needs a free Meta app/Page token as GitHub secret); TikTok replies (no free API).
+
+## 11. ONE-COMMAND RENDERER (added 7 Dec 2026) — use this for every Short
+`python3 tools/quick_short.py shorts/<date>_<slug>.json --frames /tmp/frames_<slug>`
+Input = JSON list of shots (src = footage/*.mp4, a normalised trailer file or an https URL; start; optional crop / beats / zoom_out)
+with card text per shot ("hold": true keeps the previous card over the next cut), music + music_start, credit line and end_card question.
+Output = 1080x1920 30 fps H.264/AAC: text cards (Poppins, brand colours, emoji stripped on-screen), slow 8 % zoom on every shot,
+cuts on the music beat (tempo detected from the track), music faded + loudness-normalised to -14 LUFS, last ~2 s = "FOLLOW for daily
+GTA 6 drops" + question over a blurred background. It prints the timeline and WARNs when a card is shorter than 0.4 s/word + 0.6 s or
+the Short is outside 12-22 s: add beats or shots until there are no warnings. Aim 15-18 s (~20-24 beats at 80 BPM).
+Example spec: shorts/EXAMPLE.json. Keep each day's spec in shorts/ so a Short can be re-rendered. Look at the --frames images before posting.

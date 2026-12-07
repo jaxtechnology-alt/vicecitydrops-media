@@ -1,0 +1,56 @@
+{
+ "out": "videos/YYYY-MM-DD_slug.mp4",
+ "music": "music/mixkit_synthwave_173.mp3",
+ "music_start": 40,
+ "beats_per_shot": 2,
+ "credit": "Footage: Pixabay | Music: Mixkit (free license)",
+ "shots": [
+  {
+   "src": "footage/man_sleeping_couch_1.mp4",
+   "start": 1,
+   "text": [
+    "ONLY 1.7%",
+    "HAVE FINISHED GTA 6 🎮"
+   ]
+  },
+  {
+   "src": "footage/city_skyline_night_1.mp4",
+   "start": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/sports_car_night_1.mp4",
+   "start": 1,
+   "text": [
+    "ME ON CHAPTER 2",
+    "buying outfits 😂"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "footage/city_traffic_1.mp4",
+   "start": 3,
+   "hold": true
+  },
+  {
+   "src": "footage/concert_crowd_lights_1.mp4",
+   "start": 2,
+   "text": [
+    "No spoilers in the comments"
+   ],
+   "pos": "middle"
+  },
+  {
+   "src": "footage/people_dancing_car_1.mp4",
+   "start": 1,
+   "hold": true
+  }
+ ],
+ "end_card": {
+  "question": "What chapter are you on?",
+  "seconds": 2.0
+ }
+}
