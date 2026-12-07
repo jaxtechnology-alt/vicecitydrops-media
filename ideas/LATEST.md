@@ -33,4 +33,4 @@ If Rudi has played: his OWN clip (chapter screen, fishing, a "real or GTA" photo
 - "Jealous of Lucia" partner debates keep spreading to mainstream TV (VGTimes 5 Dec) — either-or "is it cheating?" questions drive comments. [VGTimes](https://vgtimes.com/games/gta-6/news/)
 - No small-account view counts or sound charts this run (vidIQ 0 credits; ViralGTA6 lists only big accounts, no dates).
 
-USED 2026-12-07 (made ~21:45 SAST, late run; scheduled 22:10/22:40/23:10 SAST): "Only 1.7% have finished GTA 6. Me: 🛍️", "POV: she found out who Lucia is 😤", "GTA 6: what are you stealing first? 🏍️" (action montage, replaces Cape Town quiz — no CT footage)
+USED 2026-12-07 (made ~21:45 SAST, late run; scheduled YT 22:10/22:40/23:10, FB/IG/TikTok 22:10/23:10/23:55 SAST; all 12 verified scheduled): "Only 1.7% have finished GTA 6. Me: 🛍️", "POV: she found out who Lucia is 😤", "GTA 6: what are you stealing first? 🏍️" (action montage, replaces Cape Town quiz — no CT footage)
