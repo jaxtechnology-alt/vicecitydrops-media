@@ -102,5 +102,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-08_uncle-waffles-gta6-radio.mp4",
+  "ok": true,
+  "videoId": "OvEFUGq7R9s",
+  "url": "https://www.youtube.com/shorts/OvEFUGq7R9s",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-08T10:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-08_ma-hears-masekela.mp4",
+  "ok": true,
+  "videoId": "IYrOuNqGZV4",
+  "url": "https://www.youtube.com/shorts/IYrOuNqGZV4",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-08T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-08_gta6-traffic-vs-sa-taxi.mp4",
+  "ok": true,
+  "videoId": "ISoz6EipK0s",
+  "url": "https://www.youtube.com/shorts/ISoz6EipK0s",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-08T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
