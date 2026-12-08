@@ -1,0 +1,90 @@
+{
+ "out": "videos/2026-12-08_gta6-traffic-vs-sa-taxi.mp4",
+ "music": "music/ncs_royalty.mp3",
+ "music_start": 40,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar trailer + Pixabay | Song: Royalty by Egzod, Maestro Chives, Neoni · NCS",
+ "shots": [
+  {
+   "src": "footage/minibus_taxi_1.mp4",
+   "start": 1,
+   "text": [
+    "GTA 6 vs",
+    "SA TAXIS 🚕"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 7
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.6,
+   "text": [
+    "Leonida:",
+    "lowriders 🙂"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 4
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.75,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "footage/city_traffic_1.mp4",
+   "start": 1,
+   "text": [
+    "Joburg taxi: shoulder,",
+    "pavement, YOUR lane 😤"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 9
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 63.7,
+   "text": [
+    "GTA: cops",
+    "chase you 🚓"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 7
+  },
+  {
+   "src": "footage/minibus_taxi_2.mp4",
+   "start": 1,
+   "text": [
+    "SA: taxi gets",
+    "away anyway 🏆"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 8
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.5,
+   "hold": true,
+   "beats": 3
+  }
+ ],
+ "end_card": {
+  "question": "Who wins: Leonida cops or a Quantum?",
+  "seconds": 2.0
+ }
+}

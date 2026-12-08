@@ -1,0 +1,90 @@
+{
+ "out": "videos/2026-12-08_uncle-waffles-gta6-radio.mp4",
+ "music": "music/mixkit_hip-hop_260.mp3",
+ "music_start": 60,
+ "beats_per_shot": 2,
+ "credit": "Facts: Push Square / Arise News | Footage: Rockstar trailer + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.8,
+   "text": [
+    "UNCLE WAFFLES IS ON",
+    "GTA 6 RADIO 🇿🇦"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 30.7,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 29.1,
+   "text": [
+    "Station:",
+    "AFROBANK FM 📻"
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ],
+   "beats": 3
+  },
+  {
+   "src": "footage/concert_crowd_lights_1.mp4",
+   "start": 2,
+   "text": [
+    "Also: DJ Lag, Kamo Mphela,",
+    "Penny Penny..."
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 5
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.9,
+   "text": [
+    "...and HUGH MASEKELA",
+    "in Vice City 🎺"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.5,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "footage/people_dancing_car_1.mp4",
+   "start": 1,
+   "text": [
+    "MZANSI IS",
+    "IN THE GAME 😤"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffd65a"
+   ],
+   "beats": 4
+  }
+ ],
+ "end_card": {
+  "question": "Which SA artist should be next?",
+  "seconds": 2.0
+ }
+}

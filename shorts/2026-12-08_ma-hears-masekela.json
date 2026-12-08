@@ -1,0 +1,69 @@
+{
+ "out": "videos/2026-12-08_ma-hears-masekela.mp4",
+ "music": "music/mixkit_synthwave_159.mp3",
+ "music_start": 30,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar trailer + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/couple_couch_tv_1.mp4",
+   "start": 1,
+   "text": [
+    "POV: Ma walks past",
+    "your GTA 6 🎮"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 5
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 29.5,
+   "text": [
+    "Radio: HUGH MASEKELA 🎺"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ],
+   "beats": 3
+  },
+  {
+   "src": "footage/angry_woman_phone_1.mp4",
+   "start": 1,
+   "text": [
+    "MA: Since WHEN",
+    "is that MY music? 🤨"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 5
+  },
+  {
+   "src": "footage/people_dancing_car_2.mp4",
+   "start": 1,
+   "text": [
+    "Now SHE wants",
+    "a turn 😂"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 96.3,
+   "hold": true,
+   "beats": 2
+  }
+ ],
+ "end_card": {
+  "question": "Who in your house tried to play your GTA?",
+  "seconds": 2.0
+ }
+}
