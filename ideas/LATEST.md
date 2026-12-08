@@ -31,3 +31,5 @@ If Rudi has played: a 5-s clip of AfroBank FM playing in his car (his own captur
 - "Movie-style getaway" clip stories (Notebookcheck: player's getaway "straight out of a Ryan Gosling movie") — cinematic-moment captions; only with Rudi's own footage. [Notebookcheck](https://www.notebookcheck.net/GTA-6-player-pulls-off-a-getaway-straight-out-of-a-Ryan-Gosling-movie.1463271.0.html)
 - AI-faked "GTA 6 gameplay" clips hitting millions before being exposed (IBTimes, NME) — avoid; a "spot the AI fake" angle is possible later. [NME](https://www.nme.com/news/gaming-news/grand-theft-auto-6-viral-video-hoax-ai-lucia-3913177)
 - No small-account view counts or trending sounds this run (vidIQ 0 credits until 14 Dec; KnowYourMeme "two apples" page didn't load).
+
+USED 2026-12-08 (made ~08:25 SAST; YT/FB/IG/TikTok scheduled 12:00/16:00/19:00 SAST, all 12 verified scheduled): "Uncle Waffles is on GTA 6 radio 🇿🇦", "My ma heard Hugh Masekela in GTA 6 🎺", "GTA 6 traffic vs a South African taxi 🚕"
