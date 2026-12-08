@@ -29,3 +29,4 @@
 | 2026-12-06 reel | Weekend checklist: clear voice quality | Your clients shouldn't have to press the phone to their ear to hear you. | 114173681294938_1151206157665643 | 18135554128766741 |
 | 2026-12-07 | Save money: per-second billing | A 61-second call. Billed as 2 minutes? | scheduled 12:30 SAST, photo id 1152004910919101 | 18459311800135035 |
 | 2026-12-07 reel | Save money: per-second billing | Every "call you back in a sec" call could be costing you a full extra minute. | 114173681294938_1152365670883025 | 18211016476373358 |
+| 2026-12-08 | Never miss a call: when the line is busy | On a call? Who gets the next one? | scheduled 12:30 SAST, photo id 1153165987469660 | 17892974265688826 |
