@@ -31,3 +31,5 @@ If Rudi has played: his own 5-s clip of Leonida sunshine (for #3) or the update 
 - "Goodbye Los Santos" farewell edits (Michael/Franklin/Trevor hand over to Jason & Lucia) on sad sounds like Djo "End of Beginning" — needs GTA V footage we don't have; skip. [Bubbleblabber](https://www.bubbleblabber.com/2026/11/saying-goodbye-to-los-santos-inside-the-viral-gta-tiktok-trend-passing-the-torch-to-gta-6/)
 - "Jason holding two apples" meme (KYM; TikTok @gakidx) — page didn't load, format unverified. [KYM](https://trending.knowyourmeme.com/editorials/guides/whats-up-with-the-jason-holding-two-apples-memes-the-viral-grand-theft-auto-6-apple-meme-explained)
 - No small-account view counts or trending sounds this run (vidIQ 0 credits until 14 Dec).
+
+USED 2026-12-09: GTA 6 just updated — here's what's fixed (12:00); Waking up at 2:30am for GTA 6 at The Game Awards (16:00); GTA 6 weather vs Cape Town weather (19:00) — rendered, YT scheduled, FB/IG/TikTok scheduled via vidIQ.
