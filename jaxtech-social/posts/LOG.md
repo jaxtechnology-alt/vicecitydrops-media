@@ -31,3 +31,4 @@
 | 2026-12-07 reel | Save money: per-second billing | Every "call you back in a sec" call could be costing you a full extra minute. | 114173681294938_1152365670883025 | 18211016476373358 |
 | 2026-12-08 | Never miss a call: when the line is busy | On a call? Who gets the next one? | scheduled 12:30 SAST, photo id 1153165987469660 | 17892974265688826 |
 | 2026-12-08 reel | Never miss a call: when the line is busy | A client calls while you're already on the phone. Do they hear a busy tone? | 114173681294938_1153532050766387 | 18038611736886898 |
+| 2026-12-09 | Quick wins & how-to: 5-minute phone check-up | Your phones need a 5-minute check-up | scheduled 12:30 SAST, photo id 1154345774018348 | 18420061714094767 |
