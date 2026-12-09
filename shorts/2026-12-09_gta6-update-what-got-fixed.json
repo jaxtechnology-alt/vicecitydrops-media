@@ -1,0 +1,84 @@
+{
+ "out": "videos/2026-12-09_gta6-update-what-got-fixed.mp4",
+ "music": "music/mixkit_synthwave_173.mp3",
+ "music_start": 40,
+ "beats_per_shot": 2,
+ "credit": "Patch notes: Rockstar via GameRant / Beebom | Footage: Rockstar trailer + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/loading_progress_bar_1.mp4",
+   "start": 1,
+   "text": [
+    "GTA 6 JUST",
+    "UPDATED 🛠️"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 4
+  },
+  {
+   "src": "footage/frustrated_gamer_1.mp4",
+   "start": 1,
+   "text": [
+    "FIXED: Fully Catered crash",
+    "+ autosave issues ✅"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 6
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.75,
+   "text": [
+    "FIXED: heat haze",
+    "+ pop-in 👀"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 63.7,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 12,
+   "text": [
+    "Weather?",
+    "Still sunny ☀️"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 3
+  },
+  {
+   "src": "footage/phone_notification_1.mp4",
+   "start": 1,
+   "text": [
+    "Under 2 GB: your",
+    "data bundle survives 🇿🇦"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 5
+  }
+ ],
+ "end_card": {
+  "question": "Which bug still gets you?",
+  "seconds": 2.0
+ }
+}

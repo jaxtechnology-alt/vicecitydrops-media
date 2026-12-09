@@ -1,0 +1,88 @@
+{
+ "out": "videos/2026-12-09_gta6-weather-vs-cape-town.mp4",
+ "music": "music/mixkit_hip-hop_224.mp3",
+ "music_start": 14,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar trailer + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.5,
+   "text": [
+    "Leonida weather",
+    "vs CAPE TOWN 🇿🇦"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 8
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.45,
+   "text": [
+    "Leonida:",
+    "sun. Beaches. Boats ☀️"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 4
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 3.5,
+   "hold": true,
+   "beats": 3
+  },
+  {
+   "src": "footage/crowd_walking_street_1.mp4",
+   "start": 1,
+   "text": [
+    "Cape Town: 4 seasons",
+    "before lunch 🌬️🌧️☀️"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 9
+  },
+  {
+   "src": "footage/city_skyline_night_1.mp4",
+   "start": 1,
+   "text": [
+    "Players want rain.",
+    "We'd swap you 😂"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 7
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.85,
+   "hold": true,
+   "beats": 3
+  },
+  {
+   "src": "footage/city_skyline_night_2.mp4",
+   "start": 1,
+   "text": [
+    "Fair trade? 🤝"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ],
+   "beats": 5
+  }
+ ],
+ "end_card": {
+  "question": "Leonida sun or Cape Town wind?",
+  "seconds": 2.0
+ }
+}

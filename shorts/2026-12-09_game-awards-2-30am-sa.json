@@ -1,0 +1,90 @@
+{
+ "out": "videos/2026-12-09_game-awards-2-30am-sa.mp4",
+ "music": "music/ncs_cradles.mp3",
+ "music_start": 15,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar trailer + Pixabay | Song: Cradles by Sub Urban · NCS",
+ "shots": [
+  {
+   "src": "footage/man_sleeping_couch_1.mp4",
+   "start": 1,
+   "text": [
+    "POV: SA gamers",
+    "Thursday night"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 9
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 30.7,
+   "text": [
+    "Game Awards 2:30am SAST 🏆",
+    "GTA VI up for 8"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 7
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.5,
+   "hold": true,
+   "beats": 6
+  },
+  {
+   "src": "footage/couple_couch_tv_1.mp4",
+   "start": 1,
+   "text": [
+    "Her: \"2:30am...",
+    "for an AWARD?\" 🤨"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 8
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 34.3,
+   "text": [
+    "GTA 6 music",
+    "played LIVE 🎤"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 4
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 29.1,
+   "hold": true,
+   "beats": 4
+  },
+  {
+   "src": "footage/office_worker_1.mp4",
+   "start": 1,
+   "text": [
+    "Friday at work:",
+    "zombie mode"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 7
+  }
+ ],
+ "end_card": {
+  "question": "Staying up or watching the replay?",
+  "seconds": 2.0
+ }
+}
