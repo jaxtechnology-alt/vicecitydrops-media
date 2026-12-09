@@ -147,5 +147,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-09_gta6-update-what-got-fixed.mp4",
+  "ok": true,
+  "videoId": "dV-8TITTSxk",
+  "url": "https://www.youtube.com/shorts/dV-8TITTSxk",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-09T10:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-09_game-awards-2-30am-sa.mp4",
+  "ok": true,
+  "videoId": "vbMIxgkknA0",
+  "url": "https://www.youtube.com/shorts/vbMIxgkknA0",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-09T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-09_gta6-weather-vs-cape-town.mp4",
+  "ok": true,
+  "videoId": "6Ra-P1u6jok",
+  "url": "https://www.youtube.com/shorts/6Ra-P1u6jok",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-09T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
