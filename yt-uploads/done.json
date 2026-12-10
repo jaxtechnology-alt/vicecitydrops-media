@@ -192,5 +192,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-10_gta6-music-live-tonight.mp4",
+  "ok": true,
+  "videoId": "u5XctepO5Zo",
+  "url": "https://www.youtube.com/shorts/u5XctepO5Zo",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-10T10:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-10_lucia-side-mission.mp4",
+  "ok": true,
+  "videoId": "Edgnpp57hs8",
+  "url": "https://www.youtube.com/shorts/Edgnpp57hs8",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-10T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-10_side-quests-vs-cape-town.mp4",
+  "ok": true,
+  "videoId": "bRO5X5Oj48A",
+  "url": "https://www.youtube.com/shorts/bRO5X5Oj48A",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-10T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
