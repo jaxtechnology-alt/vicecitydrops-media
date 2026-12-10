@@ -1,0 +1,96 @@
+{
+ "out": "videos/2026-12-10_side-quests-vs-cape-town.mp4",
+ "music": "music/mixkit_synthwave_159.mp3",
+ "music_start": 40,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar trailer + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.45,
+   "text": [
+    "Leonida side quest:",
+    "boat chase 🚤"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.5,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "footage/city_traffic_1.mp4",
+   "start": 1,
+   "text": [
+    "Cape Town side quest:",
+    "find parking in town 🅿️"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 5
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.75,
+   "text": [
+    "Leonida: wheelies",
+    "down the street 🏍️"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 1
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.5,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.6,
+   "hold": true,
+   "beats": 1
+  },
+  {
+   "src": "footage/minibus_taxi_1.mp4",
+   "start": 1,
+   "text": [
+    "CT: catch the taxi",
+    "before it pulls off 🚐"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 5
+  },
+  {
+   "src": "footage/barbecue_fire_2.mp4",
+   "start": 1,
+   "text": [
+    "Final boss: braai",
+    "without the neighbours 🔥"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 5
+  }
+ ],
+ "end_card": {
+  "question": "Add a Cape Town side quest",
+  "seconds": 2.0
+ }
+}

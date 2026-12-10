@@ -1,0 +1,96 @@
+{
+ "out": "videos/2026-12-10_gta6-music-live-tonight.mp4",
+ "music": "music/mixkit_synthwave_131.mp3",
+ "music_start": 30,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar trailer + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/concert_crowd_lights_1.mp4",
+   "start": 1,
+   "text": [
+    "GTA 6 music goes",
+    "LIVE tonight 🎤"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 5
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 30.7,
+   "text": [
+    "The Game Awards:",
+    "02:30 SAST 🇿🇦"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.85,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 34.25,
+   "text": [
+    "GTA VI is up for",
+    "8 awards 🏆"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.75,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.5,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "footage/people_dancing_car_1.mp4",
+   "start": 1,
+   "text": [
+    "Friday: the official",
+    "score drops 🎧"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 5
+  },
+  {
+   "src": "footage/man_sleeping_couch_1.mp4",
+   "start": 1,
+   "text": [
+    "Load-shedding",
+    "playlist: sorted ✅"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 5
+  }
+ ],
+ "end_card": {
+  "question": "Best GTA 6 song so far?",
+  "seconds": 2.0
+ }
+}

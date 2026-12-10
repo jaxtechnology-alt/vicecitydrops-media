@@ -1,0 +1,96 @@
+{
+ "out": "videos/2026-12-10_lucia-side-mission.mp4",
+ "music": "music/mixkit_hip-hop_258.mp3",
+ "music_start": 60,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar trailer + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/angry_woman_phone_1.mp4",
+   "start": 1,
+   "text": [
+    "POV: she sees what",
+    "Jason does for Lucia 😤"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 11
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 96.3,
+   "text": [
+    "Flowers. Groceries.",
+    "Date nights. 💐"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 5
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 81.6,
+   "hold": true,
+   "beats": 4
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 29.2,
+   "text": [
+    "Players say: haircut,",
+    "beard trim, outfits ✂️"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 10
+  },
+  {
+   "src": "footage/couple_couch_tv_1.mp4",
+   "start": 1,
+   "text": [
+    "Her: 'you can't even",
+    "take the bin out' 🗑️"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 11
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 98.6,
+   "text": [
+    "Bru, it's a",
+    "side mission 😭"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 140.2,
+   "hold": true,
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 92.2,
+   "hold": true,
+   "beats": 2
+  }
+ ],
+ "end_card": {
+  "question": "Tag someone who needs this side mission",
+  "seconds": 2.0
+ }
+}
