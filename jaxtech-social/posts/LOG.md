@@ -34,3 +34,4 @@
 | 2026-12-09 | Quick wins & how-to: 5-minute phone check-up | Your phones need a 5-minute check-up | scheduled 12:30 SAST, photo id 1154345774018348 | 18420061714094767 |
 | 2026-12-09 reel | Quick wins & how-to: 5-minute phone check-up | When did you last call your own office number? | 114173681294938_1154688903984035 | 17905977342608731 |
 | 2026-12-10 | Work from anywhere: office line on your cellphone over the holidays | Take your office line on holiday | scheduled 12:30 SAST, photo id 1155423433910582 | 17913493677670066 |
+| 2026-12-10 reel | Work from anywhere: office line on your cellphone over the holidays | The office closes on 16 December. Your phone line doesn't have to. | 114173681294938_1155813597204899 | 17993188275086189 |
