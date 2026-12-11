@@ -32,3 +32,5 @@ If Rudi has a clip of the in-game radio/score playing, it beats trailer footage 
 - Still live: "Go find a new man" Jason/Lucia chore list — Dallas Dwyer TikTok 838K+ (IBTimes 23 Nov). [IBTimes](https://www.ibtimes.co.uk/gta-6-viral-video-jason-lucia-relationship-tasks-1833967)
 - Still live: CJ "side quests" meme, @rammo8_8 on X 14M+ (AsiaOne). [AsiaOne](https://www.asiaone.com/digital/carl-johnson-cj-viral-meme-trend-singapore-gta-6)
 - Watch out: AI-made fake GTA 6 clips pulling millions of views (games.gg) — never repost; a "spot the fake" Short could work later. [games.gg](https://games.gg/news/ai-gta6-slop-millions-views-social/)
+
+USED 2026-12-11: made + scheduled all 3 on YT/FB/IG/TikTok (12:00/16:00/19:00 SAST) — GTA 6 just won Game of the Year (GOTY confirmed via VGC); When the taxi driver finds the GTA 6 soundtrack; Friday night in GTA 6 vs Cape Town.
