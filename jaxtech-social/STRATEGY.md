@@ -1,6 +1,6 @@
 # Jax Tech social: daily posting playbook
 
-Rudi's rule (24 Nov 2026, cut to 3 a week on 11 Dec): ONE post every day on the Jax Tech Facebook Page and Instagram (@jaxtech.co.za), fully automated, no input from him. Informative, genuinely helpful, with a hook that invites engagement every day.
+Rudi's rule (24 Nov 2026; since 11 Dec 3 posts a week, Tue/Thu/Sat): ONE post per posting day on the Jax Tech Facebook Page and Instagram (@jaxtech.co.za), fully automated, no input from him. Informative, genuinely helpful, with a hook that invites engagement every day.
 
 ## What the research says (24 Nov 2026)
 - Carousels earn the most saves and shares on Instagram: Buffer's 2026 data shows a 6.90% median engagement rate for carousels vs 2.46–3.31% for Reels (smashballoon.com). Saves and DM shares now outweigh likes in ranking.
