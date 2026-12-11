@@ -237,5 +237,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-11_gta6-wins-game-of-the-year.mp4",
+  "ok": true,
+  "videoId": "OLfhZPR-yzk",
+  "url": "https://www.youtube.com/shorts/OLfhZPR-yzk",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-11T10:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-11_taxi-driver-gta6-soundtrack.mp4",
+  "ok": true,
+  "videoId": "zgYQ8MHRkSQ",
+  "url": "https://www.youtube.com/shorts/zgYQ8MHRkSQ",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-11T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-11_friday-leonida-vs-cape-town.mp4",
+  "ok": true,
+  "videoId": "dAbWz9HFRoo",
+  "url": "https://www.youtube.com/shorts/dAbWz9HFRoo",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-11T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
