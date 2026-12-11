@@ -1,0 +1,96 @@
+{
+ "out": "videos/2026-12-11_gta6-wins-game-of-the-year.mp4",
+ "music": "music/ncs_heroestonight.mp3",
+ "music_start": 48,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar + Pixabay | Song: Heroes Tonight - Janji - NCS",
+ "shots": [
+  {
+   "src": "footage/man_sleeping_couch_1.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "SA woke up at 2:30am",
+    "for THIS 🏆"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 30.7,
+   "beats": 3,
+   "text": [
+    "GTA 6 just won",
+    "GAME OF THE YEAR 🏆"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.8,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.9,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 81.6,
+   "beats": 7,
+   "text": [
+    "Best Performance:",
+    "Manni L. Perez (Lucia) 🎭"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/concert_crowd_lights_1.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "Plus Best Narrative,",
+    "Score & Game Direction 🎧"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 140.2,
+   "beats": 4,
+   "text": [
+    "And the official score",
+    "drops TODAY 🔥"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 142.0,
+   "beats": 3,
+   "hold": true
+  }
+ ],
+ "end_card": {
+  "question": "Did it deserve GOTY? YES or NO",
+  "seconds": 2.0
+ }
+}

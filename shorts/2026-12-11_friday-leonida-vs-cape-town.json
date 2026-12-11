@@ -1,0 +1,90 @@
+{
+ "out": "videos/2026-12-11_friday-leonida-vs-cape-town.mp4",
+ "music": "music/mixkit_synthwave_173.mp3",
+ "music_start": 45,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar trailers + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.8,
+   "beats": 2,
+   "text": [
+    "Leonida Friday:",
+    "neon strip cruise 🌴"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.5,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/city_traffic_2.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "Cape Town Friday:",
+    "N2 at 17:00 🚗"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 34.3,
+   "beats": 2,
+   "text": [
+    "Leonida: club",
+    "till sunrise 🪩"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 140.2,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/barbecue_fire_2.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "CT: braai till the",
+    "neighbours complain 🔥"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 81.6,
+   "beats": 4,
+   "text": [
+    "Both: sunset",
+    "hits different 🌅"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Leonida or Cape Town tonight?",
+  "seconds": 2.0
+ }
+}

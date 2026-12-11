@@ -1,0 +1,88 @@
+{
+ "out": "videos/2026-12-11_taxi-driver-gta6-soundtrack.mp4",
+ "music": "music/mixkit_hip-hop_257.mp3",
+ "music_start": 17,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar trailers + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/minibus_taxi_1.mp4",
+   "start": 1,
+   "beats": 10,
+   "text": [
+    "POV: the taxi driver found",
+    "the GTA 6 soundtrack 🚐"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/people_dancing_car_1.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "30 tracks by Justice.",
+    "Out today 🎧"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 92.2,
+   "beats": 2,
+   "text": [
+    "Whole taxi vibing 🔊"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 34.3,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/city_traffic_1.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "Driver missed your stop.",
+    "Twice 😭"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.6,
+   "beats": 2,
+   "text": [
+    "Nobody's complaining tho 😎"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.8,
+   "beats": 3,
+   "hold": true
+  }
+ ],
+ "end_card": {
+  "question": "Would you mind missing your stop? YES or NO",
+  "seconds": 2.0
+ }
+}
