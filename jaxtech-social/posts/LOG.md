@@ -36,3 +36,4 @@
 | 2026-12-10 | Work from anywhere: office line on your cellphone over the holidays | Take your office line on holiday | scheduled 12:30 SAST, photo id 1155423433910582 | 17913493677670066 |
 | 2026-12-10 reel | Work from anywhere: office line on your cellphone over the holidays | The office closes on 16 December. Your phone line doesn't have to. | 114173681294938_1155813597204899 | 17993188275086189 |
 | 2026-12-11 | Never miss a call: holiday greeting and voicemail to email | Closing for the holidays? Tell your callers when you're back. | scheduled 12:30 SAST, photo id 1156564480463144 | 17908450245412815 |
+| 2026-12-12 | Work from anywhere: share holiday phone duty with a ring group | Who's on phone duty at your office this December? | scheduled 12:30 SAST, photo id 1157707853682140 | 18125143957985549 |
