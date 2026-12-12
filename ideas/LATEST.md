@@ -1,36 +1,33 @@
-# Ideas — Fri 11 Dec 2026 (launch +22; run ~05:40 SAST, ~2 h after The Game Awards ended)
+# Ideas — Sat 12 Dec 2026 (launch +23; run ~05:40 SAST, day after The Game Awards)
 vidIQ: 0 credits (resets 14 Dec) -> WebSearch + page reads only. Metricool/Windsor not checked. Follows STRATEGY: ship first, 15-18 s, people + joke, FOLLOW end card, footage/ clips + safe trailer windows only.
-USED (don't repeat): 10 Dec music live tonight, Jason does all that for Lucia, side quests vs CT; 9 Dec patch fixes, 2:30am TGA POV, weather vs CT; 8 Dec Uncle Waffles radio, Ma + Hugh Masekela, taxi vs traffic; 7 Dec 1.7% finished, who is Lucia, stealing first.
-!! DAILY TASK: before rendering #1, re-open https://gamerant.com/game-awards-2026-winners-list/ (or thegameawards.com) and confirm GOTY + GTA VI's final tally. Every outlet copy I could read this run stopped mid-show (~00:51 UTC); GOTY was NOT yet named.
+USED (don't repeat): 11 Dec GOTY win, taxi + soundtrack, Friday night vs CT; 10 Dec music live tonight, Jason does all that for Lucia, side quests vs CT; 9 Dec patch fixes, 2:30am TGA POV, weather vs CT; 8 Dec Uncle Waffles radio, Ma + Hugh Masekela, taxi vs traffic.
 
 ## News today
-- VERIFIED (Rockstar Newswire via GamingBolt / GamerFuzion): "Grand Theft Auto VI: Original Score" by Justice is out TODAY, Fri 11 Dec — 30 tracks, all major streaming services + CD/vinyl; "Pusher" feat. Gesaffelstein. [GamingBolt](https://gamingbolt.com/?p=655920) · [GamerFuzion](https://www.gamerfuzion.com/gta-6-original-score-justice-album-december-11-pusher-gesaffelstein/)
-- PARTIAL, one source, mid-show (GameRant live list, updated 00:51 UTC): GTA VI marked WINNER for Best Narrative, Best Performance (Manni L. Perez), Best Score & Music, Best Audio Design; lost Best Art Direction to Zelda: Ocarina of Time. GOTY, Game Direction, Action/Adventure not yet marked. Re-check before use. [GameRant](https://gamerant.com/game-awards-2026-winners-list/)
-- VERIFIED (GameSpot, pre-show): GTA VI led TGA 2026 nominations. GOTY nominees: 007 First Light, Control Resonant, GTA VI, Phantom Blade 0, Resident Evil Requiem, Zelda: Ocarina of Time. [GameSpot](https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/)
-- NOT VERIFIED: no page I could read reported the live GTA VI music segment happening or any Rockstar announcement at the show — don't claim either. Still skip: Online-release-window leak, PC rumours.
-- SA: no new local news this run. Price still R1,499 / R1,899 Ultimate (TechCentral, verified earlier). [TechCentral](https://techcentral.co.za/gta-6-retail-price-locked-in/283006/)
+- VERIFIED (PinkNews 11 Dec; GamesRadar live blog; VGTimes): GTA VI won Game of the Year + 8 of 9 noms: GOTY, Game Direction, Narrative, Score & Music, Audio Design, Best Performance (Manni L. Perez, Lucia), Players' Voice, Action/Adventure. Lost Art Direction to Zelda: Ocarina of Time. Rockstar's FIRST GOTY (RDR2 lost to God of War in 2018). [PinkNews](https://www.thepinknews.com/2026/12/11/gta-vi-game-awards-2026/) · [GamesRadar](https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/)
+- VERIFIED (PinkNews): with its 2024/2025 wins GTA VI has 10 Game Awards = "most decorated game in the show's history" (one more than Clair Obscur). Perez's speech: "real people, real creatives… Not just AI, but people." Rob Nelson (Rockstar North) thanked fans for "waiting mostly patiently".
+- VERIFIED (PinkNews + GamesRadar): The Weeknd and Michael McDonald opened the show performing GTA VI soundtrack songs. No new Rockstar announcement at the show.
+- NOT VERIFIED — don't use as fact: GTA 6 Online "summer 2027 at the soonest" = Kotaku sources via GameSpot 10 Dec; Rockstar silent. Also skip: post-patch money glitch, Travis Scott/Manni Perez video, PC-port trackers. [GameSpot](https://www.gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says/)
+- SA: no new local news this run. Price still R1,499 / R1,899 Ultimate (TechCentral, verified earlier). 13 days to Christmas. [TechCentral](https://techcentral.co.za/gta-6-retail-price-locked-in/283006/)
 
 ## Top 5 Short ideas
-1. PICK 12:00 — "Did GTA 6 win Game of the Year? 🏆🇿🇦" (news/results) ~15.5 s — ONLY with confirmed winners
-   Shots/cards: 1) man_sleeping_couch 0-2.5s WIN: "SA woke up at 2:30am for THIS 🏆" / LOSE: "2:30am alarm… for THIS? 😭"; 2) T1 30.6-32.5 night city aerial 2.5-5.5s "GTA VI took [X] awards at The Game Awards"; 3) T2 96.2-98.4 Jason & Lucia 5.5-8.5s "Best Performance: Manni L. Perez (Lucia) 🎭" (only if confirmed); 4) concert_crowd_lights 8.5-11.5s "Game of the Year went to [winner]"; 5) people_dancing_car 11.5-13.5s "And the score drops TODAY 🎧"; 6) FOLLOW 13.5-15.5s.
-   Title: GTA 6 at The Game Awards: here's what it won 🏆 #shorts | Q: "Did it deserve GOTY? 👇" | credit "The Game Awards".
-   Why: biggest GTA moment of the week, same-day results; Lucia's actress = a person, not stat-only (STRATEGY rule).
-2. PICK 16:00 — "POV: the taxi driver finds the GTA 6 soundtrack 🚐🔊🇿🇦" (POV meme, SA) ~15.5 s
-   Shots/cards: 1) minibus_taxi 0-2.5s "POV: the taxi driver found the GTA 6 score 🚐"; 2) people_dancing_car 2.5-5.5s "30 tracks by Justice. Out today 🎧"; 3) T2 92.1-94.5 bar dancing 5.5-8.5s "Whole taxi vibing to 'Pusher' 🔊"; 4) city_traffic 8.5-11.5s "Driver missed your stop. Twice 😭"; 5) T1 27.5-29.0 lowriders 11.5-13.5s "Nobody's complaining tho"; 6) FOLLOW 13.5-15.5s.
-   Title: When the taxi driver finds the GTA 6 soundtrack 🚐 #shorts | Q: "Best song to blast in a taxi? 👇" | music: NCS/Mixkit (NOT the score — copyright).
-   Why: verified same-day news inside a people joke; taxi/music SA angles were our 8 Dec format (Uncle Waffles/taxi); STRATEGY format #1.
-3. PICK 19:00 — "Friday night in Leonida vs Friday night in Cape Town 🇿🇦" (comparison, SA) ~16 s
-   Shots/cards: 1) T1 32.7-34.0 neon strip 0-2s "Leonida Friday: neon strip cruise 🌴"; 2) city_traffic 2-5s "CT Friday: N2 at 17:00 🚗"; 3) T1 34.2-35.6 club crowd 5-7.5s "Leonida: club till sunrise 🪩"; 4) barbecue_fire 7.5-10.5s "CT: braai till the neighbours complain 🔥"; 5) T2 81.5-83 sunset dock 10.5-13s "Both: sunset hits different 🌅"; 6) FOLLOW 13-16s.
-   Title: Friday night in GTA 6 vs Friday night in Cape Town 🇿🇦 #shorts | Q: "Which Friday are you choosing? 👇"
-   Why: "Cape Town or GTA 6" = our best lane 3 weeks running (TT 177); Friday timing; all footage on hand.
-4. "Make your braai playlist GTA 6 now 🔥🎧" (tip, SA) — BANK. Cards: "GTA 6's score is on streaming now 🎧" (people_dancing_car); "30 tracks by Justice" (T1 30.6-32.5); "Search 'Grand Theft Auto VI Original Score'" (phone_notification); "Braai sorted 🔥" (barbecue_fire); FOLLOW. Title: GTA 6 music for your braai playlist 🔥 #shorts | Q: "What's on your braai playlist? 👇"
-5. "Next GTA in 13 years? Rockstar: 'Absolutely not' 👀" (news/facts) — BANK, carried from 10 Dec; say "Bloomberg's Jason Schreier says". Cards/footage as in ideas/2026-12-10.md #4.
-If Rudi has a clip of the in-game radio/score playing, it beats trailer footage for #2.
+1. PICK 12:00 — "Lucia's actress won… and said THIS 🎭" (news/facts, person) ~15.5 s
+   Shots/cards: 1) T2 96.2-98.4 Jason & Lucia 0-2.5s "Lucia's actress just WON 🎭"; 2) concert_crowd_lights 2.5-5.5s "Manni L. Perez: Best Performance 🏆"; 3) T2 98.55-99.6 Jason & Lucia 5.5-8s "Her speech: 'Not just AI, but people.'"; 4) T1 30.6-32.5 night aerial 8-11s "GTA VI: 8 awards in one night"; 5) T1 34.2-35.6 club crowd 11-13.5s "Rockstar's first ever Game of the Year"; 6) FOLLOW 13.5-15.5s.
+   Title: Lucia's actress won — and called out AI 🎭 #shorts | Q: "Best performance in the game? 👇" | credit "The Game Awards".
+   Why: STRATEGY says facts WITH a person; Lucia content was launch-week's top format (TikFuel); AI-vs-real is a hot comment topic. Not a repeat of yesterday's GOTY card.
+2. PICK 16:00 — "POV: she said it's 'just a game' 😤🏆" (relationship POV meme) ~15.5 s
+   Shots/cards: 1) couple_couch_tv 0-2.5s "POV: she said GTA 6 is 'just a game' 🙄"; 2) T1 30.6-32.5 night aerial 2.5-5s "Game of the Year, actually 🏆"; 3) angry_woman_phone 5-8s "Her: 'So you're playing ALL holiday?'"; 4) frustrated_gamer 8-11s "Me: it's award-winning, babe. It's culture 🎓"; 5) man_sleeping_couch 11-13.5s "Sleeping on the couch tonight 😭"; 6) FOLLOW 13.5-15.5s.
+   Title: When she says GTA 6 is just a game 😤 #shorts | Q: "Tag the one who says it's just a game 👇"
+   Why: format #1 (relationship POV: 15.9M "your man is on a date with Lucia"); our 10 Dec "Lucia side mission" lane; SA school/work holidays just starting.
+3. PICK 19:00 — "Standard or Ultimate for Christmas? 🎄🇿🇦" (comparison/tip, SA) ~15.5 s
+   Shots/cards: 1) phone_notification 0-2.5s "13 days to Christmas. GTA 6 on the list? 🎄"; 2) T1 3.0-6.2 marina aerial 2.5-5.5s "Standard: R1,499 🇿🇦"; 3) T1 70.4-72.7 red muscle car 5.5-8.5s "Ultimate: R1,899"; 4) barbecue_fire 8.5-11.5s "R400 difference = one serious braai 🔥"; 5) crowd_walking_street 11.5-13.5s "Drop the hint to family now 😏"; 6) FOLLOW 13.5-15.5s.
+   Title: GTA 6 for Christmas: Standard or Ultimate? 🇿🇦 #shorts | Q: "Standard + braai, or Ultimate? 👇"
+   Why: SA price = our local edge; gift timing; braai joke is the "Cape Town or GTA 6" lane (best TT 177). Don't list Ultimate contents (not verified this run); say "local retail price" if asked.
+4. "Most decorated game EVER at The Game Awards 🏆" (facts) — BANK. Cards: "10 Game Awards. A record." (T1 32.7-34.0 neon); "One more than Clair Obscur"; "Rockstar's first GOTY ever" (T1 35.8-37.3 bridge); "RDR2 lost in 2018 😬" (frustrated_gamer); FOLLOW. Q: "Did it deserve it? 👇"
+5. "The Weeknd opened the Game Awards with GTA 6 🎤🇿🇦" (news, SA) — BANK. Cards: "The Weeknd opened The Game Awards 🎤" (concert_crowd_lights); "with his GTA 6 song"; "Michael McDonald too 🎶" (people_dancing_car); "SA was asleep. We weren't 😴" (man_sleeping_couch); FOLLOW. NCS/Mixkit music only — never their audio.
+If Rudi has played: his own clip of a Lucia scene beats trailer footage for #1/#2.
 
 ## Trending formats spotted
-- Nothing new with dated view counts this run (vidIQ 0 credits until 14 Dec; no outlet covered a new GTA 6 TikTok trend in the last 48 h).
-- Still live: "Go find a new man" Jason/Lucia chore list — Dallas Dwyer TikTok 838K+ (IBTimes 23 Nov). [IBTimes](https://www.ibtimes.co.uk/gta-6-viral-video-jason-lucia-relationship-tasks-1833967)
-- Still live: CJ "side quests" meme, @rammo8_8 on X 14M+ (AsiaOne). [AsiaOne](https://www.asiaone.com/digital/carl-johnson-cj-viral-meme-trend-singapore-gta-6)
-- Watch out: AI-made fake GTA 6 clips pulling millions of views (games.gg) — never repost; a "spot the fake" Short could work later. [games.gg](https://games.gg/news/ai-gta6-slop-millions-views-social/)
-
-USED 2026-12-11: made + scheduled all 3 on YT/FB/IG/TikTok (12:00/16:00/19:00 SAST) — GTA 6 just won Game of the Year (GOTY confirmed via VGC); When the taxi driver finds the GTA 6 soundtrack; Friday night in GTA 6 vs Cape Town.
+- Virlo (data to 11 Dec): top GTA 6 topic today "Online delay rumours + racing/combat memes" ~16.5K views/h; all-time top clips are Nov: @gta_6.2026 TikTok 25.3M (12 Nov), @dyllieshorts IG 19.5M (10 Nov). No December breakout. [Virlo](https://virlo.ai/trending/gta-6-memes)
+- "NPC and realism memes" still a top topic (Virlo, peak 236K views/h) — fits "Real or GTA 6" quiz lane.
+- Still live: "Go find a new man" Jason/Lucia chore list — Dallas Dwyer TikTok 838K+ (IBTimes). [IBTimes](https://www.ibtimes.co.uk/gta-6-viral-video-jason-lucia-relationship-tasks-1833967)
+- No small-account outliers or trending sounds this run (vidIQ 0 credits until 14 Dec).
