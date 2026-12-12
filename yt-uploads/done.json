@@ -282,5 +282,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-12_lucia-actress-won.mp4",
+  "ok": true,
+  "videoId": "Xob2tF_wPxU",
+  "url": "https://www.youtube.com/shorts/Xob2tF_wPxU",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-12T10:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-12_just-a-game-pov.mp4",
+  "ok": true,
+  "videoId": "vNoWYcJkIa4",
+  "url": "https://www.youtube.com/shorts/vNoWYcJkIa4",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-12T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-12_standard-or-ultimate-christmas.mp4",
+  "ok": true,
+  "videoId": "plgzSkgL1Hs",
+  "url": "https://www.youtube.com/shorts/plgzSkgL1Hs",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-12T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
