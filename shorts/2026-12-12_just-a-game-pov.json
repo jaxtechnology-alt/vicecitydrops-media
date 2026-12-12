@@ -1,0 +1,84 @@
+{
+ "out": "videos/2026-12-12_just-a-game-pov.mp4",
+ "music": "music/mixkit_hip-hop_260.mp3",
+ "music_start": 60,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/couple_couch_tv_1.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "POV: she said GTA 6",
+    "is 'just a game' 🙄"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 30.7,
+   "beats": 2,
+   "text": [
+    "Game of the Year,",
+    "actually 🏆"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.9,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/angry_woman_phone_1.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "Her: 'So you're playing",
+    "ALL holiday?'"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/frustrated_gamer_1.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "Me: it's award-winning,",
+    "babe. It's culture 🎓"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/man_sleeping_couch_1.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "Sleeping on the",
+    "couch tonight 😭"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Is it just a game? YES or NO",
+  "seconds": 2.0
+ }
+}

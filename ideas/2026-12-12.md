@@ -31,3 +31,5 @@ If Rudi has played: his own clip of a Lucia scene beats trailer footage for #1/#
 - "NPC and realism memes" still a top topic (Virlo, peak 236K views/h) — fits "Real or GTA 6" quiz lane.
 - Still live: "Go find a new man" Jason/Lucia chore list — Dallas Dwyer TikTok 838K+ (IBTimes). [IBTimes](https://www.ibtimes.co.uk/gta-6-viral-video-jason-lucia-relationship-tasks-1833967)
 - No small-account outliers or trending sounds this run (vidIQ 0 credits until 14 Dec).
+
+USED 2026-12-12: Lucia's actress won — and called out AI (12:00), When she says GTA 6 is just a game (16:00), GTA 6 for Christmas: Standard or Ultimate? (19:00) — rendered + scheduled by daily run.

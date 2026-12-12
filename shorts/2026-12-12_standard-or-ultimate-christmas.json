@@ -1,0 +1,84 @@
+{
+ "out": "videos/2026-12-12_standard-or-ultimate-christmas.mp4",
+ "music": "music/mixkit_synthwave_159.mp3",
+ "music_start": 40,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/phone_notification_1.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "13 days to Christmas.",
+    "GTA 6 on the list? 🎄"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 4.5,
+   "beats": 2,
+   "text": [
+    "Standard:",
+    "R1,499 🇿🇦"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.5,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.4,
+   "beats": 3,
+   "text": [
+    "Ultimate:",
+    "R1,899"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/barbecue_fire_2.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "R400 difference =",
+    "one serious braai 🔥"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/crowd_walking_street_1.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "Drop the hint to",
+    "family now 😏"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Standard + braai, or Ultimate?",
+  "seconds": 2.0
+ }
+}

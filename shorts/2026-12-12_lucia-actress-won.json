@@ -1,0 +1,111 @@
+{
+ "out": "videos/2026-12-12_lucia-actress-won.mp4",
+ "music": "music/ncs_royalty.mp3",
+ "music_start": 40,
+ "beats_per_shot": 2,
+ "credit": "Footage: Rockstar + Pixabay | Song: Royalty - Egzod - NCS",
+ "shots": [
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 81.6,
+   "crop": "1920:864:0:108",
+   "beats": 6,
+   "text": [
+    "Lucia's actress",
+    "just WON 🎭"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/concert_crowd_lights_1.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "Manni L. Perez:",
+    "Best Performance 🏆"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 97.85,
+   "crop": "1920:864:0:108",
+   "beats": 2,
+   "text": [
+    "Her speech: 'Not just AI,",
+    "but people.'"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 92.3,
+   "crop": "1920:864:0:108",
+   "beats": 5,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.6,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 30.7,
+   "beats": 4,
+   "text": [
+    "GTA VI: 8 awards",
+    "in one night"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.8,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.9,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 34.3,
+   "beats": 4,
+   "text": [
+    "Rockstar's first ever",
+    "Game of the Year 🏆"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 12.0,
+   "beats": 6,
+   "hold": true
+  }
+ ],
+ "end_card": {
+  "question": "Best performance in the game?",
+  "seconds": 2.0
+ }
+}
