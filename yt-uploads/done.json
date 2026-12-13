@@ -327,5 +327,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-13_gta6-score-is-out.mp4",
+  "ok": true,
+  "videoId": "DDEECvHz7NU",
+  "url": "https://www.youtube.com/shorts/DDEECvHz7NU",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-13T10:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-13_gta6-play-time-pov.mp4",
+  "ok": true,
+  "videoId": "LDLfv8FcXYE",
+  "url": "https://www.youtube.com/shorts/LDLfv8FcXYE",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-13T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-13_real-or-gta6-quiz.mp4",
+  "ok": true,
+  "videoId": "y6yo-nHVmNk",
+  "url": "https://www.youtube.com/shorts/y6yo-nHVmNk",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-13T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
