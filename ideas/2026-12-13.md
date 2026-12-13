@@ -32,3 +32,5 @@ If Rudi has played: his own screen of his play-time stat makes #2 (replace loadi
 - "CJ is everywhere" side-quests/"life at 20" format (rammo8_8 on X, 14M views, 13 Nov; brands FairPrice, Visit Singapore copied it) — AI images of CJ, so we skip the images; "side quests" lane already used 10 Dec. [AsiaOne](https://www.asiaone.com/digital/carl-johnson-cj-viral-meme-trend-singapore-gta-6)
 - Virlo (data to 12 Dec): no December breakout clip; 11 Dec topic "Game Awards 8-award sweep" 265K views/h (#6 of 60). Top clips still Nov (@juliantaytm IG 11.8M, @mmmjoemele TT 11.2M). [Virlo](https://virlo.ai/trending/gta-6-memes)
 - No small-account outliers or trending sounds this run (vidIQ 0 credits until 14 Dec).
+
+USED 2026-12-13: "GTA 6's 51-track score is OUT" (12:00), "When she sees your GTA 6 play time" (16:00), "Real or GTA 6? Only one is the game" (19:00) — made + scheduled by daily run.

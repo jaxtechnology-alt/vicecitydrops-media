@@ -1,0 +1,95 @@
+{
+ "out": "videos/2026-12-13_real-or-gta6-quiz.mp4",
+ "music": "music/mixkit_synthwave_173.mp3",
+ "music_start": 40,
+ "credit": "Footage: Rockstar + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/city_traffic_2.mp4",
+   "start": 3,
+   "beats": 5,
+   "text": [
+    "Real or GTA 6? 👀",
+    "Shot 1"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.0,
+   "beats": 3,
+   "text": [
+    "Shot 2?"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/city_skyline_night_3.mp4",
+   "start": 3,
+   "beats": 4,
+   "text": [
+    "Shot 3?"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.8,
+   "beats": 2,
+   "text": [
+    "Answers: 1 REAL",
+    "2 GTA 6 · 3 REAL"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.6,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 81.6,
+   "crop": "1920:864:0:108",
+   "beats": 2,
+   "text": [
+    "The game looks",
+    "THIS real 🤯"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.2,
+   "beats": 2,
+   "hold": true
+  }
+ ],
+ "end_card": {
+  "question": "How many did you get right?",
+  "seconds": 2.0
+ },
+ "beats_per_shot": 2
+}

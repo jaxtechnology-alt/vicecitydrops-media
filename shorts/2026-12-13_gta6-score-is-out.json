@@ -1,0 +1,85 @@
+{
+ "out": "videos/2026-12-13_gta6-score-is-out.mp4",
+ "music": "music/ncs_cradles.mp3",
+ "music_start": 15,
+ "credit": "Footage: Rockstar + Pixabay | Song: Cradles - Sub Urban - NCS",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 30.7,
+   "beats": 8,
+   "text": [
+    "GTA 6's score",
+    "is OUT 🎧"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.8,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "footage/concert_crowd_lights_1.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "51 tracks",
+    "by Justice 🎶"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 92.2,
+   "beats": 7,
+   "crop": "1920:864:0:108",
+   "text": [
+    "Streaming now.",
+    "Vinyl too 💿"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/barbecue_fire_2.mp4",
+   "start": 0.5,
+   "beats": 7,
+   "text": [
+    "Sunday braai playlist:",
+    "sorted 🔥🇿🇦"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/people_dancing_car_1.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "The neighbours:",
+    "not impressed 😂"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Best GTA 6 song so far?",
+  "seconds": 2.0
+ },
+ "beats_per_shot": 2
+}

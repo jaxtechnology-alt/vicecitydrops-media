@@ -1,0 +1,91 @@
+{
+ "out": "videos/2026-12-13_gta6-play-time-pov.mp4",
+ "music": "music/mixkit_hip-hop_258.mp3",
+ "music_start": 30,
+ "credit": "Footage: Rockstar + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/couple_couch_tv_1.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "POV: she checks your",
+    "GTA 6 play time 😳"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/couple_couch_tv_2.mp4",
+   "start": 1,
+   "beats": 5,
+   "hold": true
+  },
+  {
+   "src": "footage/loading_progress_bar_1.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "Play time:",
+    "87 hours 😬"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/angry_woman_phone_1.mp4",
+   "start": 1,
+   "beats": 10,
+   "text": [
+    "Her: 'You said you",
+    "were working late'"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 96.3,
+   "beats": 5,
+   "crop": "1920:864:0:108",
+   "text": [
+    "Me: I WAS working.",
+    "With Lucia 😅"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.6,
+   "beats": 4,
+   "hold": true
+  },
+  {
+   "src": "footage/man_sleeping_couch_1.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "Couch for",
+    "a week 😭"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "How many hours are you on?",
+  "seconds": 2.0
+ },
+ "beats_per_shot": 2
+}
