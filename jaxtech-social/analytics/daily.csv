@@ -71,3 +71,7 @@ date,platform,followers,follower_change,reach,impressions_or_views,engagements,p
 2026-12-12,instagram,57,0,1,3,0,,0,,"followers_count 57 unchanged; profile_links_taps used for website_clicks; profile_views not returned; media cache ~24h old: phone-duty carousel reach 1/views 2; 7d sum of daily reach 31/views 59 vs 16/27 prev 7d (lifted by 10 Dec 'Take your office line on holiday' carousel reach 17/views 26 + 1 share); 0 likes/comments/saves on all 12 IG posts 6-12 Dec"
 2026-12-12,google_business,,,,0,,,0,0,"views=impressions; 11-12 Dec both 0; 0 calls/website clicks in 14d; 0 reviews in last 30d; 7d impressions 16 vs 18 prev 7d"
 2026-12-12,tiktok,,,,,,,,,"not connected in Windsor"
+2026-12-13,facebook,,,,,,,,,"Windsor facebook_organic returned 'Error pulling data for account 114173681294938' on 5 tries (14 Dec run); account check could not run, no FB numbers; likely expired Meta login, reconnect needed"
+2026-12-13,instagram,57,0,,,,,,,"username check passed (jaxtech.co.za); followers_count 57 unchanged; account insights (reach/views/profile_links_taps) errored on 4 tries; media read returned reach 0 on all 8 posts 8-12 Dec, contradicting earlier reads (10 Dec carousel reach 17), so per-post metrics treated as unreliable; likely expired Meta login"
+2026-12-13,google_business,,,,0,,,0,0,"views=impressions; 11-13 Dec all 0 (3 zero days in a row); 0 calls/website clicks/directions in 14d; 0 reviews all-time; 7d impressions 12 (7-13 Dec) vs 18 prev 7d"
+2026-12-13,tiktok,,,,,,,,,"not connected in Windsor"
