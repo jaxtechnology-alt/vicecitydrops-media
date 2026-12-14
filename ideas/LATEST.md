@@ -1,36 +1,33 @@
-# Ideas — Sun 13 Dec 2026 (launch +24; run ~05:40 SAST)
-vidIQ: 0 credits (resets 14 Dec ~10:59 SAST) -> WebSearch + page reads only. Metricool/Windsor not checked. Follows STRATEGY: ship first, 15-18 s, person + joke, FOLLOW end card, footage/ clips + safe trailer windows only.
-USED (don't repeat): 12 Dec Lucia's actress won/AI, "just a game" POV, Standard vs Ultimate Xmas; 11 Dec GOTY win, taxi + soundtrack, Friday night vs CT; 10 Dec music live tonight, Jason does all that for Lucia, side quests vs CT; 9 Dec patch fixes, 2:30am TGA POV, weather vs CT.
+# Ideas — Mon 14 Dec 2026 (launch +25; run ~05:40 SAST)
+vidIQ: 0 credits (resets 14 Dec ~10:59 SAST) -> WebSearch + page reads only; Metricool/Windsor not checked. Follows STRATEGY wk 14-20 Dec: slots 12:00/16:00/20:30, 2 Shorts 10-13 s (loopable, max 4 cards) + 1 at 15-18 s, hook card from frame 0 (<=6 words), last content card = on-screen 2-option choice, FOLLOW end card.
+USED (don't repeat): 13 Dec score out, play time POV, Real or GTA 6; 12 Dec Lucia's actress, "just a game" POV, Standard vs Ultimate Xmas; 11 Dec GOTY, taxi + soundtrack, Friday night vs CT.
 
 ## News today
-- VERIFIED (Rockstar Newswire via Endgame Tools): "Grand Theft Auto VI: Original Score by Justice Out Now" (11 Dec) — 51 tracks, streaming + download; CD/vinyl too. Last official post. [Endgame Tools](https://endgametools.com/en/gta-6/newswire)
-- VERIFIED (GamesRadar 11 Dec): Rob Nelson (Rockstar North) accepting GOTY: people still want "great single-player experiences of all shapes and sizes". Rockstar posted "Grand Theft Auto VI wins Game of the Year!" [GamesRadar](https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/)
-- VERIFIED (Digital Trends 8 Dec): patch 1.003.001 (PS5, ~612 MB) / 1.0.3.1 (Xbox, ~1.77 GB) is still the latest — fixed missions not progressing (ch. 3-4), autosaves, heat haze, LOD pops. [Digital Trends](https://www.digitaltrends.com/gaming/rockstar-rolls-out-third-gta-6-update-to-smooth-out-story-progress-and-various-bugs/)
-- NOT VERIFIED — don't state as fact: Schreier (Bloomberg, podcast) says GTA 6 was built for "sideways expansion" (Pure Xbox 1 Dec); Niko's "Platypus" ship at Millport docks with "290428" = fan theory about GTA IV's 20th (Dexerto/TheGamer via thegta6map). [Pure Xbox](https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online) · [thegta6map](https://thegta6map.com/articles/gta-6-news)
-- SA: no new local news. Price still R1,499 / R1,899 Ultimate (TechCentral). 12 days to Christmas. [TechCentral](https://techcentral.co.za/gta-vi-and-the-weight-of-hype/283481/)
+- VERIFIED (Android Authority 9 Dec): GTA VI is #1 on Google's Year in Search 2026 "top trending games" — ahead of Crimson Desert (#2) and Pokémon Pokopia (#3). It ranks search spikes, not total searches. [Android Authority](https://www.androidauthority.com/google-year-in-search-2026-3742812/)
+- VERIFIED (The Citizen 11 Dec): GTA VI was the top-trending game "globally and in the US". Google's full-year SA data wasn't out yet; SA's top searches for the week to 11 Dec were led by football (Milford vs Kaizer Chiefs, 200,000+). [The Citizen](https://www.citizen.co.za/lifestyle/entertainment/google-year-in-search-2026-music-entertainment-lifestyle-trends/)
+- VERIFIED (Insider Gaming via thegta6map, 13 Dec): no new patch — 1.003.001 (8 Dec) is still the latest. Justice score (11 Dec) is still Rockstar's newest Newswire post. [Insider Gaming](https://insider-gaming.com/gta-6-patch-notes/)
+- NOT VERIFIED — don't state as fact: "five new chapters in January" (unsourced; nothing announced); creepy CircoLoco radio voice (player find, Forbes/NME, couldn't open pages this run); Take-Two vs LARP PC port, PS5-jailbreak mods, god-mode glitch = STRATEGY avoid list.
+- SA: no new local news. 11 days to Christmas. Price R1,499 / R1,899 Ultimate (TechCentral, verified earlier). [TechCentral](https://techcentral.co.za/gta-vi-and-the-weight-of-hype/283481/)
 
 ## Top 5 Short ideas
-1. PICK 12:00 — "GTA 6's soundtrack just dropped: 51 tracks 🎧🇿🇦" (news/facts, SA) ~15.5 s
-   Shots/cards: 1) T1 30.6-32.5 night aerial 0-2.5s "GTA 6's score is OUT 🎧"; 2) concert_crowd_lights 2.5-5s "51 tracks by Justice"; 3) T2 92.1-94.2 bar dancing 5-8s "Streaming now. Vinyl too 💿"; 4) barbecue_fire 8-11s "Sunday braai playlist: sorted 🔥🇿🇦"; 5) people_dancing_car 11-13.5s "Neighbours: not impressed 😂"; 6) FOLLOW 13.5-15.5s.
-   Title: GTA 6's 51-track score is out 🎧🇿🇦 #shorts | Q: "Best GTA 6 song so far? 👇" | NCS/Mixkit music only (never Justice audio); credit "Rockstar Games".
-   Why: only new official Rockstar post (11 Dec); STRATEGY planned a "score-is-out" Short that wasn't made (12 Dec used list); facts + SA braai joke lane.
-2. PICK 16:00 — "POV: she found your GTA 6 play time 😳" (relationship POV meme) ~15.5 s
-   Shots/cards: 1) couple_couch_tv 0-2.5s "POV: she checks your GTA 6 play time 😳"; 2) loading_progress_bar 2.5-5s "Play time: 87 hours"; 3) angry_woman_phone 5-8s "Her: 'You said you were working late'"; 4) T2 96.2-98.4 Jason & Lucia 8-11s "Me: I WAS working. With Lucia."; 5) man_sleeping_couch 11-13.5s "Couch for a week 😭"; 6) FOLLOW 13.5-15.5s.
-   Title: When she sees your GTA 6 play time 😳 #shorts | Q: "Be honest — how many hours are you on? 👇"
-   Why: "Then Pray Alone" (playtime-shaming audio; source clip 5.9M, reuses 1M+ each, meme.com) — take the idea (caught on play time), not the sound; plus format #1 relationship POV. 87 h is a joke number, not a stat.
-3. PICK 19:00 — "Real or GTA 6? Cape Town edition 🇿🇦" (comparison quiz) ~16 s
-   Shots/cards: 1) city_skyline_night 0-2.5s "Real or GTA 6? 🇿🇦 Shot 1"; 2) T1 3.0-6.2 marina aerial 2.5-5.5s "Shot 2: real or game?"; 3) sports_car_night 5.5-8.5s "Shot 3?"; 4) T1 11.0-13.0 beach aerial 8.5-11s "Answers: 1 REAL · 2 GTA 6"; 5) T1 70.4-72.7 red muscle car 11-14s "3 REAL. Only ONE was the game 👀"; 6) FOLLOW 14-16s.
-   NOTE for daily run: if shot 3 is changed, fix the answer card to match the actual footage source.
-   Title: Real or GTA 6? Cape Town edition 🇿🇦 #shorts | Q: "How many did you get right? 👇"
-   Why: "Real or GTA 6 3/3" = our best TikTok ever (177); Virlo: NPC/realism memes still a top topic; not used since 24 Nov.
-4. "Did your save break? Patch 1.003.001 fixed it 🛠️" (tip) — BANK. Cards: "Stuck in chapter 3 or 4? 😩" (frustrated_gamer); "Patch 1.003.001 fixed missions + autosaves" (loading_progress_bar); "PS5: 612 MB. Xbox: 1.77 GB 🇿🇦 fibre = seconds" (phone_notification); FOLLOW. Q: "Still bugged? 👇"
-5. "Single-player isn't dead — says GOTY 🏆" (facts, person) — BANK. Cards: "Rockstar's boss on stage 🎤" (concert_crowd_lights); "'great single-player experiences of all shapes and sizes'"; "No online yet. Still won." (T1 35.8-37.3 bridge); FOLLOW. Q: "Story or online? 👇"
-If Rudi has played: his own screen of his play-time stat makes #2 (replace loading_progress_bar).
+1. PICK 12:00 — "The whole world Googled GTA 6 🌍" (news/facts, SA) ~11.5 s, loopable
+   Shots/cards: 1) phone_notification 0-2.5s "The whole world Googled GTA 6 🌍"; 2) T1 30.6-32.5 night city aerial 2.5-5.5s "#1 trending game of 2026 on Google 🏆"; 3) crowd_walking_street 5.5-8.5s "SA's top search this week? Football ⚽🇿🇦"; 4) frustrated_gamer 8.5-11.5s "GTA 6 or Chiefs? 1 or 2 👇" (+ FOLLOW strip, loops to card 1).
+   Title: GTA 6 was Google's #1 trending game of 2026 🌍 #shorts | Q: "1 GTA 6 or 2 Chiefs — what did YOU search more? 👇" | credit "Google Year in Search".
+   Why: only fresh verified fact (9-11 Dec), a stat WITH a person + SA football twist (STRATEGY: no stat-only hooks); 4 cards = 10-13 s rule.
+2. PICK 16:00 — "POV: she made you sign a GTA 6 contract 📝" (POV meme, SA) ~12.5 s, loopable
+   Shots/cards: 1) contract_signing 0-3s "POV: she made me sign a GTA 6 contract 📝"; 2) couple_couch_tv 3-6.5s "Clause 1: Ma gets the TV at 19:00 📺"; 3) barbecue_fire 6.5-9.5s "Clause 2: braai BEFORE Leonida 🔥🇿🇦"; 4) T2 96.2-98.4 Jason & Lucia 9.5-12.5s "Clause 3: Lucia is NOT your girlfriend. Sign? YES or NO 👇" (+ FOLLOW strip).
+   Title: She made me sign a GTA 6 contract 📝🇿🇦 #shorts | Q: "Would you sign it? YES or NO 👇"
+   Why: STRATEGY format #1 — contract-reading trend 2.8M (Daily Dot via Yahoo, Nov), not made yet; footage/contract_signing already downloaded. Card 4 is 9 words -> keep it 4.2 s+ or split "Sign? YES or NO" onto the FOLLOW card.
+3. PICK 20:30 — "Christmas in Leonida vs Christmas in Cape Town 🎄🇿🇦" (comparison, SA) ~16.5 s
+   Shots/cards: 1) T1 11.0-13.0 beach aerial 0-2.5s "Christmas: Leonida vs Cape Town 🎄"; 2) T1 32.7-34.0 neon strip 2.5-5s "Leonida: neon lights on the strip ✨"; 3) Pixabay "christmas lights house" or city_skyline_night 5-7.5s "CT: Adderley Street lights 🎄"; 4) T1 3.0-6.2 marina aerial 7.5-10.5s "Leonida: Christmas on a boat 🛥️"; 5) barbecue_fire 10.5-13s "CT: Christmas braai, gammon on the fire 🔥"; 6) T2 81.5-83 sunset dock 13-15s "Both: Christmas in shorts. Leonida or CT? 1 or 2 👇"; FOLLOW 15-16.5s.
+   Title: Christmas in GTA 6 vs Christmas in Cape Town 🎄🇿🇦 #shorts | Q: "Where are you spending Christmas: 1 Leonida or 2 Cape Town? 👇"
+   Why: Leonida-vs-CT comparisons are our best TT lane (weather 450); STRATEGY format #2 Christmas run-in; the longer 15-18 s slot. If no Adderley St footage, card 3 = "CT: Christmas lights + 30°C 🎄" on city_skyline_night.
+4. "POV: you asked for GTA 6 for Christmas… got socks 🧦" (POV, Christmas) — BANK. Cards: "POV: asked for GTA 6 for Christmas 🎄" (phone_notification); "Family: 'we got you something better'" (couple_couch_tv); "Socks. 🧦" (Pixabay "socks gift"); "Socks or GTA 6? 1 or 2 👇" (frustrated_gamer). Q: "Worst Christmas gift you got? 👇"
+5. "Miami pardoned 2 pigs called Jason & Lucia 🐷" (facts with a joke) — BANK, real (9 Dec, VGTimes; re-check before use). Cards: "Miami pardoned 2 Christmas pigs 🐷" (Pixabay "pig farm"); "Their names? Jason & Lucia" (T2 96.2-98.4); "Bonnie & Clyde of the farm 😂"; "Pardon or braai? 1 or 2 👇" (barbecue_fire). [VGTimes](https://vgtimes.com/gaming-news/177674-miami-mayor-pardons-two-christmas-pigs-named-after-gta-6-heroes.html)
+If Rudi has played: his own clip of a Leonida beach/boat at sunset beats trailer footage for #3.
 
 ## Trending formats spotted
-- "Then Pray Alone" audio (@praywitheemma TikTok, 21 Nov): mum tears up over 6 h of GTA VI; reused over playtime screenshots — @dmw11132948513 1.3M+ (23 Nov), @bbchopper2 1M+. Religious theme: borrow the play-time angle only. [meme.com](https://meme.com/memes/then-pray-alone)
-- "CJ is everywhere" side-quests/"life at 20" format (rammo8_8 on X, 14M views, 13 Nov; brands FairPrice, Visit Singapore copied it) — AI images of CJ, so we skip the images; "side quests" lane already used 10 Dec. [AsiaOne](https://www.asiaone.com/digital/carl-johnson-cj-viral-meme-trend-singapore-gta-6)
-- Virlo (data to 12 Dec): no December breakout clip; 11 Dec topic "Game Awards 8-award sweep" 265K views/h (#6 of 60). Top clips still Nov (@juliantaytm IG 11.8M, @mmmjoemele TT 11.2M). [Virlo](https://virlo.ai/trending/gta-6-memes)
-- No small-account outliers or trending sounds this run (vidIQ 0 credits until 14 Dec).
-
-USED 2026-12-13: "GTA 6's 51-track score is OUT" (12:00), "When she sees your GTA 6 play time" (16:00), "Real or GTA 6? Only one is the game" (19:00) — made + scheduled by daily run.
+- Virlo (data as of 13 Dec): only GTA topic left on the daily lists = "GTA 6 dominates The Game Awards aftermath" 108,780 views/h (#16 of 59); "every GTA 6 topic steady or fading". No December breakout clip. [Virlo](https://virlo.ai/trending/gta-6-memes)
+- Top clips are all Nov: @gameforensics TikTok 21.4M (19 Nov), @juliantaytm IG 11.8M (17 Nov), @zemie TikTok 4.9M (26 Nov). Hype is cooling -> people/relationship/SA jokes over news. [Virlo](https://virlo.ai/trending/gta-6-memes)
+- Still live: partner contract/rules POV (2.8M, Daily Dot via Yahoo, Nov) — idea #2.
+- No small-account outliers or trending sounds this run (vidIQ 0 credits until ~11:00 SAST today).
