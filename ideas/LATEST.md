@@ -31,3 +31,4 @@ If Rudi has played: his own clip of a Leonida beach/boat at sunset beats trailer
 - Top clips are all Nov: @gameforensics TikTok 21.4M (19 Nov), @juliantaytm IG 11.8M (17 Nov), @zemie TikTok 4.9M (26 Nov). Hype is cooling -> people/relationship/SA jokes over news. [Virlo](https://virlo.ai/trending/gta-6-memes)
 - Still live: partner contract/rules POV (2.8M, Daily Dot via Yahoo, Nov) — idea #2.
 - No small-account outliers or trending sounds this run (vidIQ 0 credits until ~11:00 SAST today).
+USED 2026-12-14: 12:00 GTA 6 was Google's #1 trending game of 2026; 16:00 She made me sign a GTA 6 contract; 20:30 Christmas in GTA 6 vs Christmas in Cape Town — made + scheduled on YT/FB/IG/TikTok
