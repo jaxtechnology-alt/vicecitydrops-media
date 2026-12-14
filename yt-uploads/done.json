@@ -372,5 +372,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-14_world-googled-gta6.mp4",
+  "ok": true,
+  "videoId": "f7fyhEyBX_g",
+  "url": "https://www.youtube.com/shorts/f7fyhEyBX_g",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-14T10:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-14_gta6-contract-pov.mp4",
+  "ok": true,
+  "videoId": "8IjF-AujaQY",
+  "url": "https://www.youtube.com/shorts/8IjF-AujaQY",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-14T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-14_christmas-leonida-vs-cape-town.mp4",
+  "ok": true,
+  "videoId": "UcE0sJgDobI",
+  "url": "https://www.youtube.com/shorts/UcE0sJgDobI",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-14T18:30:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
