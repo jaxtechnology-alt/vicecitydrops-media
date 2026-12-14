@@ -1,0 +1,66 @@
+{
+ "out": "videos/2026-12-14_gta6-contract-pov.mp4",
+ "music": "music/mixkit_hip-hop_262.mp3",
+ "music_start": 30,
+ "credit": "Footage: Rockstar + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/contract_signing_1.mp4",
+   "start": 1,
+   "beats": 11,
+   "text": [
+    "POV: she made me sign",
+    "a GTA 6 contract 📝"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/couple_couch_tv_2.mp4",
+   "start": 1,
+   "beats": 9,
+   "text": [
+    "Clause 1: Ma gets",
+    "the TV at 19:00 📺"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/barbecue_fire_2.mp4",
+   "start": 0.5,
+   "beats": 7,
+   "text": [
+    "Clause 2: braai",
+    "BEFORE Leonida 🔥🇿🇦"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 96.3,
+   "beats": 9,
+   "crop": "1920:864:0:108",
+   "text": [
+    "Clause 3: Lucia is NOT",
+    "your girlfriend 😅"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Sign it? YES or NO",
+  "seconds": 2.0
+ },
+ "beats_per_shot": 2
+}

@@ -1,0 +1,71 @@
+{
+ "out": "videos/2026-12-14_world-googled-gta6.mp4",
+ "music": "music/ncs_invincible.mp3",
+ "music_start": 15,
+ "credit": "Footage: Rockstar + Pixabay | Song: Invincible - DEAF KEV - NCS",
+ "shots": [
+  {
+   "src": "footage/phone_notification_1.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "The whole world",
+    "Googled GTA 6 🌍"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 30.7,
+   "beats": 4,
+   "text": [
+    "#1 trending game",
+    "of 2026 on Google 🏆"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.8,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/crowd_walking_street_1.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "SA's top search this week?",
+    "Football ⚽🇿🇦"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/frustrated_gamer_1.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "GTA 6 or Chiefs?",
+    "1 or 2 👇"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffd65a"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "1 GTA 6 or 2 Chiefs?",
+  "seconds": 1.8
+ },
+ "beats_per_shot": 2
+}

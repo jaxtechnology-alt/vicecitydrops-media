@@ -1,0 +1,103 @@
+{
+ "out": "videos/2026-12-14_christmas-leonida-vs-cape-town.mp4",
+ "music": "music/mixkit_synthwave_131.mp3",
+ "music_start": 40,
+ "credit": "Footage: Rockstar + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.2,
+   "beats": 5,
+   "text": [
+    "Christmas:",
+    "Leonida vs Cape Town 🎄"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.8,
+   "beats": 2,
+   "text": [
+    "Leonida: neon",
+    "lights on the strip ✨"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "footage/city_skyline_night_1.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "Cape Town: Christmas",
+    "lights + 30°C 🎄"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/barbecue_fire_3.mp4",
+   "start": 0.5,
+   "beats": 5,
+   "text": [
+    "Cape Town: Christmas",
+    "braai 🔥🇿🇦"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 81.6,
+   "beats": 2,
+   "crop": "1920:864:0:108",
+   "text": [
+    "Christmas in shorts:",
+    "Leonida or CT? 👇"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.5,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.9,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/city_skyline_night_2.mp4",
+   "start": 1,
+   "beats": 3,
+   "hold": true
+  }
+ ],
+ "end_card": {
+  "question": "1 Leonida or 2 Cape Town?",
+  "seconds": 1.8
+ },
+ "beats_per_shot": 2
+}
