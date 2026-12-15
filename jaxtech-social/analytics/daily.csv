@@ -75,3 +75,7 @@ date,platform,followers,follower_change,reach,impressions_or_views,engagements,p
 2026-12-13,instagram,57,0,,,,,,,"username check passed (jaxtech.co.za); followers_count 57 unchanged; account insights (reach/views/profile_links_taps) errored on 4 tries; media read returned reach 0 on all 8 posts 8-12 Dec, contradicting earlier reads (10 Dec carousel reach 17), so per-post metrics treated as unreliable; likely expired Meta login"
 2026-12-13,google_business,,,,0,,,0,0,"views=impressions; 11-13 Dec all 0 (3 zero days in a row); 0 calls/website clicks/directions in 14d; 0 reviews all-time; 7d impressions 12 (7-13 Dec) vs 18 prev 7d"
 2026-12-13,tiktok,,,,,,,,,"not connected in Windsor"
+2026-12-14,facebook,,,,,,,,,"no data: Windsor reads paused for all connectors (Free plan allows 1 account, 5 connected), tried 15 Dec 07:24 SAST; account check could not run"
+2026-12-14,instagram,,,,,,,,,"no data: Windsor reads paused for all connectors (Free plan allows 1 account, 5 connected), tried 15 Dec 07:24 SAST; account check could not run"
+2026-12-14,google_business,,,,,,,,,"no data: Windsor reads paused for all connectors (Free plan allows 1 account, 5 connected), tried 15 Dec 07:24 SAST"
+2026-12-14,tiktok,,,,,,,,,"not connected in Windsor"
