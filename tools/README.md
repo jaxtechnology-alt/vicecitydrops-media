@@ -23,8 +23,8 @@ Always check frames (ffmpeg -ss T -i file -frames:v 1) of the final render befor
 Refresh URLs free with vidiq_video_upload uploadId: Trailer 1 = 7cc17356-c6e8-4a30-a566-ca6408051003 (90 s, no letterbox),
 Trailer 2 = 8ebf80ea-4e51-4a64-95cc-46a25f72d176 (167 s, letterbox: crop=1920:864:0:108). Normalise like section 2 (t1c/t2c).
 Checked safe ACTION shots (no guns): T1 23.4-24.7 speedboat; 27.5-29.0 lowriders/traffic; 32.7-34.0 neon strip cars; 35.8-37.3 bridge aerial;
-63.65-64.5 + 66.75-67.6 police chase aerials (Weazel news banner); 65.7-66.6 dirt-bike wheelies; 70.4-72.7 red muscle car; 11-18 beach aerial;
-29.05-29.9 club; 30.6-32.5 night city aerial; 34.2-35.6 club crowd. T2 29-34 Jason driving; 92.1-96 bar dancing; 96.2-98.4 + 98.55-99.6 Jason & Lucia;
+63.65-64.5 + 66.75-67.6 police chase aerials (Weazel news banner); 65.7-66.6 dirt-bike wheelies; 70.4-72.7 red muscle car; 11-14.4 beach aerial (title text from ~14.6);
+29.05-29.9 club; 30.6-32.5 night city aerial; 34.2-35.6 club crowd. T2 29-34 Jason driving; 92.1-93.9 bar dancing (15 Dec: 94.5-95.6 is a body close-up, skip); 96.2-98.4 + 98.55-99.6 Jason & Lucia;
 118.0-118.8 car explosion; 138.15-139.0 helicopter; 139.15-140.0 airboat; 140.1-141.8 jet ski jump; 141.9-143.6 motorbike vs plane (7 Dec: T2 ~141.3-141.8 is a bikini close-up on the jet ski — start jet ski at 140.2 and keep it <1.2 s; T2 138.x airboat shot shows a mounted gun-like object — skip); 81.5-83 sunset dock.
 AVOID: T1 47.5-50 (police/guns), 68.7-70.3 (masked robbery), 72.8-76.5 (violence); T2 126.7-129.4 (strip club), 111-117, 119.6-125.8.
 Example 20 s montage: videos/2026-11-24_gta6-20-seconds-chaos.mp4 (1-2 s cuts, short label per shot, Cyborg Ninja).
@@ -36,8 +36,9 @@ Example 20 s montage: videos/2026-11-24_gta6-20-seconds-chaos.mp4 (1-2 s cuts, s
   TikTok settings (Rudi 24 Nov): privacyLevel PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true (he accepts TikTok Music Usage Confirmation for all posts).
   WINDSOR IG (7 Dec 2026): @vicecitydropsza re-connected = Windsor instagram account 17841458818578846 (live username vicecitydropsza;
   Windsor's list may still show the stale label 'rudster000'). Check get_data username == vicecitydropsza before any IG action. Never use jaxtech.co.za (17841454574431224).
-- 7 Dec: pushing yt-uploads/*.json did NOT trigger youtube-upload; start it with
-  `gh api -X POST repos/jaxtechnology-alt/vicecitydrops-media/actions/workflows/youtube-upload.yml/dispatches -f ref=main` (worked). Same likely for other push-triggered Actions.
+- 15 Dec: DO NOT dispatch youtube-upload.yml after pushing yt-uploads/*.json. The push DOES trigger it (a run can take a minute to show).
+  Doing both uploaded nearly every Short TWICE 7-14 Dec. Push once, wait ~2-3 min, check done.json. Only if
+  `gh api repos/jaxtechnology-alt/vicecitydrops-media/actions/workflows/youtube-upload.yml/runs?per_page=3` shows NO run for that commit after 5 min, dispatch once.
 - Instagram / TikTok / Facebook: vidIQ social posting (vidiq_social_account_list -> vidiq_social_post_draft_create -> vidiq_social_post_publish),
   free for these platforms, once Rudi has connected the accounts. vidIQ's own YouTube posting is limited to 3/day on the free plan.
 

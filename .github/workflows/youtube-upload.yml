@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest done.json, so a second queued run skips files already uploaded (15 Dec 2026)
       - name: Upload videos
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
