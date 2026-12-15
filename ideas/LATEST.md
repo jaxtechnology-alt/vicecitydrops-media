@@ -32,3 +32,5 @@ If Rudi has played: a 10 s clip of his own pause screen makes #4; AfroBank FM pl
 - One static shot + one POV line: @the.jetskee IG 457K, 124 followers (331x) [IG](https://www.instagram.com/reel/DglJVwxITfY). Cheap to copy as a format.
 - "Core" compilations: @clips__gta6__ "Jason Core" TikTok 2.2M, 2.2K followers [TT](https://www.tiktok.com/@clips__gta6__/video/7716126960614739221). Needs own gameplay -> Rudi clips.
 - Sounds (TikTok, to 13 Dec): "Flower In A Hurricane" (GTA VI score) ~669K views/h, "LUNATIC - Slowed" ~81K/h, both cooling. In-app swap by Rudi only. Chapter 3 trend: [LibertyCity](https://libertycity.net/news/gta-6/10827-gta-6-players-are-deliberately-staying.html)
+
+USED 2026-12-15: DJ Lag on GTA 6's new album (12:00); Public holiday POV, not leaving chapter 3 (16:00); Vice City 2002 vs 2026 (19:00)

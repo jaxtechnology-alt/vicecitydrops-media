@@ -1,0 +1,81 @@
+{
+ "out": "videos/2026-12-15_dj-lag-gta6-album.mp4",
+ "music": "music/ncs_fearless2.mp3",
+ "music_start": 55,
+ "credit": "Footage: Rockstar + Pixabay | Fearless Pt. II - Lost Sky (NCS)",
+ "shots": [
+  {
+   "src": "footage/concert_crowd_lights_1.mp4",
+   "start": 1,
+   "text": [
+    "SA is on GTA 6's",
+    "new album 🇿🇦"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ],
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 34.15,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 92.1,
+   "text": [
+    "DJ Lag's remix",
+    "is on it 🎧"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "crop": "1920:864:0:108",
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.2,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "text": [
+    "Out March 2027 📅"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ],
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.6,
+   "hold": true,
+   "beats": 1
+  },
+  {
+   "src": "footage/people_dancing_car_3.mp4",
+   "start": 0.5,
+   "text": [
+    "1 gqom",
+    "or 2 amapiano? 👇"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#3cf0ff"
+   ],
+   "beats": 4
+  }
+ ],
+ "end_card": {
+  "question": "Gqom or amapiano?",
+  "seconds": 2.0
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "out": "videos/2026-12-15_public-holiday-pov.mp4",
+ "music": "music/mixkit_hip-hop_257.mp3",
+ "music_start": 70,
+ "credit": "Footage: Rockstar + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "text": [
+    "POV: tomorrow's a",
+    "public holiday 🇿🇦"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "beats": 3
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 12.4,
+   "hold": true,
+   "beats": 3
+  },
+  {
+   "src": "footage/barbecue_fire_3.mp4",
+   "start": 3,
+   "text": [
+    "Everyone:",
+    "Beach! Braai! Come! 🔥"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 5
+  },
+  {
+   "src": "footage/old_video_game_3.mp4",
+   "start": 1,
+   "text": [
+    "Me: I'm not leaving",
+    "chapter 3 🎮"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 7
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 12.6,
+   "text": [
+    "1 beach",
+    "or 2 GTA 6? 👇"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ff3caa"
+   ],
+   "beats": 4
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "hold": true,
+   "beats": 3
+  }
+ ],
+ "end_card": {
+  "question": "Beach or GTA 6?",
+  "seconds": 2.0
+ }
+}

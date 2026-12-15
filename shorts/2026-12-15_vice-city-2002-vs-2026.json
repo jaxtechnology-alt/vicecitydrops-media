@@ -1,0 +1,97 @@
+{
+ "out": "videos/2026-12-15_vice-city-2002-vs-2026.mp4",
+ "music": "music/mixkit_synthwave_173.mp3",
+ "music_start": 40,
+ "credit": "Footage: Rockstar + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "text": [
+    "VICE CITY",
+    "2002 vs 2026 🌴"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#3cf0ff"
+   ],
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.2,
+   "hold": true,
+   "beats": 2
+  },
+  {
+   "src": "footage/retro_tv_2.mp4",
+   "start": 1,
+   "text": [
+    "2002",
+    "Tommy + a memory card 💾"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "beats": 4
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 96.2,
+   "text": [
+    "2026",
+    "Jason + Lucia"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "crop": "1920:864:0:108",
+   "beats": 3
+  },
+  {
+   "src": "footage/retro_tv_1.mp4",
+   "start": 2,
+   "text": [
+    "2002",
+    "Finished in one holiday"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ],
+   "crop": "iw*0.36:ih:iw*0.36:0",
+   "beats": 4
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 71.0,
+   "text": [
+    "2026",
+    "Still buying outfits 😂"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "beats": 2
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.75,
+   "hold": true,
+   "beats": 1
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "hold": true,
+   "beats": 2
+  }
+ ],
+ "end_card": {
+  "question": "1 Tommy or 2 Lucia?",
+  "seconds": 2.0
+ }
+}
