@@ -417,5 +417,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-15_dj-lag-gta6-album.mp4",
+  "ok": true,
+  "videoId": "s9KDW9rM0xA",
+  "url": "https://www.youtube.com/shorts/s9KDW9rM0xA",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-15T10:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-15_public-holiday-pov.mp4",
+  "ok": true,
+  "videoId": "xZdhBB-hA4w",
+  "url": "https://www.youtube.com/shorts/xZdhBB-hA4w",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-15T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-15_vice-city-2002-vs-2026.mp4",
+  "ok": true,
+  "videoId": "Ho_0YSzOvic",
+  "url": "https://www.youtube.com/shorts/Ho_0YSzOvic",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-15T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
