@@ -79,3 +79,7 @@ date,platform,followers,follower_change,reach,impressions_or_views,engagements,p
 2026-12-14,instagram,,,,,,,,,"no data: Windsor reads paused for all connectors (Free plan allows 1 account, 5 connected), tried 15 Dec 07:24 SAST; account check could not run"
 2026-12-14,google_business,,,,,,,,,"no data: Windsor reads paused for all connectors (Free plan allows 1 account, 5 connected), tried 15 Dec 07:24 SAST"
 2026-12-14,tiktok,,,,,,,,,"not connected in Windsor"
+2026-12-15,facebook,,,,,,,,,"no data: Windsor reads still paused (Free plan allows 1 account, 5 connected), tried 16 Dec 07:25 SAST; account check could not run; no post went out on 15 Dec"
+2026-12-15,instagram,,,,,,,,,"no data: Windsor reads still paused (Free plan allows 1 account, 5 connected), tried 16 Dec 07:25 SAST; account check could not run; no post went out on 15 Dec"
+2026-12-15,google_business,,,,,,,,,"no data: Windsor reads still paused (Free plan allows 1 account, 5 connected), tried 16 Dec 07:25 SAST"
+2026-12-15,tiktok,,,,,,,,,"not connected in Windsor"
