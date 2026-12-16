@@ -34,3 +34,5 @@ If Rudi has played: one 10 s vertical phone clip of him driving in Vice City ope
 - "Wrong GTA 6" person reacting to a screen: @edgy_official IG 1.1M vs 1.1K median (10 Dec) [IG](https://www.instagram.com/reel/DgyC-n_CFke). Static list "7 side missions you shouldn't skip": 673K, 3.4K followers, 5 s long (9 Dec) [IG](https://www.instagram.com/reel/DguzAaDs7o_).
 - Character voice-over: @realalexklett "Playing GTA 6 as Dexter #2" TikTok 573K, 5.4K followers (12 Dec) [TT](https://www.tiktok.com/@realalexklett/video/7718470414577437965). Needs own gameplay.
 - TikTok sounds (to 14 Dec), all cooling: "Flower In A Hurricane" ~624K views/h, "LUNATIC - Slowed" ~216K/h. Only Rudi can swap these in-app.
+
+USED 2026-12-16: Xbox suspended players over GTA 6?! (12:00) | POV: you let Ouma try GTA 6 (16:00) | Cape Town or GTA 6? 3/3 quiz (19:00)

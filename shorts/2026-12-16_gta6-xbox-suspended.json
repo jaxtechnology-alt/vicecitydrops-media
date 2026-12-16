@@ -1,0 +1,82 @@
+{
+ "out": "videos/2026-12-16_gta6-xbox-suspended.mp4",
+ "music": "music/ncs_skyhigh.mp3",
+ "music_start": 60,
+ "credit": "Footage: Rockstar + Pixabay | Sky High - Elektronomia (NCS)",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.4,
+   "beats": 5,
+   "text": [
+    "Suspended for",
+    "playing GTA 6?!"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 66.75,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/frustrated_gamer_1.mp4",
+   "start": 0.5,
+   "beats": 7,
+   "text": [
+    "One achievement",
+    "has a swear word"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/phone_notification_1.mp4",
+   "start": 1.2,
+   "beats": 5,
+   "text": [
+    "Xbox: 'incorrectly",
+    "suspended'"
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 3,
+   "text": [
+    "PS5 or Xbox?",
+    "1 or 2"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "footage/frustrated_gamer_3.mp4",
+   "start": 3,
+   "beats": 1,
+   "hold": true
+  }
+ ],
+ "end_card": {
+  "question": "PS5 or Xbox?",
+  "seconds": 2.0
+ }
+}

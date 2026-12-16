@@ -1,0 +1,84 @@
+{
+ "out": "videos/2026-12-16_cape-town-or-gta6.mp4",
+ "music": "music/ncs_onandon.mp3",
+ "music_start": 59.8,
+ "credit": "Footage: Rockstar + Pixabay | On & On - Cartoon, Jeja (NCS)",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.0,
+   "beats": 5,
+   "text": [
+    "Cape Town or GTA 6?",
+    "Shot 1"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/cape_town_beach_1.mp4",
+   "start": 1.5,
+   "beats": 3,
+   "text": [
+    "Shot 2?"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "footage/cape_town_aerial_3.mp4",
+   "start": 10,
+   "beats": 3,
+   "text": [
+    "Shot 3?"
+   ],
+   "colors": [
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.8,
+   "beats": 2,
+   "text": [
+    "1: GTA 6",
+    "2, 3: CAPE TOWN"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "footage/cape_town_beach_3.mp4",
+   "start": 8,
+   "beats": 4,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.6,
+   "beats": 2,
+   "text": [
+    "3/3 or 0/3?"
+   ],
+   "colors": [
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/cape_town_aerial_2.mp4",
+   "start": 1,
+   "beats": 2,
+   "hold": true
+  }
+ ],
+ "bpm": 86.15,
+ "end_card": {
+  "question": "How many did you get?",
+  "seconds": 2.0
+ }
+}
