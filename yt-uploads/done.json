@@ -462,5 +462,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-16_gta6-xbox-suspended.mp4",
+  "ok": true,
+  "videoId": "EJkwhsHHRtA",
+  "url": "https://www.youtube.com/shorts/EJkwhsHHRtA",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-16T10:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-16_ouma-plays-gta6.mp4",
+  "ok": true,
+  "videoId": "Rn-FzvHx1Gw",
+  "url": "https://www.youtube.com/shorts/Rn-FzvHx1Gw",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-16T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-16_cape-town-or-gta6.mp4",
+  "ok": true,
+  "videoId": "luj53Vf98fs",
+  "url": "https://www.youtube.com/shorts/luj53Vf98fs",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-16T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
