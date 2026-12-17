@@ -35,3 +35,5 @@ If Rudi has played: a 10 s phone clip of Lucia before/after a swim makes #5 a PI
 - "GTA 6 on PS4" joke: View, 18K, 2.8K likes [YT](https://www.youtube.com/shorts/hKTKaXrvRGo). Crossovers: "Naymar Gta 6" 69.8K in <1 day, 2.5K subs [YT](https://www.youtube.com/shorts/MNcp_P_V2n0).
 - Old-vs-new still works: chubiamogus- four GTAs 31K, 277 subs [YT](https://www.youtube.com/shorts/NHSnR54LVQc); Nescalp7 "Never forget the original" 377K since 13 Dec, 4.7K subs, 11 s [YT](https://www.youtube.com/shorts/0bZ_927MoGk).
 - Hype is fading on TikTok: the current GTA 6 topic is ~7K views/h, #23 of 51 (15 Dec) [Virlo](https://virlo.ai/trending/gta-6-memes). No sound data this run (5 credits a call).
+
+USED 2026-12-17: GTA gets snow, but not GTA 6?! (12:00); POV: you try GTA 6 on your PS4 (16:00); Dezemba in GTA 6 vs Cape Town (19:00) — made, scheduling on YT/IG/FB/TikTok.

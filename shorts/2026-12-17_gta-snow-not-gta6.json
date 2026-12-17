@@ -1,0 +1,76 @@
+{
+ "out": "videos/2026-12-17_gta-snow-not-gta6.mp4",
+ "music": "music/ncs_heroestonight.mp3",
+ "music_start": 55,
+ "credit": "Info: GameBrief | Footage: Rockstar + Pixabay | Janji (NCS)",
+ "shots": [
+  {
+   "src": "footage/snow_city_night_3.mp4",
+   "start": 5,
+   "beats": 7,
+   "text": [
+    "GTA gets snow.",
+    "GTA 6 doesn't?!"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 3,
+   "text": [
+    "GTA Online only:",
+    "late December"
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.8,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.0,
+   "beats": 6,
+   "text": [
+    "GTA 6: nothing",
+    "announced yet"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.4,
+   "beats": 5,
+   "text": [
+    "Snow in Vice City?",
+    "YES or NO"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.35,
+   "beats": 3,
+   "hold": true
+  }
+ ],
+ "end_card": {
+  "question": "Snow? YES or NO",
+  "seconds": 2.0
+ }
+}

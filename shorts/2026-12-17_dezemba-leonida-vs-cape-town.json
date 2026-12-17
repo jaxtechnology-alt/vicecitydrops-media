@@ -1,0 +1,105 @@
+{
+ "out": "videos/2026-12-17_dezemba-leonida-vs-cape-town.mp4",
+ "music": "music/mixkit_synthwave_159.mp3",
+ "music_start": 40,
+ "credit": "Footage: Rockstar + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.0,
+   "beats": 7,
+   "text": [
+    "Dezemba: Leonida",
+    "vs Cape Town"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "footage/cape_town_beach_3.mp4",
+   "start": 8,
+   "beats": 7,
+   "text": [
+    "CT: good luck",
+    "finding parking"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 3,
+   "text": [
+    "Leonida: just",
+    "take the boat"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 81.5,
+   "beats": 4,
+   "crop": "1920:864:0:108",
+   "hold": true
+  },
+  {
+   "src": "footage/penguins_beach_1.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "CT: penguins",
+    "on the beach"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ],
+   "pos": "bottom"
+  },
+  {
+   "src": "footage/penguins_beach_3.mp4",
+   "start": 1.5,
+   "beats": 4,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 3,
+   "text": [
+    "1 gators or",
+    "2 penguins?"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#3cf0ff"
+   ],
+   "pos": "bottom"
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/penguins_beach_3.mp4",
+   "start": 5,
+   "beats": 3,
+   "hold": true
+  }
+ ],
+ "end_card": {
+  "question": "1 gators or 2 penguins?",
+  "seconds": 2.2
+ },
+ "bpm": 152
+}

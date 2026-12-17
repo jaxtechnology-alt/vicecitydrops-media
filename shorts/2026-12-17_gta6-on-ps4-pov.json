@@ -1,0 +1,76 @@
+{
+ "out": "videos/2026-12-17_gta6-on-ps4-pov.mp4",
+ "music": "music/mixkit_hip-hop_224.mp3",
+ "music_start": 40,
+ "credit": "Footage: Rockstar + Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.7,
+   "beats": 2,
+   "text": [
+    "POV: you try",
+    "GTA 6 on your PS4"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.35,
+   "beats": 6,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 66.75,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/loading_progress_bar_2.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "Loading...",
+    "since November"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/frustrated_gamer_1.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "The PS4 fan:",
+    "ready for take-off"
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "footage/snow_city_night_1.mp4",
+   "start": 2,
+   "beats": 8,
+   "text": [
+    "Dear Santa... PS5?",
+    "YES or NO"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Still on PS4? YES or NO",
+  "seconds": 2.0
+ }
+}
