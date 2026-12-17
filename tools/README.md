@@ -29,6 +29,9 @@ Checked safe ACTION shots (no guns): T1 23.4-24.7 speedboat; 27.5-29.0 lowriders
 AVOID: T1 47.5-50 (police/guns), 68.7-70.3 (masked robbery), 72.8-76.5 (violence); T2 126.7-129.4 (strip club), 111-117, 119.6-125.8.
 Example 20 s montage: videos/2026-11-24_gta6-20-seconds-chaos.mp4 (1-2 s cuts, short label per shot, Cyborg Ninja).
 
+- 17 Dec: T1 30.6-31.2 is a man close-up; the night city aerial starts at 31.3. New Pixabay: footage/snow_city_night_1..3 (falling snow), penguins_beach_3 (penguin close-up, put cards at "pos": "bottom").
+  At 152 BPM a 2-beat shot is only 0.8 s: plan ~8 beats per 6-word card. Keep the credit line under ~60 characters or it touches the edges.
+
 ## 4b. FREE posting (24 Nov): Metricool's free plan is OUT of posts ("You have reached your Metricool account limit").
 - YouTube: push yt-uploads/<new>.json (see scripts/yt_upload.py; publishAt in UTC schedules it) -> youtube-upload Action uploads via
   the YouTube Data API (~6 uploads/day quota). Result + video URLs in yt-uploads/done.json. Set privacy with yt-actions/*.json (youtube-videos Action).

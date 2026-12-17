@@ -37,3 +37,9 @@ If Rudi has played: a 10 s phone clip of Lucia before/after a swim makes #5 a PI
 - Hype is fading on TikTok: the current GTA 6 topic is ~7K views/h, #23 of 51 (15 Dec) [Virlo](https://virlo.ai/trending/gta-6-memes). No sound data this run (5 credits a call).
 
 USED 2026-12-17: GTA gets snow, but not GTA 6?! (12:00); POV: you try GTA 6 on your PS4 (16:00); Dezemba in GTA 6 vs Cape Town (19:00) — made, scheduling on YT/IG/FB/TikTok.
+
+## Review (17 Dec, ~08:35 SAST) of 16 Dec
+- TikTok: Cape Town or GTA 6 quiz 453 views / 30 likes (most likes of the 9 latest posts), Xbox suspended 416 / 13 / 2 comments, Ouma POV 137. 15 Dec now: 2002 vs 2026 517 (best of the 9), DJ Lag 436, public holiday 382.
+- IG views (watched %): Xbox 137 (53%), quiz 125 (38%), Ouma 29 (35%). FB page media views 665 on 16 Dec (589 on 15 Dec), followers 5. YT subs 7.
+- Lessons: quizzes and comparisons earn likes; a short news hook holds viewers longest; meme POVs (Ouma, contract) keep landing lowest.
+- 17 Dec scheduled on all 4 networks, 12:00 / 16:00 / 19:00 SAST.
