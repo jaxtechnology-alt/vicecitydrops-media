@@ -507,5 +507,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-17_gta-snow-not-gta6.mp4",
+  "ok": true,
+  "videoId": "dGve_-xYD0A",
+  "url": "https://www.youtube.com/shorts/dGve_-xYD0A",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-17T10:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-17_gta6-on-ps4-pov.mp4",
+  "ok": true,
+  "videoId": "P1yn-zI6qBE",
+  "url": "https://www.youtube.com/shorts/P1yn-zI6qBE",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-17T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-17_dezemba-leonida-vs-cape-town.mp4",
+  "ok": true,
+  "videoId": "peQnVo8-EgA",
+  "url": "https://www.youtube.com/shorts/peQnVo8-EgA",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-17T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
