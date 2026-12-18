@@ -552,5 +552,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-18_avengers-star-played-gta6-early.mp4",
+  "ok": true,
+  "videoId": "kTIlTEJgssI",
+  "url": "https://www.youtube.com/shorts/kTIlTEJgssI",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-18T10:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-18_asked-for-gta6-got-socks.mp4",
+  "ok": true,
+  "videoId": "KTbfo2q3is0",
+  "url": "https://www.youtube.com/shorts/KTbfo2q3is0",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-18T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-18_usa-vs-sa-launch-day.mp4",
+  "ok": true,
+  "videoId": "PJwEViPRK0w",
+  "url": "https://www.youtube.com/shorts/PJwEViPRK0w",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-18T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
