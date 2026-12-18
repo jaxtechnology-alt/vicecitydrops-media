@@ -1,0 +1,15 @@
+{
+ "out": "videos/2026-12-18_avengers-star-played-gta6-early.mp4",
+ "music": "music/mixkit_synthwave_173.mp3",
+ "music_start": 40,
+ "credit": "Info: IGN via Khel Now | Footage: Rockstar, Pixabay",
+ "shots": [
+  {"src": "/tmp/tr/t1c.mp4", "start": 70.4, "beats": 3, "text": ["Avengers star played", "GTA 6 EARLY?!"], "colors": ["#ffffff", "#ff3caa"]},
+  {"src": "/tmp/tr/t1c.mp4", "start": 35.8, "beats": 3, "hold": true},
+  {"src": "footage/phone_notification_1.mp4", "start": 1, "beats": 6, "text": ["Anthony Mackie says", "a friend at Sony sent it"], "colors": ["#ffffff", "#3cf0ff"]},
+  {"src": "/tmp/tr/t1c.mp4", "start": 32.7, "beats": 3, "text": ["MONTHS before", "19 November"], "colors": ["#ffffff", "#ffd65a"]},
+  {"src": "/tmp/tr/t1c.mp4", "start": 23.4, "beats": 3, "hold": true},
+  {"src": "footage/frustrated_gamer_1.mp4", "start": 1, "beats": 7, "text": ["We waited 13 years.", "Fair? YES or NO"], "colors": ["#ffffff", "#ffd65a"]}
+ ],
+ "end_card": {"question": "Fair or not? YES or NO", "seconds": 2.0}
+}

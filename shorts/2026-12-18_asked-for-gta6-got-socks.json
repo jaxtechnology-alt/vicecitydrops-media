@@ -1,0 +1,82 @@
+{
+ "out": "videos/2026-12-18_asked-for-gta6-got-socks.mp4",
+ "music": "music/mixkit_hip-hop_260.mp3",
+ "music_start": 60,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.7,
+   "beats": 2,
+   "text": [
+    "POV: you asked for GTA 6",
+    "and got SOCKS"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.4,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 66.75,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/grandmother_laughing_1.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "Ma: \"They're warm,",
+    "my child\""
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/barbecue_fire_2.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "Uncle at the braai:",
+    "\"Just play outside\""
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.0,
+   "beats": 3,
+   "text": [
+    "GTA 6 or socks?",
+    "1 or 2"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/cape_town_beach_1.mp4",
+   "start": 1,
+   "beats": 3,
+   "hold": true
+  }
+ ],
+ "end_card": {
+  "question": "What did YOU get? 1 GTA 6 or 2 socks",
+  "seconds": 2.0
+ }
+}

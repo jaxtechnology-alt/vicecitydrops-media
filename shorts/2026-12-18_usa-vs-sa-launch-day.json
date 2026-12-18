@@ -1,0 +1,76 @@
+{
+ "out": "videos/2026-12-18_usa-vs-sa-launch-day.mp4",
+ "music": "music/mixkit_synthwave_131.mp3",
+ "music_start": 30,
+ "credit": "Data: Circana (US PS5) | Footage: Rockstar, Pixabay",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 6,
+   "text": [
+    "USA vs SA:",
+    "GTA 6 launch day"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "footage/frustrated_gamer_3.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "USA: 8.5 hours",
+    "on day one"
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "footage/barbecue_fire_3.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "SA: braai, Ma's soapie,",
+    "then 20 minutes"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 3,
+   "text": [
+    "How long did YOU play?",
+    "1h or 8h"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.8,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/cape_town_aerial_1.mp4",
+   "start": 1,
+   "beats": 3,
+   "hold": true
+  }
+ ],
+ "end_card": {
+  "question": "1 hour or 8 hours on day one?",
+  "seconds": 2.0
+ }
+}

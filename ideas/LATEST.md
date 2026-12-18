@@ -31,3 +31,4 @@ USED (don't repeat): 17 Dec snow (GTA Online vs GTA 6), PS4 POV, Dezemba vs CT; 
 - Ultra-short question: Z vital "GTA Online after GTA 6 release???" 8 s, 9K in ~10 h, 2.4% engagement [YT](https://www.youtube.com/shorts/_0X_iVYcItA) -> supports 10-13 s loops.
 - No TikTok sound data this run (save credits).
 If Rudi has played: a 10 s phone clip of a car crash or wrong-car moment would let us copy the "Wrong Car" format with our own footage.
+USED 2026-12-18: Avengers star played GTA 6 early (12:00), POV asked for GTA 6 got socks (16:00), USA vs SA launch day (19:00)
