@@ -126,3 +126,6 @@ cuts on the music beat (tempo detected from the track), music faded + loudness-n
 GTA 6 drops" + question over a blurred background. It prints the timeline and WARNs when a card is shorter than 0.4 s/word + 0.6 s or
 the Short is outside 12-22 s: add beats or shots until there are no warnings. Aim 15-18 s (~20-24 beats at 80 BPM).
 Example spec: shorts/EXAMPLE.json. Keep each day's spec in shorts/ so a Short can be re-rendered. Look at the --frames images before posting.
+
+- 18 Dec: the FOLLOW end card shows the blurred CONTINUATION of the last shot (~2 s more). Never end on T1 35.8 bridge (bikini close-up from ~37.3)
+  or T1 11.0 beach (title text from 14.6): end on a Pixabay clip instead. T1 70.4 red muscle car: keep it under 2.3 s (lamp/violence from 72.8).
