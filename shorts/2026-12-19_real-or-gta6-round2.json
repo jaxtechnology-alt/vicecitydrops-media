@@ -1,0 +1,70 @@
+{
+ "out": "videos/2026-12-19_real-or-gta6-round2.mp4",
+ "music": "music/mixkit_synthwave_131.mp3",
+ "music_start": 25,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 3,
+   "text": [
+    "Real or GTA 6?",
+    "Round 2"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.0,
+   "beats": 5,
+   "text": [
+    "#1",
+    "Real or GTA 6?"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/cape_town_aerial_2.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "#2",
+    "Real or GTA 6?"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/table_mountain_1.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "Which is GTA 6?",
+    "1 or 2"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Which is GTA 6? 1 or 2",
+  "seconds": 2.0
+ }
+}

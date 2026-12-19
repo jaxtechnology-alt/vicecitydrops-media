@@ -1,0 +1,83 @@
+{
+ "out": "videos/2026-12-19_gta6-trading-cards-real.mp4",
+ "music": "music/ncs_royalty.mp3",
+ "music_start": 95,
+ "credit": "Info: Comics Beat | Rockstar + Pixabay | Egzod (NCS)",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.4,
+   "beats": 4,
+   "text": [
+    "GTA 6 cards",
+    "are REAL"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/frustrated_gamer_3.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "Rockstar x Panini"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.7,
+   "beats": 2,
+   "text": [
+    "Fake Leonida athletes"
+   ],
+   "colors": [
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.5,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 4,
+   "text": [
+    "1-of-1 GOLD card"
+   ],
+   "colors": [
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/sports_car_night_1.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "Buy a box?",
+    "YES or NO"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Buy a box? YES or NO",
+  "seconds": 2.0
+ }
+}

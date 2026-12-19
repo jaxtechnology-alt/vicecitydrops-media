@@ -1,0 +1,74 @@
+{
+ "out": "videos/2026-12-19_christmas-braai-or-gta6.mp4",
+ "music": "music/mixkit_hip-hop_257.mp3",
+ "music_start": 60,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 3,
+   "text": [
+    "Christmas in SA"
+   ],
+   "colors": [
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.8,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/barbecue_fire_2.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "Uncle:",
+    "\"Meat's ready!\""
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/frustrated_gamer_1.mp4",
+   "start": 1,
+   "beats": 3,
+   "text": [
+    "Me:",
+    "\"ONE more mission\""
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 66.75,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/grandmother_laughing_1.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "Braai or GTA 6?",
+    "1 or 2"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "1 braai or 2 one more mission?",
+  "seconds": 2.0
+ }
+}

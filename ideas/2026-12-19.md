@@ -31,3 +31,4 @@ USED (don't repeat): 18 Dec Avengers star early, socks POV, USA vs SA launch day
 - Ultra-short evolution: "Goodbye GTA 5, Welcome GTA 6!" 11 s, 25K in ~20 h, 328 subs [YT](https://www.youtube.com/shorts/rdiheSQkIk0). Tip format: JDMADFUL "GTA 6 Focus Mode Explained" 17K, 6.3% engagement [YT](https://www.youtube.com/shorts/EVmyol9aJtY).
 - No TikTok sound data (saving credits).
 Need from Rudi: a 10 s phone clip of any funny/relatable in-game moment would unlock the "too relatable" format with our own footage.
+USED 2026-12-19: GTA 6 trading cards are REAL now (12:00); Christmas Day: braai or GTA 6? (16:00); Real or GTA 6? Round 2 (19:00) — rendered, committed, scheduled by the daily run.
