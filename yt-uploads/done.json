@@ -597,5 +597,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-19_gta6-trading-cards-real.mp4",
+  "ok": true,
+  "videoId": "KUWDNQ2zNqg",
+  "url": "https://www.youtube.com/shorts/KUWDNQ2zNqg",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-19T10:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-19_christmas-braai-or-gta6.mp4",
+  "ok": true,
+  "videoId": "3tQ0AKzRSqU",
+  "url": "https://www.youtube.com/shorts/3tQ0AKzRSqU",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-19T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-19_real-or-gta6-round2.mp4",
+  "ok": true,
+  "videoId": "zk3m1lm-NTA",
+  "url": "https://www.youtube.com/shorts/zk3m1lm-NTA",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-19T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
