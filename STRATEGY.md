@@ -22,8 +22,15 @@ FORMATS (rotate; never the same format twice in one day):
  F) "Comment reply" Shorts — turn a real viewer comment (comments/youtube.json, first name/handle removed) into the hook card + our answer.
  G) "Would you rather" split choices — Leonida vs Cape Town things (beach, braai vs Florida BBQ, minibus vs airboat). 1 or 2 on screen.
  H) New Year run-in (26-31 Dec): "GTA 6 New Year's resolutions", "2026 in GTA 6: 3 facts" (release 19 Nov, GOTY, real records only).
+ I) STREAMER CLIPS LANE (Rudi said YES 19 Dec; starts only once he has joined a campaign on Whop / Content Rewards and put the
+    campaign name, its brief rules and the source-stream links in ideas/CLIPPING.md). Until that file exists, skip this lane.
+    Per clip: only footage that campaign's brief allows; follow the brief exactly (streamer name + hashtag in caption, overlay kept,
+    minimum length, allowed platforms, disclosure tags); submit within 30 min of posting if the brief says so; one final clip per campaign
+    (Content Rewards rejects the same clip in two campaigns). Still apply our rules: no guns-forward moments, no story spoilers/cutscenes.
+    Add our own hook card + SA one-liner so it is not a plain re-upload. Counts as 1 of the 3 daily Shorts, max 1/day until the weekly
+    review sees results. Live list: gtaclipper.com/campaigns (74 live on 19 Dec, $0.20-$3.00 per 1K views).
 RULES: never invent news, headlines, prices or quotes; a "real Florida" claim needs a real source in the run notes. No guns, no spoilers
-(Rockstar takes down isolated cutscenes, endings and story reveals), no other creators' clips, no Rockstar in-game TV/radio shows on their own.
+(Rockstar takes down isolated cutscenes, endings and story reveals), no other creators' clips (except lane I campaign clips), no Rockstar in-game TV/radio shows on their own.
 
 ## What to make now (week 14-20 Dec, launch +25 to +31, Christmas run-in)
 - KEEP SHIPPING FIRST: 7-13 Dec was the first full week with 3/day on all 4 networks (21 YT, 21 IG, 21 FB, 21 TikTok, 0 failures). Same order:
