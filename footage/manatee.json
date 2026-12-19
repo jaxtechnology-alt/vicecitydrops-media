@@ -1,0 +1,23 @@
+[
+ {
+  "file": "footage/manatee_1.mp4",
+  "user": "flutie8211",
+  "page": "https://pixabay.com/videos/id-396565/",
+  "tags": "manatee, wildlife, nature, animal, aquatic, mammal, marine, endangered, underwater, ocean, swimming, sea, dugong, tropical, gentle, sea-life, conservation, habitat, blue-water, coral-reef",
+  "duration": 5
+ },
+ {
+  "file": "footage/manatee_2.mp4",
+  "user": "caelan",
+  "page": "https://pixabay.com/videos/id-30126/",
+  "tags": "manatee, ocean, aquarium, sea, cow, underwater, florida, endangered, water, marine, mammal, fauna, aquatic, diving, wildlife, swimming, snorkeling, nature, animal, life",
+  "duration": 65
+ },
+ {
+  "file": "footage/manatee_3.mp4",
+  "user": "caelan",
+  "page": "https://pixabay.com/videos/id-30365/",
+  "tags": "manatee, sea-cow, aquatic-mammal, marine-life, underwater, swimming, aquarium, rock, cave, blue-water, tropical, wildlife, nature, flipper, tail, herbivore, endangered, clear-water, movement, close-up, turquoise",
+  "duration": 29
+ }
+]

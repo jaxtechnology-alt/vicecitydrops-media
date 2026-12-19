@@ -1,0 +1,23 @@
+[
+ {
+  "file": "footage/rocket_launch_1.mp4",
+  "user": "NASA-Imagery",
+  "page": "https://pixabay.com/videos/id-236/",
+  "tags": "rocket launch, thrusters, nasa, space ship, rocket, space travel, power, space, explore, science, technology, boosters, usa, lift-off, gravitation, gravity, speed, accelerate, acceleration, fuel, altitude, astronautics, space exploration, propulsion, jets, fire, flame, heat",
+  "duration": 57
+ },
+ {
+  "file": "footage/rocket_launch_2.mp4",
+  "user": "NASA-Imagery",
+  "page": "https://pixabay.com/videos/id-3/",
+  "tags": "rocket, launch, space, nasa, satellite, earth, moon, universe, exploration, technology, spacecraft, animation, orbital, solar panels, capsule, flight, descent, parachute, atmospheric reentry, ocean splashdown",
+  "duration": 143
+ },
+ {
+  "file": "footage/rocket_launch_3.mp4",
+  "user": "NASA-Imagery",
+  "page": "https://pixabay.com/videos/id-228/",
+  "tags": "rocket, launch, nasa, space shuttle, cape canaveral, space, exploration, technology, fuel, lift-off, propulsion, flame, journey, booster, ascent, power, cloud, mission, aerospace, flame",
+  "duration": 61
+ }
+]

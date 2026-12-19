@@ -1,0 +1,23 @@
+[
+ {
+  "file": "footage/miami_beach_aerial_1.mp4",
+  "user": "TonyDias7",
+  "page": "https://pixabay.com/videos/id-314643/",
+  "tags": "drone, aerial, beach, landscape, ocean, coastline, nature, technology, uav, seascape, waves, sand, summer, vacation, scenic, blue, turquoise, travel, photography, aerial-view",
+  "duration": 8
+ },
+ {
+  "file": "footage/miami_beach_aerial_2.mp4",
+  "user": "CREY_zz",
+  "page": "https://pixabay.com/videos/id-160767/",
+  "tags": "ocean, sea, wave, breaking-wave, aerial, drone, overhead, coastline, rocky-shore, surf, seafoam, turquoise, white, water, nature, coastal, tide, seascape, rock, crashing-wave",
+  "duration": 10
+ },
+ {
+  "file": "footage/miami_beach_aerial_3.mp4",
+  "user": "daniloriba",
+  "page": "https://pixabay.com/videos/id-70796/",
+  "tags": "waves, ocean, sea, beach, coastline, nature, aerial, landscape, forest, shoreline, seafoam, sand, water, natural, outdoors, serene, scenic, tranquil, wilderness, remote",
+  "duration": 27
+ }
+]
