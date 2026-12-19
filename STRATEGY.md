@@ -2,6 +2,29 @@
 
 Last updated: Sun 13 Dec 2026 (weekly review #5)
 
+## FRESH CONTENT PUSH (Rudi 19 Dec: "we use the same stuff over and over, get better ideas") — daily runs: at least 2 of 3 Shorts/day from here
+We have NO gameplay capture, so every idea below works with: Pixabay real-life clips, the 2-3 official trailers, text cards, music.
+Research 19 Dec (what went viral after launch): surprise-discovery clips ("GTA 6 airports are insane" 12.9M), funny NPC reactions,
+"10 things to know before you play" lists (1.5M, lists get saves + comments), guides (most-saved), "NPC/realism" memes, the 99 review score
+(trend peaked 13 Dec), launch-night nostalgia. All topics "steady or fading" by 19 Dec (virlo.ai) -> stand out with real-life + SA angles.
+NEW FOOTAGE (19 Dec, footage/): alligator_swamp_1-3, flamingo_1-3, manatee_1-3, pelican_pier_1/3, jet_ski_1-3, speedboat_ocean_1-3,
+convertible_sunset_1-3, rocket_launch_1-3, florida_keys_bridge_2 (Sunshine Skyway), miami_beach_aerial_1-3. Several look AI-made (manatee,
+rocket, convertible woman) — fine as B-roll, never call them "real footage". UNUSABLE (wrong place): miami_night_neon (Seoul), art_deco_building,
+durban_beach, johannesburg_skyline, hurricane_palm_trees, airboat (0 results). Request more with new terms (e.g. "everglades", "swamp boat", "key west").
+FORMATS (rotate; never the same format twice in one day):
+ A) "Florida is GTA 6 with no respawn" — real Florida clip vs trailer shot, a joke on the difference. Sample: videos/2026-12-20_florida-no-respawn.mp4
+    (spec shorts/2026-12-20_florida-no-respawn.json). Series: gators, manatees ("Leonida speed limit"), pelicans stealing food, rocket launch
+    ("Florida has rockets, Leonida has Lucia"), Sunshine Skyway vs T1 35.8 bridge aerial (cut before 37.3).
+ B) "Leonida wildlife tier list" — gator / flamingo / pelican / manatee ranked by "most GTA". End card: "Who's #1? Comment 👇".
+ C) "Things GTA 6 players notice (list)" — 3 items, one per card, ONLY features confirmed by Rockstar or major reviews (cite in the run notes).
+ D) "Survive real Leonida?" quiz — 2-3 real-Florida questions ("Gator in your pool: run or film?"), 2-option card on screen.
+ E) "Mzansi subtitles" — SA one-liners over trailer shots with no dialogue ("Jason when the taxi skips his stop"). Comment bait: "Caption this 👇".
+ F) "Comment reply" Shorts — turn a real viewer comment (comments/youtube.json, first name/handle removed) into the hook card + our answer.
+ G) "Would you rather" split choices — Leonida vs Cape Town things (beach, braai vs Florida BBQ, minibus vs airboat). 1 or 2 on screen.
+ H) New Year run-in (26-31 Dec): "GTA 6 New Year's resolutions", "2026 in GTA 6: 3 facts" (release 19 Nov, GOTY, real records only).
+RULES: never invent news, headlines, prices or quotes; a "real Florida" claim needs a real source in the run notes. No guns, no spoilers
+(Rockstar takes down isolated cutscenes, endings and story reveals), no other creators' clips, no Rockstar in-game TV/radio shows on their own.
+
 ## What to make now (week 14-20 Dec, launch +25 to +31, Christmas run-in)
 - KEEP SHIPPING FIRST: 7-13 Dec was the first full week with 3/day on all 4 networks (21 YT, 21 IG, 21 FB, 21 TikTok, 0 failures). Same order:
   render 3 -> commit -> schedule all 4 -> verify. Then comments/analytics.

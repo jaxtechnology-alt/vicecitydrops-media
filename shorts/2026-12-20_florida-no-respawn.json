@@ -1,0 +1,64 @@
+{
+ "out": "videos/2026-12-20_florida-no-respawn.mp4",
+ "music": "music/mixkit_synthwave_131.mp3",
+ "music_start": 5,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/alligator_swamp_1.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "Florida is GTA 6",
+    "with no respawn"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 5,
+   "text": [
+    "GTA 6:",
+    "gator bites, you respawn"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/alligator_swamp_2.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "Florida:",
+    "gator bites. Game over."
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/flamingo_1.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "Survive real Leonida?",
+    "YES or NO"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Survive real Leonida? YES or NO",
+  "seconds": 2.0
+ }
+}
