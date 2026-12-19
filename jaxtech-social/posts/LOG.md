@@ -39,3 +39,4 @@
 | 2026-12-12 | Work from anywhere: share holiday phone duty with a ring group | Who's on phone duty at your office this December? | scheduled 12:30 SAST, photo id 1157707853682140 | 18125143957985549 |
 | 2026-12-15 | Save money: unused extensions on your phone bill | Paying for empty desks? | NOT POSTED (Windsor reads paused, account check failed) | NOT POSTED (Windsor reads paused, account check failed) |
 | 2026-12-17 | none (no new post made) | 'Paying for empty desks?' from 15 Dec still waiting | NOT POSTED (Windsor reads paused, account check failed) | NOT POSTED (Windsor reads paused, account check failed) |
+| 2026-12-19 | none (no new post made) | 'Paying for empty desks?' from 15 Dec still waiting | NOT POSTED (Windsor reads paused, account check failed) | NOT POSTED (Windsor reads paused, account check failed) |
