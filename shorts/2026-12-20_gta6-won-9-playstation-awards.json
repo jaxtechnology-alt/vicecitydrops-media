@@ -1,0 +1,79 @@
+{
+ "out": "videos/2026-12-20_gta6-won-9-playstation-awards.mp4",
+ "music": "music/mixkit_hip-hop_224.mp3",
+ "music_start": 30,
+ "credit": "Info: PlayStation Blog | Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 7,
+   "text": [
+    "PlayStation fans",
+    "just voted"
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 97.85,
+   "beats": 5,
+   "crop": "1920:864:0:108",
+   "text": [
+    "GTA 6 won",
+    "9 Platinum awards"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 4,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 98.55,
+   "beats": 3,
+   "crop": "1920:864:0:108",
+   "text": [
+    "Lucia =",
+    "Best New Character"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 81.5,
+   "beats": 5,
+   "crop": "1920:864:0:108",
+   "hold": true
+  },
+  {
+   "src": "footage/concert_crowd_lights_1.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "Deserved?",
+    "YES or NO"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Deserved? YES or NO",
+  "seconds": 2.0
+ }
+}

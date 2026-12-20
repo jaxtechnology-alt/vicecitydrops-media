@@ -29,3 +29,5 @@ USED (don't repeat): 19 Dec trading cards, braai or GTA 6, Real or GTA 6 Round 2
 - "In-game phone meets real people" claim TikTok (Dallas Dwyer, 838K+ per Morning Honey via IBTimes) — unverified claim, don't copy; shows "can GTA 6 really do X?" hooks pull views.
 - Player-life role-play stories (mafia "protection money" RP, VGTimes 19 Dec) — needs gameplay; idea for Rudi clips later.
 Need from Rudi: still a 10 s phone clip of any funny in-game moment (unlocks relatable/RP formats with our own footage).
+
+USED 2026-12-20: GTA 6 just won 9 PlayStation awards (12:00), Florida is GTA 6 with no respawn (16:00), Leonida or Cape Town? Would you rather (19:00) — rendered + scheduled by the daily run.

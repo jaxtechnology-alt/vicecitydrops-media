@@ -1,0 +1,62 @@
+{
+ "out": "videos/2026-12-20_leonida-or-cape-town-would-you-rather.mp4",
+ "music": "music/ncs_cradles.mp3",
+ "music_start": 15,
+ "credit": "Footage: Rockstar, Pixabay | Music: NCS",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.0,
+   "beats": 5,
+   "text": [
+    "Would you rather..."
+   ],
+   "colors": [
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/alligator_swamp_3.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "1: Swim with",
+    "Leonida gators"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/penguins_beach_2.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "2: Swim with",
+    "Boulders penguins"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/cape_town_beach_1.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "1 or 2?",
+    "Comment"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Gators or penguins? 1 or 2",
+  "seconds": 2.0
+ }
+}
