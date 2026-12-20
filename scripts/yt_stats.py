@@ -15,6 +15,7 @@ while True:
     ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
     page = r.get("nextPageToken")
     if not page: break
+ids = list(dict.fromkeys(ids))  # playlist can list a video twice
 out = []
 for k in range(0, len(ids), 50):
     r = call(tok, "GET", "videos", {"part": "snippet,statistics,status,contentDetails", "id": ",".join(ids[k:k+50])})

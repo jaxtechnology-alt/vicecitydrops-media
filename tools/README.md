@@ -129,3 +129,10 @@ Example spec: shorts/EXAMPLE.json. Keep each day's spec in shorts/ so a Short ca
 
 - 18 Dec: the FOLLOW end card shows the blurred CONTINUATION of the last shot (~2 s more). Never end on T1 35.8 bridge (bikini close-up from ~37.3)
   or T1 11.0 beach (title text from 14.6): end on a Pixabay clip instead. T1 70.4 red muscle car: keep it under 2.3 s (lamp/violence from 72.8).
+
+## 12. YouTube per-video stats (added 20 Dec 2026, free)
+`youtube-stats` Action runs daily (~06:17 SAST) and on push of yt-stats/request-*.txt -> yt-stats/videos.json (every upload: privacy,
+duration, views, likes, comments) + yt-stats/duplicates.json (titles uploaded more than once). Use it for the weekly ranking instead of
+guessing from channel totals. 20 Dec: 18 public duplicate copies from the 7-14 Dec double uploads were set to private via yt-actions.
+- Still manual / ideas: IG+FB comment replies need a free Meta app Page token as a GitHub secret (Rudi); TikTok replies have no free API.
+  Windsor reads are paused (Free plan = 1 account, 5 connected) -> use vidIQ (vidiq_instagram_my_post_analytics, 5 credits) or Metricool.
