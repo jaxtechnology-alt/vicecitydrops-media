@@ -23,6 +23,15 @@ at least 2 of 3 Shorts/day in a format not used in the last 3 days. Never the sa
 Keep: Rudi 24 Nov FOLLOW end card + caption format (hook+emoji / question 👇 / 👉 Follow / 4-5 hashtags / credit), card time >= 0.4 s/word + 0.6 s,
 NCS/Mixkit music with credit. Never call AI-looking Pixabay clips "real footage"; a "real Florida" claim needs a source in the run notes.
 
+## Reply + interact (Rudi 20 Dec: "we need to answer the people that reply on our posts") — EVERY daily run, after scheduling
+- YouTube (free, tools/README.md 7): git pull, read comments/youtube.json, reply to EVERY genuine comment with weReplied=false and not in
+  replies/done.json (queue file replies/queue-YYYYMMDD-HHMM.json). Reply within the day, short, friendly, SA slang ok, end with a question
+  so they come back. Skip blank, insults, spam and political/culture-war bait (no arguing, no agreeing) — just leave those.
+- YouTube question comment: on each Short that went PUBLIC yesterday/today, post our own first comment with the Short's question
+  (queue item {"videoId": "...", "text": "..."}; same queue file). Comments on private/scheduled videos fail, so only public ones.
+- TikTok / Instagram / Facebook: we have NO free reply tool yet (vidIQ reply = YouTube only; Windsor reads paused; no TikTok connection).
+  Weekly review: check comment counts (Metricool TKPO09, vidIQ IG analytics) and list any real fan comments for Rudi to answer in-app.
+
 ## Posting
 - RUDI'S RULE (21 Nov, until he says stop): 3 Shorts EVERY day on ALL networks (YouTube, Instagram, Facebook, TikTok).
   Weekly review may change topics/times but not drop below 3/day. Never swap a Short for a text post.
