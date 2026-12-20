@@ -28,7 +28,8 @@ def fetch(tok):
         replies = [c["snippet"] for c in t.get("replies", {}).get("comments", [])]
         out.append({"threadId": t["id"], "videoId": s.get("videoId"), "author": top.get("authorDisplayName"),
                     "text": top.get("textOriginal"), "published": top.get("publishedAt"), "likes": top.get("likeCount"),
-                    "weReplied": any(c.get("authorChannelId", {}).get("value") == CHANNEL for c in replies)})
+                    "ours": top.get("authorChannelId", {}).get("value") == CHANNEL,
+                    "weReplied": top.get("authorChannelId", {}).get("value") == CHANNEL or any(c.get("authorChannelId", {}).get("value") == CHANNEL for c in replies)})
     json.dump(out, open("comments/youtube.json", "w"), indent=1, ensure_ascii=False)
     print(len(out), "threads")
 
