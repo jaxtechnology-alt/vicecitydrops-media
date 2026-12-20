@@ -642,5 +642,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-20_gta6-won-9-playstation-awards.mp4",
+  "ok": true,
+  "videoId": "EBMBPE1pQLY",
+  "url": "https://www.youtube.com/shorts/EBMBPE1pQLY",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-20T10:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-20_florida-no-respawn.mp4",
+  "ok": true,
+  "videoId": "AUD-fk_w3H0",
+  "url": "https://www.youtube.com/shorts/AUD-fk_w3H0",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-20T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-20_leonida-or-cape-town-would-you-rather.mp4",
+  "ok": true,
+  "videoId": "9Ey-yo4mU3U",
+  "url": "https://www.youtube.com/shorts/9Ey-yo4mU3U",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-20T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
