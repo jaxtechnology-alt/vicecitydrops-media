@@ -38,14 +38,22 @@ def post(tok):
     seen = {d["parentId"] for d in done}
     for f in sorted(glob.glob("replies/queue*.json")):
         for item in json.load(open(f)):
-            if item["parentId"] in seen:
+            # {"parentId": thread, "text"} = reply; {"videoId": our video, "text"} = our own top-level comment (question for viewers)
+            key = item.get("parentId") or "video:" + item["videoId"]
+            if key in seen:
                 continue
+            item = {**item, "parentId": key}
             try:
-                call(tok, "POST", "comments", {"part": "snippet"}, {"snippet": {"parentId": item["parentId"], "textOriginal": item["text"]}})
+                if key.startswith("video:"):
+                    call(tok, "POST", "commentThreads", {"part": "snippet"}, {"snippet": {"channelId": CHANNEL, "videoId": item["videoId"],
+                         "topLevelComment": {"snippet": {"textOriginal": item["text"]}}}})
+                else:
+                    call(tok, "POST", "comments", {"part": "snippet"}, {"snippet": {"parentId": key, "textOriginal": item["text"]}})
                 done.append({**item, "status": "posted"})
             except Exception as e:
-                done.append({**item, "status": f"error: {e}"})
-            seen.add(item["parentId"])
+                body = getattr(e, "read", lambda: b"")().decode()[:200]
+                done.append({**item, "status": f"error: {e} {body}"})
+            seen.add(key)
         os.remove(f)
     json.dump(done, open("replies/done.json", "w"), indent=1, ensure_ascii=False)
 
