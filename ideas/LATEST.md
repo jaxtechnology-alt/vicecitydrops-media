@@ -1,33 +1,36 @@
-# Ideas — Sun 20 Dec 2026 (launch +31, 5 days to Christmas; run ~05:40 SAST)
-vidIQ: 20 credits (not over ~20) -> skipped, WebSearch only. Windsor/IG + Metricool not checked. VGTimes article pages not readable. Slot 3: task says 19:00, STRATEGY this week says 20:30 — daily run decides.
-USED (don't repeat): 19 Dec trading cards, braai or GTA 6, Real or GTA 6 Round 2; 18 Dec Avengers star, socks POV, USA vs SA launch; 17 Dec snow, PS4 POV, Dezemba vs CT.
+# Ideas — Mon 21 Dec 2026 (launch +32, 4 days to Christmas; run ~05:40 SAST)
+vidIQ: 5 credits left until 14 Jan -> skipped. Windsor reads paused (plan limit), so IG CHECK could not pass: no Instagram data. Metricool not checked. Research = web only.
+SLOTS: task says 12:00/16:00/19:00; STRATEGY (20 Dec) moved the first slot to 13:00 from today — daily run follows STRATEGY.
+USED (don't repeat): 20 Dec PS awards, Florida no respawn, Would you rather; 19 Dec trading cards, braai or GTA 6, Real or GTA 6 R2; 18 Dec Avengers star, socks POV, USA vs SA launch.
 
 ## News today
-- VERIFIED (PlayStation Blog, 18 Dec): GTA VI won 9 of 19 Platinum awards at PS Blog GOTY 2026 (Best PS5 Game, Story, Graphics, Art Direction, Audio, Soundtrack, Accessibility, DualSense, Best New Character = Lucia). Rockstar also Studio of the Year; GTA Online Best Ongoing Game. Blog: "GTAVI is the biggest launch in PlayStation history". No single overall GOTY category. [PS Blog](https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/)
-- REPORTED (GTA Playbook 18 Dec): Panini x Rockstar GTA VI trading cards in US shops, Hobby box $299.99. Already used 19 Dec. [GTA Playbook](https://gtaplaybook.com/news/gta-6-panini-trading-cards-out-now/)
-- REPORT, not Rockstar (Bloomberg's Jason Schreier via Pure Xbox, 1 Dec): Rockstar talks of "sideways expansion" (more content/games on GTA 6 tech). Say "reportedly" only. [Pure Xbox](https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online)
-- Still true: latest patch 1.003.001 (8 Dec, Rockstar Support via GTA Playbook); no new Rockstar announcement 17-20 Dec; SA price R1,499 / R1,899 Ultimate (TechCentral). [TechCentral](https://techcentral.co.za/gta-6-retail-price-locked-in/283006/)
-- DON'T USE: Take-Two C&D to PC-port devs / VODKA / LMB ports, Japan/Australia "cut content" dataminer, kissing cop-escape trick (crime exploit, unread), ladder money glitch, Lucia cosplay/real-person looks, Ned Luke quote (swearing).
+- VERIFIED (Circana via GamesBeat + Kotaku, 17 Dec): GTA VI = biggest US game launch ever in dollar sales, and already the best-selling PS5 + Xbox Series game in the US. US Nov 2026 game spend $7.14B, +31%. GTA V climbed from No. 18 to No. 9. US data only; no GTA VI dollar figure given. [GamesBeat](https://gamesbeat.com/grand-theft-auto-vi-sets-records-for-november-and-every-other-month-circana/) · [Kotaku](https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026)
+- VERIFIED (CBR, 17 Dec): Rockstar x Sideshow announced official GTA VI sixth-scale figures. No price, date or characters confirmed (don't say Jason/Lucia are coming). [CBR](https://www.cbr.com/grand-theft-auto-gta-6-sideshow-figures/)
+- SA PRICE: PriceCheck shows a Takealot offer at R1,698 for the PS5 code-in-box (checked 18 Dec, edition not stated). Official SA price at pre-order was R1,499 / R1,899 Ultimate. No SA discount found. [PriceCheck](https://www.pricecheck.co.za/offers/257832270/Grand+Theft+Auto+Vi+PS5) · [MyBroadband](https://mybroadband.co.za/news/gaming/655647-gta-6-south-african-prices-revealed.html)
+- NOTHING NEW FOUND from Rockstar 18-21 Dec: no 4th patch, no GTA 6 Christmas content, no GTA VI Online date (latest patch still 1.003.001, 8 Dec). [GTA Playbook](https://gtaplaybook.com/gta6/official-news/)
+- DON'T USE: Iran ban (true, BBC via Yahoo 20 Dec, but political/culture-war comment bait), Online datamine (Gold Bars/crossplay leak), PC ports + cease-and-desist, kissing trick, ladder + wardrobe glitches, mods, DLC talk from an actor.
 
 ## Top 5 Short ideas
-1. PICK 12:00 — "Sony's own fans: GTA 6 won 9 🏆" (news/facts) ~12 s, loopable
-   Shots/cards: 1) T1 30.6-32.5 night city aerial 0-2.6s "Sony fans just voted 🏆"; 2) T2 96.2-98.4 Jason & Lucia (README 2b) 2.6-5.2s "GTA 6: 9 Platinum awards"; 3) concert_crowd_lights_1 5.2-7.8s "Lucia = Best New Character 💅"; 4) T1 32.7-34.0 neon strip 7.8-10.4s "Deserved? YES or NO 👇"; FOLLOW 10.4-12s.
-   Title: GTA 6 just won 9 PlayStation awards 🏆 #shorts | Q: "Deserved, or overrated? YES or NO 👇" | credit "Info: PlayStation Blog GOTY 2026".
-   Why: official + fresh (18 Dec), banked yesterday until verified — now verified; award posts did OK for us (GOTY IG 108, top-3 last week).
-2. PICK 16:00 — "Florida is GTA 6 with no respawn 🐊" (POV meme) — ALREADY RENDERED: videos/2026-12-20_florida-no-respawn.mp4 (15.0 s, spec shorts/2026-12-20_florida-no-respawn.json): alligator_swamp_1 / T1 23.4 speedboat / alligator_swamp_2 / flamingo_1 "Survive real Leonida? YES or NO".
-   Title: Florida is GTA 6 with no respawn 🐊 #shorts | Q: "Would you survive real Leonida? YES or NO 👇"
-   Why: STRATEGY format A (new 19 Dec push); "surprise discovery"/realism memes were the post-launch viral lane (19 Dec research); real-life footage = original, not a trailer montage. It is the day's 1 longer Short (15 s).
-3. PICK 19:00 — "Leonida or Cape Town? Would you rather 🇿🇦" (comparison, SA) ~12 s
-   Shots/cards: 1) alligator_swamp_3 0-2.6s "Would you rather… 🤔"; 2) alligator_swamp_3 (cont.) 2.6-5.0s "1: Swim with Leonida gators 🐊"; 3) penguins_beach_2 5.0-7.6s "2: Swim with Boulders penguins 🐧"; 4) split T1 11.0-14.4 beach aerial 7.6-10.4s "1 or 2? Comment 👇"; FOLLOW 10.4-12s.
-   Title: Leonida or Cape Town? Would you rather 🇿🇦 #shorts | Q: "1 gators or 2 penguins? 👇"
-   Why: format G, unused; Leonida-vs-CT is our best TT/IG lane (weather vs CT 450, Round 1 quiz 403); 2-option card on screen = comment bait.
-4. "Leonida vs Mzansi wildlife tier list" (comparison, SA) — BANK. Cards: "Most GTA animal? 🏆" (flamingo_2) / "Pelican food thief 🥪" (pelican_pier_1) / "Boulders penguin 🐧" (penguins_beach_1) / "Gator? Who's #1? 👇" (alligator_swamp_1). Format B; keep 4 cards, 12 s.
-5. "Mzansi subtitles: Jason edition 🇿🇦" (POV meme, SA) — BANK. Cards over no-dialogue trailer shots: README sec.2 trailer 25.78-27.1 Jason & Lucia in car "Jason when the taxi skips his stop" / T1 27.5-29.0 lowriders "Uncle's Corolla at the braai" / T1 35.8-37.3 bridge "Load-shedding hits at 99% 😭" / "Caption this 👇". Format E.
+1. PICK 12:00 (13:00 per STRATEGY) — "Higher or lower? GTA 6 edition 📈" (news/facts as a game) ~14 s, loopable
+   Shots/cards: 1) grandmother_laughing_2 (woman, hands to head) 0-3.0s "Higher or lower? GTA 6 edition"; 2) T1 70.4-72.5 red muscle car + T1 32.7-34.0 neon strip (hold) 3.0-6.0s "US game spend, November: $5 billion?"; 3) T1 31.3-32.5 night aerial + T1 23.4-24.7 speedboat (hold) 6.0-8.6s "HIGHER! $7.14 billion 😳"; 4) miami_night_neon_1 8.6-12.0s "GTA 5 still No. 9! Surprised? YES or NO 👇"; FOLLOW 12.0-14s.
+   Title: Higher or lower? GTA 6 broke a US record 📈 #shorts | Q: "Did you guess higher? YES or NO 👇" | credit "Data: Circana (US, Nov 2026)". $7.14B is ALL US game spending, not GTA 6 alone — say so in the caption.
+   Why: STRATEGY names these records as the big-news lane; the guess-the-number format is new for us; news hooks are our best YT openers (trading cards 352 views vs 24-121 for the others).
+2. PICK 16:00 — "Ouma is BACK on GTA 6 👵" (POV meme, SA family, part 2) ~14.5 s
+   Shots/cards: 1) grandmother_laughing_3 0-2.8s "Ouma is BACK on GTA 6"; 2) T1 70.4-72.5 red muscle car (+T1 65.7 dirt bikes, hold) 2.8-5.6s "Ouma: 'I drive nicely, my child'"; 3) T1 66.75-67.6 + 63.65-64.5 police chase aerials (+T1 32.7 neon strip, hold) 5.6-8.8s "'Tell them I'm a pensioner!' 🚓"; 4) barbecue_fire_2 8.8-12.4s "Lunch? 'Make toast.' Your Ouma? YES or NO 👇"; FOLLOW 12.4-14.4s.
+   Title: Ouma is back on GTA 6 👵🚓🇿🇦 #shorts | Q: "Would your Ouma outrun the cops? YES or NO 👇"
+   Why: part 1 was TikTok's best of last week (694 views); STRATEGY asks for "Ouma part 2"; family is home this week. Different opener from part 1 (Ouma's face first).
+3. PICK 19:00 — "GTA 5 you vs GTA 6 you 😴" (comparison, nostalgia) ~13.5 s
+   Shots/cards: 1) T2 96.2-98.4 Jason & Lucia (+T1 65.7-66.6 dirt bikes, hold) 0-3.0s "GTA 5 you vs GTA 6 you"; 2) old_video_game_1 3.0-5.8s "2013: played till sunrise 🌅"; 3) man_sleeping_couch_1 (man asleep; _2 and _3 are empty rooms) 5.8-8.6s "2026: asleep by 9:30 😴"; 4) T1 23.4-24.7 speedboat, then city_skyline_night_1 (hold) 8.6-11.5s "Which one are you? 1 or 2 👇"; FOLLOW 11.5-13.5s.
+   Title: GTA 5 you vs GTA 6 you 😴 #shorts | Q: "1 = till sunrise, 2 = asleep by 9:30. Which one? 👇"
+   Why: "2002 vs 2026" got 518 on TikTok, our best comparison; GTA 5 is back in the US top 10 so nostalgia is timely; two-option ending makes commenting easy. Banked since 17 Dec.
+4. "Leonida vs Mzansi animal tier list 🐧" (comparison, SA) — BANK for Tue/Wed (gators + penguins both ran yesterday). Cards: "Rank these animals 🏆" (alligator_swamp_1) / "B: pelican, steals your chips" (pelican_pier_1) / "A: flamingo, pure drip" (flamingo_2) / "S: CT penguin. Agree? YES or NO 👇" (penguins_beach_1).
+   Title: Leonida vs Mzansi animal tier list 🐧🇿🇦 #shorts | Q: "Who is S tier? 👇" | Why: quiz lane, unused format; CT-or-GTA6 got 31 TikTok likes.
+5. "Mzansi subtitles: Jason edition 🇿🇦" (POV meme, SA) — BANK. Cards: "GTA 6 with Mzansi subtitles" (launch trailer 25.78-27.1) / "'After robots, driver!'" (T1 27.5-29.0) / "'Eish, load-shedding at 99%'" (T1 35.8-37.2) / "Caption this 👇" (minibus_taxi_1).
+   Title: GTA 6 with Mzansi subtitles 🇿🇦😂 #shorts | Q: "Write the next subtitle 👇" | Why: STRATEGY third-slot format, never used; asks for a comment people enjoy writing.
 
-## Trending formats spotted (WebSearch only; no vidIQ/TikTok sound data today)
-- Relationship-chores meme: Facebook video "go find a new man" if your boyfriend did Jason's chores for Lucia (flowers, groceries) — IBTimes UK, 23 Nov, no view count [IBTimes](https://www.ibtimes.co.uk/gta-6-viral-video-jason-lucia-relationship-tasks-1833967). Partner-rules POV still fine; avoid the "she found out" angle (our weakest).
-- "In-game phone meets real people" claim TikTok (Dallas Dwyer, 838K+ per Morning Honey via IBTimes) — unverified claim, don't copy; shows "can GTA 6 really do X?" hooks pull views.
-- Player-life role-play stories (mafia "protection money" RP, VGTimes 19 Dec) — needs gameplay; idea for Rudi clips later.
-Need from Rudi: still a 10 s phone clip of any funny in-game moment (unlocks relatable/RP formats with our own footage).
-
-USED 2026-12-20: GTA 6 just won 9 PlayStation awards (12:00), Florida is GTA 6 with no respawn (16:00), Leonida or Cape Town? Would you rather (19:00) — rendered + scheduled by the daily run.
+## Trending formats spotted (web only; views as listed by Virlo, 20 Dec)
+- GTA 6 is past its peak: Virlo had every GTA 6 topic steady or fading on 19 Dec (peak 20 Nov). Its biggest videos are all launch-era, e.g. @gameforensics 21.4M (19 Nov). So lean on jokes and family, not "GTA 6 is here" posts. [Virlo](https://virlo.ai/trending/gta-6-memes)
+- "Dinner Dilemma" joke: a fake GTA 6 mission where Lucia must choose where to eat (SocialBee, no view count). Our version: fake SA missions, "Mission: find charcoal on 24 December". [SocialBee](https://socialbee.com/blog/trending-tiktok-memes/)
+- TikTok formats first seen 2-7 Dec: "Stop doing X" text lip-sync, "Take Me Home (4 Christmas)" sound (Olivia Rodrigo; in-app only, we can't add it). [Trendhaus](https://trendhaus.ai/tiktok-trends/month/2026-12)
+- No small-account over-performers or fresh sound data found this run (needs vidIQ credits).
+Need from Rudi: a 10 s phone clip of any funny in-game moment (unlocks the relatable formats with our own footage).
