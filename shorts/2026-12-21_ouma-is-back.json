@@ -1,0 +1,89 @@
+{
+ "out": "videos/2026-12-21_ouma-is-back.mp4",
+ "music": "music/ncs_onandon.mp3",
+ "music_start": 45,
+ "credit": "Footage: Rockstar, Pixabay | Music: NCS",
+ "shots": [
+  {
+   "src": "footage/grandmother_laughing_3.mp4",
+   "start": 1,
+   "beats": 9,
+   "text": [
+    "Ouma is BACK",
+    "on GTA 6"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ],
+   "pos": "bottom"
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.4,
+   "beats": 6,
+   "text": [
+    "I drive nicely,",
+    "my child"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.7,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 66.75,
+   "beats": 2,
+   "text": [
+    "Tell them",
+    "I'm a pensioner!"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 63.65,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.5,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/barbecue_fire_2.mp4",
+   "start": 1,
+   "beats": 11,
+   "text": [
+    "Lunch? Make toast.",
+    "Your Ouma? YES or NO"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Would your Ouma outrun the cops?",
+  "seconds": 2.0
+ }
+}

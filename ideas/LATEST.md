@@ -34,3 +34,5 @@ USED (don't repeat): 20 Dec PS awards, Florida no respawn, Would you rather; 19 
 - TikTok formats first seen 2-7 Dec: "Stop doing X" text lip-sync, "Take Me Home (4 Christmas)" sound (Olivia Rodrigo; in-app only, we can't add it). [Trendhaus](https://trendhaus.ai/tiktok-trends/month/2026-12)
 - No small-account over-performers or fresh sound data found this run (needs vidIQ credits).
 Need from Rudi: a 10 s phone clip of any funny in-game moment (unlocks the relatable formats with our own footage).
+
+USED 2026-12-21: Higher or lower? GTA 6 broke a US record (13:00), Ouma is back on GTA 6 (16:00), GTA 5 you vs GTA 6 you (19:00) — rendered + scheduled by the daily run. NOTE: "GTA V No. 18 to No. 9" could not be confirmed in 3 other reports, so it was left out of the Short.

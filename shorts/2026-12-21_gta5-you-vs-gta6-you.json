@@ -1,0 +1,83 @@
+{
+ "out": "videos/2026-12-21_gta5-you-vs-gta6-you.mp4",
+ "music": "music/mixkit_synthwave_173.mp3",
+ "music_start": 40,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 96.2,
+   "beats": 3,
+   "text": [
+    "GTA 5 you",
+    "vs GTA 6 you"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ff3caa"
+   ],
+   "crop": "1920:864:0:108"
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.7,
+   "beats": 1,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 71.3,
+   "beats": 1,
+   "hold": true
+  },
+  {
+   "src": "footage/old_video_game_1.mp4",
+   "start": 1,
+   "beats": 3,
+   "text": [
+    "2013: played",
+    "till sunrise"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/man_sleeping_couch_1.mp4",
+   "start": 1,
+   "beats": 3,
+   "text": [
+    "2026: asleep",
+    "by 9:30"
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 1,
+   "text": [
+    "Which one are you?",
+    "1 or 2"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/city_skyline_night_1.mp4",
+   "start": 1,
+   "beats": 4,
+   "hold": true
+  }
+ ],
+ "end_card": {
+  "question": "1 = sunrise, 2 = asleep",
+  "seconds": 2.0
+ }
+}
