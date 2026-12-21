@@ -687,5 +687,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-21_higher-or-lower-us-record.mp4",
+  "ok": true,
+  "videoId": "jp8JaSr7jD0",
+  "url": "https://www.youtube.com/shorts/jp8JaSr7jD0",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-21T11:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-21_ouma-is-back.mp4",
+  "ok": true,
+  "videoId": "wlTI1WAHG24",
+  "url": "https://www.youtube.com/shorts/wlTI1WAHG24",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-21T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-21_gta5-you-vs-gta6-you.mp4",
+  "ok": true,
+  "videoId": "AxgV-67g07w",
+  "url": "https://www.youtube.com/shorts/AxgV-67g07w",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-21T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
