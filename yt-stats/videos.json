@@ -1,42 +1,42 @@
 {
  "channel": {
-  "viewCount": "30136",
+  "viewCount": "29764",
   "subscriberCount": "7",
   "hiddenSubscriberCount": false,
-  "videoCount": "77"
+  "videoCount": "62"
  },
  "videos": [
   {
    "videoId": "9Ey-yo4mU3U",
    "title": "Leonida or Cape Town? Would you rather 🇿🇦 #shorts",
-   "publishedAt": "2026-12-20T06:25:21Z",
-   "publishAt": "2026-12-20T17:00:00Z",
-   "privacy": "private",
+   "publishedAt": "2026-12-20T17:00:35Z",
+   "publishAt": null,
+   "privacy": "public",
    "duration": "PT13S",
-   "views": 0,
-   "likes": 0,
+   "views": 955,
+   "likes": 7,
    "comments": 0
   },
   {
    "videoId": "AUD-fk_w3H0",
    "title": "Florida is GTA 6 with no respawn 🐊 #shorts",
-   "publishedAt": "2026-12-20T06:25:19Z",
-   "publishAt": "2026-12-20T14:00:00Z",
-   "privacy": "private",
+   "publishedAt": "2026-12-20T14:00:26Z",
+   "publishAt": null,
+   "privacy": "public",
    "duration": "PT16S",
-   "views": 0,
-   "likes": 0,
+   "views": 911,
+   "likes": 4,
    "comments": 0
   },
   {
    "videoId": "EBMBPE1pQLY",
    "title": "GTA 6 just won 9 PlayStation awards 🏆 #shorts",
-   "publishedAt": "2026-12-20T06:25:16Z",
-   "publishAt": "2026-12-20T10:00:00Z",
-   "privacy": "private",
+   "publishedAt": "2026-12-20T10:00:17Z",
+   "publishAt": null,
+   "privacy": "public",
    "duration": "PT15S",
-   "views": 0,
-   "likes": 0,
+   "views": 282,
+   "likes": 1,
    "comments": 0
   },
   {
@@ -46,9 +46,9 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 40,
+   "views": 73,
    "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   {
    "videoId": "3tQ0AKzRSqU",
@@ -57,9 +57,9 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT13S",
-   "views": 121,
+   "views": 120,
    "likes": 1,
-   "comments": 0
+   "comments": 1
   },
   {
    "videoId": "KUWDNQ2zNqg",
@@ -68,9 +68,9 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 352,
+   "views": 357,
    "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   {
    "videoId": "PJwEViPRK0w",
@@ -79,9 +79,9 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT19S",
-   "views": 24,
+   "views": 36,
    "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   {
    "videoId": "KTbfo2q3is0",
@@ -90,9 +90,9 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT21S",
-   "views": 93,
+   "views": 99,
    "likes": 2,
-   "comments": 0
+   "comments": 1
   },
   {
    "videoId": "kTIlTEJgssI",
@@ -103,7 +103,7 @@
    "duration": "PT21S",
    "views": 37,
    "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   {
    "videoId": "peQnVo8-EgA",
@@ -112,9 +112,9 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT17S",
-   "views": 127,
+   "views": 125,
    "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   {
    "videoId": "P1yn-zI6qBE",
@@ -123,9 +123,9 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 84,
+   "views": 83,
    "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   {
    "videoId": "dGve_-xYD0A",
@@ -136,7 +136,7 @@
    "duration": "PT15S",
    "views": 101,
    "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   {
    "videoId": "luj53Vf98fs",
@@ -167,7 +167,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT14S",
-   "views": 19,
+   "views": 20,
    "likes": 0,
    "comments": 0
   },
@@ -209,7 +209,7 @@
    "title": "Christmas in GTA 6 vs Christmas in Cape Town 🎄🇿🇦 #shorts",
    "publishedAt": "2026-12-14T18:30:23Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT20S",
    "views": 4,
    "likes": 0,
@@ -231,7 +231,7 @@
    "title": "She made me sign a GTA 6 contract 📝🇿🇦 #shorts",
    "publishedAt": "2026-12-14T14:00:26Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT17S",
    "views": 23,
    "likes": 0,
@@ -253,7 +253,7 @@
    "title": "GTA 6 was Google's #1 trending game of 2026 🌍 #shorts",
    "publishedAt": "2026-12-14T10:00:21Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT17S",
    "views": 0,
    "likes": 0,
@@ -286,7 +286,7 @@
    "title": "Real or GTA 6? Only one is the game 👀 #shorts",
    "publishedAt": "2026-12-13T17:00:23Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT19S",
    "views": 284,
    "likes": 0,
@@ -308,7 +308,7 @@
    "title": "When she sees your GTA 6 play time 😳 #shorts",
    "publishedAt": "2026-12-13T14:00:08Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT19S",
    "views": 0,
    "likes": 0,
@@ -330,7 +330,7 @@
    "title": "GTA 6's 51-track score is OUT 🎧🇿🇦 #shorts",
    "publishedAt": "2026-12-13T10:00:05Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT17S",
    "views": 72,
    "likes": 0,
@@ -341,7 +341,7 @@
    "title": "GTA 6 for Christmas: Standard or Ultimate? 🇿🇦 #shorts",
    "publishedAt": "2026-12-12T17:00:21Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT19S",
    "views": 2,
    "likes": 0,
@@ -374,7 +374,7 @@
    "title": "When she says GTA 6 is just a game 😤 #shorts",
    "publishedAt": "2026-12-12T14:00:01Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT20S",
    "views": 13,
    "likes": 0,
@@ -396,7 +396,7 @@
    "title": "Lucia's actress won — and called out AI 🎭 #shorts",
    "publishedAt": "2026-12-12T10:00:02Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT18S",
    "views": 987,
    "likes": 15,
@@ -440,7 +440,7 @@
    "title": "GTA 6 side quests vs Cape Town side quests 🇿🇦 #shorts",
    "publishedAt": "2026-12-10T17:00:32Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT20S",
    "views": 329,
    "likes": 2,
@@ -473,7 +473,7 @@
    "title": "All that for Lucia, but won't take the bin out 😤 #shorts",
    "publishedAt": "2026-12-10T14:00:01Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT21S",
    "views": 206,
    "likes": 0,
@@ -484,7 +484,7 @@
    "title": "GTA 6 music goes LIVE tonight — 2:30am SA time 🎤 #shorts",
    "publishedAt": "2026-12-10T10:00:38Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT18S",
    "views": 69,
    "likes": 0,
@@ -506,7 +506,7 @@
    "title": "GTA 6 weather vs Cape Town weather ☀️🌧️ #shorts",
    "publishedAt": "2026-12-09T17:00:22Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT18S",
    "views": 194,
    "likes": 0,
@@ -539,21 +539,10 @@
    "title": "Waking up at 2:30am for GTA 6 at The Game Awards ⏰ #shorts",
    "publishedAt": "2026-12-09T14:00:09Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT19S",
    "views": 180,
    "likes": 1,
-   "comments": 0
-  },
-  {
-   "videoId": "dV-8TITTSxk",
-   "title": "GTA 6 just updated — here's what's fixed 🛠️ #shorts",
-   "publishedAt": "2026-12-09T10:00:29Z",
-   "publishAt": null,
-   "privacy": "public",
-   "duration": "PT19S",
-   "views": 127,
-   "likes": 3,
    "comments": 0
   },
   {
@@ -585,7 +574,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 353,
+   "views": 354,
    "likes": 8,
    "comments": 0
   },
@@ -594,7 +583,7 @@
    "title": "Uncle Waffles is on GTA 6 radio 🇿🇦 #shorts",
    "publishedAt": "2026-12-08T10:00:29Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT19S",
    "views": 10,
    "likes": 0,
@@ -607,7 +596,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT19S",
-   "views": 921,
+   "views": 923,
    "likes": 8,
    "comments": 0
   },
@@ -616,7 +605,7 @@
    "title": "GTA 6: what are you stealing first? 🏍️ #shorts",
    "publishedAt": "2026-12-07T21:10:15Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT15S",
    "views": 0,
    "likes": 0,
@@ -638,11 +627,11 @@
    "title": "POV: she found out who Lucia is 😤 #shorts",
    "publishedAt": "2026-12-07T20:40:23Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT19S",
    "views": 802,
    "likes": 5,
-   "comments": 1
+   "comments": 0
   },
   {
    "videoId": "M4DhyLxCMXU",
@@ -660,7 +649,7 @@
    "title": "Only 1.7% have finished GTA 6. Me: 🛍️ #shorts",
    "publishedAt": "2026-12-07T20:10:32Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT19S",
    "views": 5,
    "likes": 0,
@@ -816,7 +805,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT12S",
-   "views": 455,
+   "views": 456,
    "likes": 2,
    "comments": 0
   },
@@ -849,7 +838,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT11S",
-   "views": 2499,
+   "views": 2517,
    "likes": 15,
    "comments": 2
   },
