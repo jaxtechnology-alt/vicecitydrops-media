@@ -1,11 +1,66 @@
 {
  "channel": {
-  "viewCount": "29764",
-  "subscriberCount": "7",
+  "viewCount": "30025",
+  "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "63"
+  "videoCount": "65"
  },
  "videos": [
+  {
+   "videoId": "jQcQLseQMxs",
+   "title": "Leonida vs Mzansi animal tier list 🐧🇿🇦 #shorts",
+   "publishedAt": "2026-12-22T06:24:55Z",
+   "publishAt": "2026-12-22T17:00:00Z",
+   "privacy": "private",
+   "duration": "PT16S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "videoId": "75r5JLGwkis",
+   "title": "That cousin who 'only wants to watch' 👀🇿🇦 #shorts",
+   "publishedAt": "2026-12-22T06:24:53Z",
+   "publishAt": "2026-12-22T14:00:00Z",
+   "privacy": "private",
+   "duration": "PT15S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "videoId": "TpbK4L4nqz8",
+   "title": "GTA 6 Christmas: fact or cap? 🎄 #shorts",
+   "publishedAt": "2026-12-22T06:24:51Z",
+   "publishAt": "2026-12-22T11:00:00Z",
+   "privacy": "private",
+   "duration": "PT16S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "videoId": "AxgV-67g07w",
+   "title": "GTA 5 you vs GTA 6 you 😴 #shorts",
+   "publishedAt": "2026-12-21T17:00:15Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT14S",
+   "views": 128,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "videoId": "wlTI1WAHG24",
+   "title": "Ouma is back on GTA 6 👵🚓🇿🇦 #shorts",
+   "publishedAt": "2026-12-21T14:00:28Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT15S",
+   "views": 9,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "videoId": "jp8JaSr7jD0",
    "title": "Higher or lower? GTA 6 broke a US record 📈 #shorts",
@@ -13,29 +68,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 2,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "videoId": "AxgV-67g07w",
-   "title": "GTA 5 you vs GTA 6 you 😴 #shorts",
-   "publishedAt": "2026-12-21T06:29:22Z",
-   "publishAt": "2026-12-21T17:00:00Z",
-   "privacy": "private",
-   "duration": "PT14S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "videoId": "wlTI1WAHG24",
-   "title": "Ouma is back on GTA 6 👵🚓🇿🇦 #shorts",
-   "publishedAt": "2026-12-21T06:29:19Z",
-   "publishAt": "2026-12-21T14:00:00Z",
-   "privacy": "private",
-   "duration": "PT15S",
-   "views": 0,
+   "views": 96,
    "likes": 0,
    "comments": 0
   },
@@ -46,8 +79,8 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT13S",
-   "views": 957,
-   "likes": 7,
+   "views": 951,
+   "likes": 6,
    "comments": 1
   },
   {
@@ -57,7 +90,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 917,
+   "views": 910,
    "likes": 4,
    "comments": 1
   },
@@ -68,7 +101,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 282,
+   "views": 281,
    "likes": 1,
    "comments": 1
   },
@@ -101,7 +134,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 357,
+   "views": 358,
    "likes": 0,
    "comments": 1
   },
@@ -299,7 +332,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT17S",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0
   },
@@ -524,17 +557,6 @@
    "comments": 0
   },
   {
-   "videoId": "MhYP7U9EmhY",
-   "title": "GTA 6 music goes LIVE tonight — 2:30am SA time 🎤 #shorts",
-   "publishedAt": "2026-12-10T10:00:37Z",
-   "publishAt": null,
-   "privacy": "public",
-   "duration": "PT18S",
-   "views": 118,
-   "likes": 1,
-   "comments": 0
-  },
-  {
    "videoId": "6Ra-P1u6jok",
    "title": "GTA 6 weather vs Cape Town weather ☀️🌧️ #shorts",
    "publishedAt": "2026-12-09T17:00:22Z",
@@ -554,6 +576,17 @@
    "duration": "PT18S",
    "views": 436,
    "likes": 5,
+   "comments": 0
+  },
+  {
+   "videoId": "m1-3wfPigtw",
+   "title": "Waking up at 2:30am for GTA 6 at The Game Awards ⏰ #shorts",
+   "publishedAt": "2026-12-09T14:00:28Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT19S",
+   "views": 297,
+   "likes": 0,
    "comments": 0
   },
   {
@@ -750,7 +783,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT19S",
-   "views": 1362,
+   "views": 1368,
    "likes": 26,
    "comments": 1
   },
@@ -871,8 +904,8 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT11S",
-   "views": 2522,
-   "likes": 15,
+   "views": 2532,
+   "likes": 16,
    "comments": 2
   },
   {
