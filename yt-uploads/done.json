@@ -732,5 +732,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-22_gta6-christmas-fact-or-cap.mp4",
+  "ok": true,
+  "videoId": "TpbK4L4nqz8",
+  "url": "https://www.youtube.com/shorts/TpbK4L4nqz8",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-22T11:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-22_cousin-only-wants-to-watch.mp4",
+  "ok": true,
+  "videoId": "75r5JLGwkis",
+  "url": "https://www.youtube.com/shorts/75r5JLGwkis",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-22T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-22_animal-tier-list.mp4",
+  "ok": true,
+  "videoId": "jQcQLseQMxs",
+  "url": "https://www.youtube.com/shorts/jQcQLseQMxs",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-22T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
