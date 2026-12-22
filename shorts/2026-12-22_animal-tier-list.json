@@ -1,0 +1,65 @@
+{
+ "out": "videos/2026-12-22_animal-tier-list.mp4",
+ "music": "music/mixkit_hip-hop_258.mp3",
+ "music_start": 30,
+ "credit": "Footage: Pixabay | Music: Mixkit (free license)",
+ "shots": [
+  {
+   "src": "footage/alligator_swamp_1.mp4",
+   "start": 0.5,
+   "beats": 9,
+   "text": [
+    "Leonida vs Mzansi",
+    "animal tier list"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "footage/pelican_pier_3.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "B: pelican,",
+    "steals your chips"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/flamingo_2.mp4",
+   "start": 1,
+   "beats": 9,
+   "text": [
+    "A: flamingo,",
+    "pure Vice City drip"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/penguins_beach_1.mp4",
+   "start": 0.5,
+   "beats": 11,
+   "text": [
+    "S: Cape Town penguin",
+    "Agree? YES or NO"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ],
+   "pos": "bottom"
+  }
+ ],
+ "end_card": {
+  "question": "S tier: gator or penguin?",
+  "seconds": 2.0
+ }
+}

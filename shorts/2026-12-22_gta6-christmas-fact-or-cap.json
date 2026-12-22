@@ -1,0 +1,76 @@
+{
+ "out": "videos/2026-12-22_gta6-christmas-fact-or-cap.mp4",
+ "music": "music/mixkit_synthwave_159.mp3",
+ "music_start": 30,
+ "credit": "Info: Rockstar via MassivelyOP, Men's Journal | Footage: Rockstar, Pixabay",
+ "shots": [
+  {
+   "src": "footage/snow_city_night_1.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "GTA 6 Christmas:",
+    "fact or cap?"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.8,
+   "beats": 2,
+   "text": [
+    "Snow in Leonida?",
+    "CAP: not official"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.5,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 2,
+   "text": [
+    "Christmas update?",
+    "CAP: none announced"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/snow_city_night_2.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "Snow in GTA Online?",
+    "FACT: till 6 Jan"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ff3caa"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Snow in Leonida? YES or NO",
+  "seconds": 2.0
+ }
+}
