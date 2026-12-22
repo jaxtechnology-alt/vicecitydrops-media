@@ -40,3 +40,4 @@
 | 2026-12-15 | Save money: unused extensions on your phone bill | Paying for empty desks? | NOT POSTED (Windsor reads paused, account check failed) | NOT POSTED (Windsor reads paused, account check failed) |
 | 2026-12-17 | none (no new post made) | 'Paying for empty desks?' from 15 Dec still waiting | NOT POSTED (Windsor reads paused, account check failed) | NOT POSTED (Windsor reads paused, account check failed) |
 | 2026-12-19 | none (no new post made) | 'Paying for empty desks?' from 15 Dec still waiting | NOT POSTED (Windsor reads paused, account check failed) | NOT POSTED (Windsor reads paused, account check failed) |
+| 2026-12-22 | none (no new post made) | 'Paying for empty desks?' from 15 Dec still waiting | NOT POSTED (Windsor reads paused, account check failed) | NOT POSTED (Windsor reads paused, account check failed) |
