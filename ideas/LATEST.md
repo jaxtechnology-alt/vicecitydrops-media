@@ -32,3 +32,4 @@ Formats today: "3 numbers" countdown (NEW), Christmas Eve family mission POV (fa
 - Fake-mission jokes (Lucia "Dinner Dilemma", SocialBee) -> idea 2. GTA 6 topics fading overall since 20 Nov peak (Virlo), so family/holiday jokes beat plain news.
 - No small-account outliers or sound data this run (no vidIQ credits).
 Need from Rudi: a 10 s phone clip of a funny in-game moment; ideas/CLIPPING.md still missing, so no streamer clips.
+USED 2026-12-23: GTA 6 after 5 weeks: 3 numbers (13:00) | POV: Ma's Christmas Eve mission (16:00) | Real or GTA 6? Round 3 (19:00) — made, scheduled on YT + vidIQ

@@ -1,0 +1,88 @@
+{
+ "out": "videos/2026-12-23_gta6-3-numbers.mp4",
+ "music": "music/ncs_royalty.mp3",
+ "music_start": 40,
+ "credit": "Info: Circana, PlayStation Blog, FINCHANNEL | Music: NCS",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 4,
+   "text": [
+    "GTA 6 after 5 weeks:",
+    "3 numbers"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.0,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.8,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 3,
+   "text": [
+    "#3: biggest US",
+    "launch EVER 💰"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.5,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/concert_crowd_lights_1.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "#2: 9 PlayStation",
+    "awards 🏆"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/snow_city_night_1.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "#1: ZERO snow",
+    "updates ❄️"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Snow update? YES or NO",
+  "seconds": 2.0
+ }
+}

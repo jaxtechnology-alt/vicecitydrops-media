@@ -1,0 +1,68 @@
+{
+ "out": "videos/2026-12-23_real-or-gta6-round-3.mp4",
+ "music": "music/mixkit_hip-hop_260.mp3",
+ "music_start": 60,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/beach_people_summer_1.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "Real or GTA 6?",
+    "Round 3 🤔"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "footage/florida_keys_bridge_2.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "1: Real or GTA? 🤔"
+   ],
+   "colors": [
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/ltc.mp4",
+   "start": 4.6,
+   "crop": "1920:960:0:60",
+   "beats": 2,
+   "text": [
+    "2: Real or GTA? 🤔"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/ltc.mp4",
+   "start": 13.58,
+   "crop": "1920:960:0:60",
+   "beats": 1,
+   "hold": true
+  },
+  {
+   "src": "footage/florida_keys_bridge_1.mp4",
+   "start": 2,
+   "beats": 5,
+   "text": [
+    "1 = REAL Florida 🌴",
+    "2 = GTA 6 🎮"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#3cf0ff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Got both right? YES or NO",
+  "seconds": 2.0
+ }
+}

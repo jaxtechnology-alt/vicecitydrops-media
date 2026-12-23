@@ -1,0 +1,82 @@
+{
+ "out": "videos/2026-12-23_mas-christmas-eve-mission.mp4",
+ "music": "music/mixkit_synthwave_173.mp3",
+ "music_start": 40,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/angry_woman_phone_1.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "POV: Ma's Christmas",
+    "Eve mission 🛒"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "footage/crowd_walking_street_2.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "Objective: find",
+    "gammon on 24 Dec"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 66.75,
+   "beats": 1,
+   "text": [
+    "Mall parking:",
+    "5 STARS WANTED"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 63.65,
+   "beats": 1,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.7,
+   "beats": 1,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.4,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/minibus_taxi_1.mp4",
+   "start": 2,
+   "beats": 4,
+   "text": [
+    "Mission failed:",
+    "no ice. Relate? 👇"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "What did your Ma send you to buy?",
+  "seconds": 2.0
+ }
+}
