@@ -3,9 +3,20 @@
   "viewCount": "30876",
   "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "68"
+  "videoCount": "69"
  },
  "videos": [
+  {
+   "videoId": "dLa3ZDYWfGI",
+   "title": "GTA 6 after 5 weeks: 3 numbers 📊 #shorts",
+   "publishedAt": "2026-12-23T11:00:08Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT14S",
+   "views": 23,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "videoId": "B1ItY7j2WQk",
    "title": "Real or GTA 6? Round 3 🤔 #shorts",
@@ -29,26 +40,15 @@
    "comments": 0
   },
   {
-   "videoId": "dLa3ZDYWfGI",
-   "title": "GTA 6 after 5 weeks: 3 numbers 📊 #shorts",
-   "publishedAt": "2026-12-23T06:27:24Z",
-   "publishAt": "2026-12-23T11:00:00Z",
-   "privacy": "private",
-   "duration": "PT14S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "videoId": "jQcQLseQMxs",
    "title": "Leonida vs Mzansi animal tier list 🐧🇿🇦 #shorts",
    "publishedAt": "2026-12-22T17:00:26Z",
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 13,
+   "views": 16,
    "likes": 1,
-   "comments": 0
+   "comments": 1
   },
   {
    "videoId": "75r5JLGwkis",
@@ -57,9 +57,9 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 406,
-   "likes": 3,
-   "comments": 0
+   "views": 519,
+   "likes": 4,
+   "comments": 1
   },
   {
    "videoId": "TpbK4L4nqz8",
@@ -68,9 +68,9 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 459,
+   "views": 465,
    "likes": 4,
-   "comments": 0
+   "comments": 1
   },
   {
    "videoId": "AxgV-67g07w",
@@ -937,7 +937,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT11S",
-   "views": 2558,
+   "views": 2563,
    "likes": 16,
    "comments": 2
   },
