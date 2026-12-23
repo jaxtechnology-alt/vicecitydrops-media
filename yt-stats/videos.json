@@ -1,11 +1,66 @@
 {
  "channel": {
-  "viewCount": "30025",
-  "subscriberCount": "8",
+  "viewCount": "30876",
+  "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "66"
+  "videoCount": "68"
  },
  "videos": [
+  {
+   "videoId": "B1ItY7j2WQk",
+   "title": "Real or GTA 6? Round 3 🤔 #shorts",
+   "publishedAt": "2026-12-23T06:27:28Z",
+   "publishAt": "2026-12-23T17:00:00Z",
+   "privacy": "private",
+   "duration": "PT15S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "videoId": "VmXQvxJ01nk",
+   "title": "POV: Ma's Christmas Eve mission 🛒🇿🇦 #shorts",
+   "publishedAt": "2026-12-23T06:27:26Z",
+   "publishAt": "2026-12-23T14:00:00Z",
+   "privacy": "private",
+   "duration": "PT15S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "videoId": "dLa3ZDYWfGI",
+   "title": "GTA 6 after 5 weeks: 3 numbers 📊 #shorts",
+   "publishedAt": "2026-12-23T06:27:24Z",
+   "publishAt": "2026-12-23T11:00:00Z",
+   "privacy": "private",
+   "duration": "PT14S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "videoId": "jQcQLseQMxs",
+   "title": "Leonida vs Mzansi animal tier list 🐧🇿🇦 #shorts",
+   "publishedAt": "2026-12-22T17:00:26Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT16S",
+   "views": 13,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "videoId": "75r5JLGwkis",
+   "title": "That cousin who 'only wants to watch' 👀🇿🇦 #shorts",
+   "publishedAt": "2026-12-22T14:00:05Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT15S",
+   "views": 406,
+   "likes": 3,
+   "comments": 0
+  },
   {
    "videoId": "TpbK4L4nqz8",
    "title": "GTA 6 Christmas: fact or cap? 🎄 #shorts",
@@ -13,30 +68,8 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 11,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "videoId": "jQcQLseQMxs",
-   "title": "Leonida vs Mzansi animal tier list 🐧🇿🇦 #shorts",
-   "publishedAt": "2026-12-22T06:24:55Z",
-   "publishAt": "2026-12-22T17:00:00Z",
-   "privacy": "private",
-   "duration": "PT16S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "videoId": "75r5JLGwkis",
-   "title": "That cousin who 'only wants to watch' 👀🇿🇦 #shorts",
-   "publishedAt": "2026-12-22T06:24:53Z",
-   "publishAt": "2026-12-22T14:00:00Z",
-   "privacy": "private",
-   "duration": "PT15S",
-   "views": 0,
-   "likes": 0,
+   "views": 459,
+   "likes": 4,
    "comments": 0
   },
   {
@@ -46,7 +79,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT14S",
-   "views": 128,
+   "views": 123,
    "likes": 0,
    "comments": 1
   },
@@ -57,7 +90,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "comments": 1
   },
@@ -90,7 +123,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 980,
+   "views": 979,
    "likes": 4,
    "comments": 1
   },
@@ -266,7 +299,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 83,
+   "views": 85,
    "likes": 1,
    "comments": 0
   },
@@ -332,7 +365,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT17S",
-   "views": 3,
+   "views": 2,
    "likes": 0,
    "comments": 0
   },
@@ -524,17 +557,6 @@
    "comments": 0
   },
   {
-   "videoId": "6PqdGaNawkM",
-   "title": "All that for Lucia, but won't take the bin out 😤 #shorts",
-   "publishedAt": "2026-12-10T14:00:13Z",
-   "publishAt": null,
-   "privacy": "public",
-   "duration": "PT21S",
-   "views": 564,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "videoId": "Edgnpp57hs8",
    "title": "All that for Lucia, but won't take the bin out 😤 #shorts",
    "publishedAt": "2026-12-10T14:00:01Z",
@@ -554,6 +576,17 @@
    "duration": "PT18S",
    "views": 69,
    "likes": 0,
+   "comments": 0
+  },
+  {
+   "videoId": "MhYP7U9EmhY",
+   "title": "GTA 6 music goes LIVE tonight — 2:30am SA time 🎤 #shorts",
+   "publishedAt": "2026-12-10T10:00:37Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT18S",
+   "views": 118,
+   "likes": 1,
    "comments": 0
   },
   {
@@ -904,7 +937,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT11S",
-   "views": 2538,
+   "views": 2558,
    "likes": 16,
    "comments": 2
   },
