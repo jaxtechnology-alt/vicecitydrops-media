@@ -777,5 +777,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-23_gta6-3-numbers.mp4",
+  "ok": true,
+  "videoId": "dLa3ZDYWfGI",
+  "url": "https://www.youtube.com/shorts/dLa3ZDYWfGI",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-23T11:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-23_mas-christmas-eve-mission.mp4",
+  "ok": true,
+  "videoId": "VmXQvxJ01nk",
+  "url": "https://www.youtube.com/shorts/VmXQvxJ01nk",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-23T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-23_real-or-gta6-round-3.mp4",
+  "ok": true,
+  "videoId": "B1ItY7j2WQk",
+  "url": "https://www.youtube.com/shorts/B1ItY7j2WQk",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-23T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
