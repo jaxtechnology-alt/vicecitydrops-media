@@ -21,7 +21,7 @@ Formats today: "3 numbers" countdown (NEW), Christmas Eve family mission POV (fa
    Title: POV: Ma's Christmas Eve mission 🛒🇿🇦 #shorts | Q: "What did your Ma send you to buy? 👇"
    Why: family POV = our best lane (Ouma TT 694, Christmas Day IG 142/FB 243); 24 Dec last-minute shopping is universal in SA; GTA "mission" framing = the Dinner Dilemma fake-mission joke (SocialBee) with our SA twist; open question invites comments.
 3. PICK 19:00 — "Real or GTA 6? Round 3 🤔" (comparison/quiz) ~13 s
-   Shots/cards: 1) beach_people_summer_1 (people) 0-2.6s "Real or GTA 6? Round 3"; 2) art_deco_building_2 2.6-5.2s "1: Real or GTA? 🤔"; 3) T1 3.0-6.2 marina aerial 5.2-7.8s "2: Real or GTA? 🤔"; 4) florida_keys_bridge_1 7.8-11.0s "1 REAL Miami, 2 GTA 6. Got it? YES or NO 👇"; FOLLOW 11.0-13s.
+   Shots/cards: 1) beach_people_summer_1 (people) 0-2.6s "Real or GTA 6? Round 3"; 2) art_deco_building_2 2.6-5.2s "1: Real or GTA? 🤔"; 3) launch trailer (README sec.2) 3.0-6.2 marina aerial 5.2-7.8s "2: Real or GTA? 🤔"; 4) florida_keys_bridge_1 7.8-11.0s "1 REAL Miami, 2 GTA 6. Got it? YES or NO 👇"; FOLLOW 11.0-13s.
    Title: Real or GTA 6? Round 3 🤔 #shorts | Q: "Did you get both right? YES or NO 👇"
    Why: quiz lane (Real-or-GTA R2 IG 137; CT-or-GTA6 31 TT likes = most of the week); 4 days rest since R2. Only call art_deco "real Miami" if its Pixabay page says Miami — else "real Florida-style".
 4. "GTA 6 with Mzansi subtitles 🇿🇦😂" (POV meme, SA) — BANK (still unused). Cards: launch trailer 25.78-27.1 "GTA 6 with Mzansi subtitles" / T1 27.5-29.0 "'After robots, driver!'" / T1 35.8-37.3 "'Eish, load-shedding at 99%'" / minibus_taxi_2 "Caption this 👇". Q: "Write the next subtitle 👇".
