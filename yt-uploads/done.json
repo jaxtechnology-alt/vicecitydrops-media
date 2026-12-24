@@ -822,5 +822,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-24_gta6-2027-whats-confirmed.mp4",
+  "ok": true,
+  "videoId": "qKPk0U4Ky1A",
+  "url": "https://www.youtube.com/shorts/qKPk0U4Ky1A",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-24T11:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-24_everyone-plays-gta6-except-me.mp4",
+  "ok": true,
+  "videoId": "C1izhENDIW8",
+  "url": "https://www.youtube.com/shorts/C1izhENDIW8",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-24T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-24_pick-your-christmas.mp4",
+  "ok": true,
+  "videoId": "BeYqhIeZbyk",
+  "url": "https://www.youtube.com/shorts/BeYqhIeZbyk",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-24T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
