@@ -1,11 +1,66 @@
 {
  "channel": {
-  "viewCount": "30876",
-  "subscriberCount": "9",
+  "viewCount": "32842",
+  "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "69"
+  "videoCount": "71"
  },
  "videos": [
+  {
+   "videoId": "BeYqhIeZbyk",
+   "title": "Pick your Christmas: Los Santos, Leonida or SA? 🎄 #shorts",
+   "publishedAt": "2026-12-24T06:32:36Z",
+   "publishAt": "2026-12-24T17:00:00Z",
+   "privacy": "private",
+   "duration": "PT16S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "videoId": "C1izhENDIW8",
+   "title": "In my house everyone plays GTA 6 except me 🎄🇿🇦 #shorts",
+   "publishedAt": "2026-12-24T06:32:34Z",
+   "publishAt": "2026-12-24T14:00:00Z",
+   "privacy": "private",
+   "duration": "PT15S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "videoId": "qKPk0U4Ky1A",
+   "title": "GTA 6 in 2027: what's actually confirmed? 📅 #shorts",
+   "publishedAt": "2026-12-24T06:32:33Z",
+   "publishAt": "2026-12-24T11:00:00Z",
+   "privacy": "private",
+   "duration": "PT16S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "videoId": "B1ItY7j2WQk",
+   "title": "Real or GTA 6? Round 3 🤔 #shorts",
+   "publishedAt": "2026-12-23T17:00:33Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT15S",
+   "views": 877,
+   "likes": 14,
+   "comments": 1
+  },
+  {
+   "videoId": "VmXQvxJ01nk",
+   "title": "POV: Ma's Christmas Eve mission 🛒🇿🇦 #shorts",
+   "publishedAt": "2026-12-23T14:00:20Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT15S",
+   "views": 58,
+   "likes": 0,
+   "comments": 1
+  },
   {
    "videoId": "dLa3ZDYWfGI",
    "title": "GTA 6 after 5 weeks: 3 numbers 📊 #shorts",
@@ -13,31 +68,9 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT14S",
-   "views": 23,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "videoId": "B1ItY7j2WQk",
-   "title": "Real or GTA 6? Round 3 🤔 #shorts",
-   "publishedAt": "2026-12-23T06:27:28Z",
-   "publishAt": "2026-12-23T17:00:00Z",
-   "privacy": "private",
-   "duration": "PT15S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "videoId": "VmXQvxJ01nk",
-   "title": "POV: Ma's Christmas Eve mission 🛒🇿🇦 #shorts",
-   "publishedAt": "2026-12-23T06:27:26Z",
-   "publishAt": "2026-12-23T14:00:00Z",
-   "privacy": "private",
-   "duration": "PT15S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
+   "views": 885,
+   "likes": 4,
+   "comments": 1
   },
   {
    "videoId": "jQcQLseQMxs",
@@ -46,8 +79,8 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 16,
-   "likes": 1,
+   "views": 35,
+   "likes": 3,
    "comments": 1
   },
   {
@@ -57,8 +90,8 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 519,
-   "likes": 4,
+   "views": 703,
+   "likes": 6,
    "comments": 1
   },
   {
@@ -68,7 +101,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 465,
+   "views": 460,
    "likes": 4,
    "comments": 1
   },
@@ -123,7 +156,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 979,
+   "views": 977,
    "likes": 4,
    "comments": 1
   },
@@ -557,6 +590,17 @@
    "comments": 0
   },
   {
+   "videoId": "6PqdGaNawkM",
+   "title": "All that for Lucia, but won't take the bin out 😤 #shorts",
+   "publishedAt": "2026-12-10T14:00:13Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT21S",
+   "views": 564,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "videoId": "Edgnpp57hs8",
    "title": "All that for Lucia, but won't take the bin out 😤 #shorts",
    "publishedAt": "2026-12-10T14:00:01Z",
@@ -816,7 +860,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT19S",
-   "views": 1368,
+   "views": 1369,
    "likes": 26,
    "comments": 1
   },
@@ -937,7 +981,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT11S",
-   "views": 2563,
+   "views": 2571,
    "likes": 16,
    "comments": 2
   },
