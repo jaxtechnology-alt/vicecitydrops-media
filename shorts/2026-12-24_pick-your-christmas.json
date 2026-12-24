@@ -1,0 +1,77 @@
+{
+ "out": "videos/2026-12-24_pick-your-christmas.mp4",
+ "music": "music/mixkit_synthwave_131.mp3",
+ "music_start": 30,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/grandmother_laughing_2.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "Pick your Christmas 🎄",
+    "1, 2 or 3?"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/snow_city_night_1.mp4",
+   "start": 3,
+   "beats": 6,
+   "text": [
+    "1: GTA Online snow",
+    "+ free car ❄️"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.2,
+   "beats": 3,
+   "text": [
+    "2: Leonida",
+    "30°C, zero snow 🌴"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 140.2,
+   "crop": "1920:864:0:108",
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/cape_town_aerial_1.mp4",
+   "start": 1,
+   "beats": 3,
+   "text": [
+    "3: Mzansi",
+    "braai + beach 🇿🇦"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/cape_town_beach_3.mp4",
+   "start": 2,
+   "beats": 2,
+   "hold": true
+  }
+ ],
+ "end_card": {
+  "question": "1, 2 or 3?",
+  "seconds": 2.0
+ }
+}

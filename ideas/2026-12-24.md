@@ -33,3 +33,4 @@ Formats today: "confirmed checklist" (news), "In this town everyone..." trend te
 - Sounds: "boom clap" sped-up (3.2M videos, peak), "Christmas" Cipta Santika & neozilla (1.5M). In-app only; business accounts may only get the Commercial Music Library (Kompozy). [Kompozy](https://kompozy.io/roundups/trending-tiktok-songs-december-2026)
 - No small-account GTA outliers this run (no vidIQ credits).
 Need from Rudi: a 10 s phone clip of a funny in-game moment; ideas/CLIPPING.md still missing, so no streamer clips.
+USED 2026-12-24: GTA 6 in 2027: what's actually confirmed? (13:00) | In my house everyone plays GTA 6 except me (16:00) | Pick your Christmas: Los Santos, Leonida or SA? (19:00)

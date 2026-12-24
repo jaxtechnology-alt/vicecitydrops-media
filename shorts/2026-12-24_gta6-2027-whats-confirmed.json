@@ -1,0 +1,109 @@
+{
+ "out": "videos/2026-12-24_gta6-2027-whats-confirmed.mp4",
+ "music": "music/ncs_invincible.mp3",
+ "music_start": 15,
+ "credit": "Footage: Rockstar, Pixabay | Music: NCS",
+ "shots": [
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 96.1,
+   "crop": "1920:864:0:108",
+   "beats": 4,
+   "text": [
+    "GTA 6 in 2027:",
+    "what's CONFIRMED?"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 2,
+   "text": [
+    "Story DLC / 5 chapters?",
+    "NOT announced"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 141.95,
+   "crop": "1920:864:0:108",
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 63.65,
+   "beats": 1,
+   "text": [
+    "GTA 6 Online date?",
+    "NOT announced"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.7,
+   "beats": 1,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 66.75,
+   "beats": 1,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 118.0,
+   "crop": "1920:864:0:108",
+   "beats": 1,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.6,
+   "beats": 1,
+   "hold": true
+  },
+  {
+   "src": "footage/loading_progress_bar_1.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "PC version? Not",
+    "announced. Want it? 👇"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "PC, Online or story DLC first?",
+  "seconds": 2.0
+ }
+}

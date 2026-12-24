@@ -1,0 +1,82 @@
+{
+ "out": "videos/2026-12-24_everyone-plays-gta6-except-me.mp4",
+ "music": "music/mixkit_hip-hop_257.mp3",
+ "music_start": 60,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/grandmother_laughing_3.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "In my house everyone",
+    "plays GTA 6… 🎄"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.35,
+   "beats": 3,
+   "text": [
+    "Ouma: 5 stars",
+    "before lunch"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.7,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 63.6,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 2,
+   "text": [
+    "Cousins:",
+    "'one more mission'"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.4,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "footage/barbecue_fire_3.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "…except me. I'm on",
+    "braai duty. Relate? 😭"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Who hogs the controller in your house?",
+  "seconds": 2.0
+ }
+}
