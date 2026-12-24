@@ -1,11 +1,22 @@
 {
  "channel": {
   "viewCount": "32842",
-  "subscriberCount": "10",
+  "subscriberCount": "11",
   "hiddenSubscriberCount": false,
   "videoCount": "71"
  },
  "videos": [
+  {
+   "videoId": "qKPk0U4Ky1A",
+   "title": "GTA 6 in 2027: what's actually confirmed? 📅 #shorts",
+   "publishedAt": "2026-12-24T11:00:40Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT16S",
+   "views": 25,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "videoId": "BeYqhIeZbyk",
    "title": "Pick your Christmas: Los Santos, Leonida or SA? 🎄 #shorts",
@@ -29,25 +40,14 @@
    "comments": 0
   },
   {
-   "videoId": "qKPk0U4Ky1A",
-   "title": "GTA 6 in 2027: what's actually confirmed? 📅 #shorts",
-   "publishedAt": "2026-12-24T06:32:33Z",
-   "publishAt": "2026-12-24T11:00:00Z",
-   "privacy": "private",
-   "duration": "PT16S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "videoId": "B1ItY7j2WQk",
    "title": "Real or GTA 6? Round 3 🤔 #shorts",
    "publishedAt": "2026-12-23T17:00:33Z",
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 877,
-   "likes": 14,
+   "views": 914,
+   "likes": 15,
    "comments": 1
   },
   {
@@ -79,7 +79,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 35,
+   "views": 38,
    "likes": 3,
    "comments": 1
   },
@@ -90,8 +90,8 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 703,
-   "likes": 6,
+   "views": 845,
+   "likes": 5,
    "comments": 1
   },
   {
@@ -101,7 +101,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 460,
+   "views": 467,
    "likes": 4,
    "comments": 1
   },
@@ -255,7 +255,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 83,
+   "views": 87,
    "likes": 0,
    "comments": 1
   },
@@ -693,7 +693,7 @@
    "title": "GTA 6 just updated — here's what's fixed 🛠️ #shorts",
    "publishedAt": "2026-12-09T10:00:06Z",
    "publishAt": null,
-   "privacy": "public",
+   "privacy": "private",
    "duration": "PT19S",
    "views": 114,
    "likes": 0,
@@ -981,7 +981,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT11S",
-   "views": 2571,
+   "views": 2579,
    "likes": 16,
    "comments": 2
   },
