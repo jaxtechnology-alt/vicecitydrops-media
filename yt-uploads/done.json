@@ -867,5 +867,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-25_only-11-percent-finished.mp4",
+  "ok": true,
+  "videoId": "Ih5pyBN10BM",
+  "url": "https://www.youtube.com/shorts/Ih5pyBN10BM",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-25T11:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-25_christmas-lunch-vs-one-more-mission.mp4",
+  "ok": true,
+  "videoId": "Vs8ID6Sq9Vo",
+  "url": "https://www.youtube.com/shorts/Vs8ID6Sq9Vo",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-25T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-25_christmas-asked-for-vs-got.mp4",
+  "ok": true,
+  "videoId": "AnqZgU98ya0",
+  "url": "https://www.youtube.com/shorts/AnqZgU98ya0",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-25T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
