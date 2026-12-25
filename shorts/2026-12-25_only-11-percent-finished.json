@@ -1,0 +1,96 @@
+{
+ "out": "videos/2026-12-25_only-11-percent-finished.mp4",
+ "music": "music/ncs_royalty.mp3",
+ "music_start": 40,
+ "credit": "Data: PSNProfiles/Dexerto | Footage: Rockstar, Pixabay | Music: NCS",
+ "shots": [
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 96.2,
+   "crop": "1920:864:0:108",
+   "beats": 4,
+   "text": [
+    "Only 11% finished",
+    "GTA 6 😳"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 98.55,
+   "crop": "1920:864:0:108",
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 3,
+   "text": [
+    "Chapter 1: 66% ✅",
+    "Chapter 3: 28%"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.6,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 3,
+   "text": [
+    "Final mission:",
+    "only 11% 🏁"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.7,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 66.75,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/man_sleeping_couch_2.mp4",
+   "start": 1,
+   "beats": 11,
+   "text": [
+    "Me: still in Chapter 2 😭",
+    "Where are YOU? 👇"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Chapter 1, 2, 3, 4 or DONE?",
+  "seconds": 2.0
+ }
+}

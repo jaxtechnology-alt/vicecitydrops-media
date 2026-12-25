@@ -1,0 +1,83 @@
+{
+ "out": "videos/2026-12-25_christmas-lunch-vs-one-more-mission.mp4",
+ "music": "music/mixkit_hip-hop_260.mp3",
+ "music_start": 60,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/christmas_family_dinner_2.mp4",
+   "start": 0.5,
+   "beats": 7,
+   "text": [
+    "POV: Christmas lunch",
+    "is ready 🍗"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/barbecue_fire_2.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "Ma: 'Come eat",
+    "NOW!' 😤"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 66.75,
+   "beats": 2,
+   "text": [
+    "Me: one more mission",
+    "(40 min later) 🚓"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 63.65,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.7,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.4,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "footage/grandmother_laughing_1.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "Ouma ate my plate 😭",
+    "Relate? 👇"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Lunch or one more mission?",
+  "seconds": 2.0
+ },
+ "bpm": 147.6
+}

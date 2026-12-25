@@ -1,0 +1,74 @@
+{
+ "out": "videos/2026-12-25_christmas-asked-for-vs-got.mp4",
+ "music": "music/mixkit_synthwave_173.mp3",
+ "music_start": 40,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/christmas_family_dinner_3.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "Christmas: asked for",
+    "vs got 🎁"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ],
+   "crop": "405:720:100:0"
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 96.2,
+   "crop": "1920:864:0:108",
+   "beats": 3,
+   "text": [
+    "Asked for:",
+    "GTA 6 🎮"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t2c.mp4",
+   "start": 140.2,
+   "crop": "1920:864:0:108",
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "footage/christmas_gift_opening_1.mp4",
+   "start": 2,
+   "beats": 6,
+   "text": [
+    "Got: chocolates",
+    "+ socks 🧦"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/retro_tv_1.mp4",
+   "start": 1,
+   "beats": 11,
+   "text": [
+    "+ 10 min on the TV 😂",
+    "Relate? 👇"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Got GTA 6 for Christmas? YES or NO",
+  "seconds": 2.0
+ },
+ "bpm": 161.4
+}
