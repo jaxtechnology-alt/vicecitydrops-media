@@ -1,11 +1,33 @@
 {
  "channel": {
-  "viewCount": "32842",
-  "subscriberCount": "11",
+  "viewCount": "34601",
+  "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "71"
+  "videoCount": "73"
  },
  "videos": [
+  {
+   "videoId": "BeYqhIeZbyk",
+   "title": "Pick your Christmas: Los Santos, Leonida or SA? 🎄 #shorts",
+   "publishedAt": "2026-12-24T17:00:06Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT16S",
+   "views": 422,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "videoId": "C1izhENDIW8",
+   "title": "In my house everyone plays GTA 6 except me 🎄🇿🇦 #shorts",
+   "publishedAt": "2026-12-24T14:00:03Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT15S",
+   "views": 95,
+   "likes": 1,
+   "comments": 0
+  },
   {
    "videoId": "qKPk0U4Ky1A",
    "title": "GTA 6 in 2027: what's actually confirmed? 📅 #shorts",
@@ -13,31 +35,9 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 25,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "videoId": "BeYqhIeZbyk",
-   "title": "Pick your Christmas: Los Santos, Leonida or SA? 🎄 #shorts",
-   "publishedAt": "2026-12-24T06:32:36Z",
-   "publishAt": "2026-12-24T17:00:00Z",
-   "privacy": "private",
-   "duration": "PT16S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "videoId": "C1izhENDIW8",
-   "title": "In my house everyone plays GTA 6 except me 🎄🇿🇦 #shorts",
-   "publishedAt": "2026-12-24T06:32:34Z",
-   "publishAt": "2026-12-24T14:00:00Z",
-   "privacy": "private",
-   "duration": "PT15S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
+   "views": 873,
+   "likes": 8,
+   "comments": 2
   },
   {
    "videoId": "B1ItY7j2WQk",
@@ -46,8 +46,8 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 914,
-   "likes": 15,
+   "views": 1001,
+   "likes": 17,
    "comments": 1
   },
   {
@@ -57,7 +57,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 58,
+   "views": 49,
    "likes": 0,
    "comments": 1
   },
@@ -79,7 +79,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 38,
+   "views": 39,
    "likes": 3,
    "comments": 1
   },
@@ -90,7 +90,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 845,
+   "views": 844,
    "likes": 5,
    "comments": 1
   },
@@ -101,7 +101,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 467,
+   "views": 478,
    "likes": 4,
    "comments": 1
   },
@@ -255,7 +255,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 87,
+   "views": 88,
    "likes": 0,
    "comments": 1
   },
@@ -739,7 +739,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT19S",
-   "views": 923,
+   "views": 924,
    "likes": 8,
    "comments": 0
   },
@@ -981,7 +981,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT11S",
-   "views": 2579,
+   "views": 2582,
    "likes": 16,
    "comments": 2
   },
