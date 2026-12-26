@@ -42,3 +42,4 @@
 | 2026-12-19 | none (no new post made) | 'Paying for empty desks?' from 15 Dec still waiting | NOT POSTED (Windsor reads paused, account check failed) | NOT POSTED (Windsor reads paused, account check failed) |
 | 2026-12-22 | none (no new post made) | 'Paying for empty desks?' from 15 Dec still waiting | NOT POSTED (Windsor reads paused, account check failed) | NOT POSTED (Windsor reads paused, account check failed) |
 | 2026-12-24 | none (no new post made) | 'Paying for empty desks?' from 15 Dec still waiting (save for first working day after Christmas) | NOT POSTED (Windsor reads paused, account check failed) | NOT POSTED (Windsor reads paused, account check failed) |
+| 2026-12-26 | none (no new post made) | 'Paying for empty desks?' from 15 Dec still waiting | NOT POSTED (Windsor reads paused, account check failed) | NOT POSTED (Windsor reads paused, account check failed) |
