@@ -912,5 +912,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-26_gta5-869-days-gta6-21.mp4",
+  "ok": true,
+  "videoId": "84bzK0Linyg",
+  "url": "https://www.youtube.com/shorts/84bzK0Linyg",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-26T11:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-26_can-i-play-gta6-on-my.mp4",
+  "ok": true,
+  "videoId": "U6S55PyE9dA",
+  "url": "https://www.youtube.com/shorts/U6S55PyE9dA",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-26T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-26_cape-town-or-gta6-round-2.mp4",
+  "ok": true,
+  "videoId": "WBXr0YFN4vg",
+  "url": "https://www.youtube.com/shorts/WBXr0YFN4vg",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-26T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
