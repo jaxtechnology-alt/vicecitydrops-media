@@ -3,9 +3,20 @@
   "viewCount": "36554",
   "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "76"
+  "videoCount": "77"
  },
  "videos": [
+  {
+   "videoId": "84bzK0Linyg",
+   "title": "GTA 5 took 869 days. GTA 6 took 21 😳 #shorts",
+   "publishedAt": "2026-12-26T11:00:18Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT15S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "videoId": "WBXr0YFN4vg",
    "title": "Cape Town or GTA 6? Round 2 🇿🇦 #shorts",
@@ -29,17 +40,6 @@
    "comments": 0
   },
   {
-   "videoId": "84bzK0Linyg",
-   "title": "GTA 5 took 869 days. GTA 6 took 21 😳 #shorts",
-   "publishedAt": "2026-12-26T06:23:47Z",
-   "publishAt": "2026-12-26T11:00:00Z",
-   "privacy": "private",
-   "duration": "PT15S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "videoId": "AnqZgU98ya0",
    "title": "Christmas: what I asked for vs what I got 🎁 #shorts",
    "publishedAt": "2026-12-25T17:00:25Z",
@@ -48,7 +48,7 @@
    "duration": "PT14S",
    "views": 489,
    "likes": 3,
-   "comments": 0
+   "comments": 1
   },
   {
    "videoId": "Vs8ID6Sq9Vo",
@@ -59,7 +59,7 @@
    "duration": "PT14S",
    "views": 160,
    "likes": 1,
-   "comments": 0
+   "comments": 1
   },
   {
    "videoId": "Ih5pyBN10BM",
@@ -68,9 +68,9 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 902,
+   "views": 903,
    "likes": 19,
-   "comments": 2
+   "comments": 3
   },
   {
    "videoId": "BeYqhIeZbyk",
@@ -79,7 +79,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 501,
+   "views": 502,
    "likes": 2,
    "comments": 1
   },
@@ -90,7 +90,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 133,
+   "views": 135,
    "likes": 1,
    "comments": 1
   },
@@ -101,7 +101,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 871,
+   "views": 954,
    "likes": 8,
    "comments": 3
   },
@@ -321,7 +321,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 88,
+   "views": 89,
    "likes": 0,
    "comments": 1
   },
@@ -915,7 +915,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT19S",
-   "views": 1373,
+   "views": 1375,
    "likes": 27,
    "comments": 1
   },
@@ -1036,7 +1036,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT11S",
-   "views": 2587,
+   "views": 2589,
    "likes": 16,
    "comments": 2
   },
