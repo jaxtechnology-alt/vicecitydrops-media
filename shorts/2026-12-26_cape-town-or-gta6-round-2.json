@@ -1,0 +1,64 @@
+{
+ "out": "videos/2026-12-26_cape-town-or-gta6-round-2.mp4",
+ "music": "music/mixkit_synthwave_159.mp3",
+ "music_start": 30,
+ "credit": "Footage: Rockstar Games trailer, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/cape_town_beach_1.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "Cape Town or GTA 6?"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.2,
+   "beats": 3,
+   "text": [
+    "1"
+   ],
+   "pos": "middle"
+  },
+  {
+   "src": "footage/table_mountain_2.mp4",
+   "start": 1,
+   "beats": 3,
+   "text": [
+    "2"
+   ],
+   "pos": "middle"
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 3.0,
+   "beats": 3,
+   "text": [
+    "3"
+   ],
+   "pos": "middle"
+  },
+  {
+   "src": "footage/cape_town_aerial_1.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "Answers: 1 GTA",
+    "2 CPT · 3 GTA"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffd65a"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "How many did you get right? 0-3",
+  "seconds": 2.0
+ }
+}

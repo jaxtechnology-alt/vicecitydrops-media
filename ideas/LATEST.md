@@ -31,3 +31,5 @@ Formats today: record race "869 days vs 21" (NEW), "Can I play GTA 6 on my…?" 
 - "Can I play GTA 6 on my ___" Google-search + "nooo" audio meme (Insider Gaming) -> idea 2. [Insider Gaming](https://insider-gaming.com/what-is-the-can-i-play-gta-6-on-my-trend-viral-tiktok-meme/)
 - "Lucia will appreciate this" couple meme + "we got ___ before GTA 6" template (B&T, 2 Dec) -> possible later POV. [B&T](https://www.bandt.com.au/tiktok-trends-we-finally-got-gta-6-robert-pattinson-got-every-job/)
 Need from Rudi: a 10 s phone clip of any funny in-game moment; ideas/CLIPPING.md still missing, so no streamer clips.
+
+USED 2026-12-26: "GTA 5 took 869 days. GTA 6 took 21" (13:00), "Can I play GTA 6 on my..." (16:00), "Cape Town or GTA 6? Round 2" (19:00) — made + scheduled by daily run.

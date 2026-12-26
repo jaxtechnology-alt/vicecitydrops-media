@@ -1,0 +1,77 @@
+{
+ "out": "videos/2026-12-26_can-i-play-gta6-on-my.mp4",
+ "music": "music/mixkit_hip-hop_257.mp3",
+ "music_start": 30,
+ "credit": "Footage: Pixabay | Music: Mixkit (free license)",
+ "shots": [
+  {
+   "src": "footage/phone_notification_1.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "Can I play GTA 6",
+    "on my..."
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "footage/retro_tv_1.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "...Ouma's 1998 TV?",
+    "NO ❌"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "footage/minibus_taxi_2.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "...taxi to Bellville?",
+    "NO ❌"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "footage/loading_progress_bar_1.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "...in load-shedding?",
+    "NOOO ❌"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "footage/grandmother_laughing_1.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "Your turn:",
+    "finish it 👇"
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Can I play GTA 6 on my ___?",
+  "seconds": 2.0
+ }
+}
