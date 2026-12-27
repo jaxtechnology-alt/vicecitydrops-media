@@ -957,5 +957,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-27_mzansi-on-gta6-radio.mp4",
+  "ok": true,
+  "videoId": "aBq1mhbNTB8",
+  "url": "https://www.youtube.com/shorts/aBq1mhbNTB8",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-27T11:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-27_what-day-is-it-pov.mp4",
+  "ok": true,
+  "videoId": "qIzCYNBRonU",
+  "url": "https://www.youtube.com/shorts/qIzCYNBRonU",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-27T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-27_real-florida-or-gta6-r4.mp4",
+  "ok": true,
+  "videoId": "vFj-2NiYvM4",
+  "url": "https://www.youtube.com/shorts/vFj-2NiYvM4",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-27T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
