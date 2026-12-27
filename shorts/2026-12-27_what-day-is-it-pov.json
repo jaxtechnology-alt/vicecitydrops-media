@@ -1,0 +1,76 @@
+{
+ "out": "videos/2026-12-27_what-day-is-it-pov.mp4",
+ "music": "music/mixkit_hip-hop_262.mp3",
+ "music_start": 60,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit (free license)",
+ "shots": [
+  {
+   "src": "footage/grandmother_laughing_2.mp4",
+   "start": 4,
+   "beats": 8,
+   "text": [
+    "POV: 27 Dec.",
+    "What day is it? 🤷"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 3,
+   "text": [
+    "Breakfast:",
+    "GTA 6 🎮"
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.7,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 3,
+   "text": [
+    "Lunch:",
+    "leftovers + GTA 6"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.4,
+   "beats": 4,
+   "hold": true
+  },
+  {
+   "src": "footage/grandmother_laughing_3.mp4",
+   "start": 1,
+   "beats": 9,
+   "text": [
+    "Ouma: 'Aren't you going",
+    "back to work?' 😭"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "What day do YOU go back to work?",
+  "seconds": 2.0
+ }
+}

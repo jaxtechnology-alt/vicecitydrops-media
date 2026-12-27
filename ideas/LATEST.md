@@ -31,3 +31,5 @@ Formats today: "Did you know?" SA fact (NEW), "what day is it?" dead-week POV (N
 - News cycle this week = modded snow + fan PC ports (VGTimes): audiences want "is it real?" answers -> quiz/fact formats, never mod footage.
 - Holiday templates still live: "In this town everyone … except me" (Virlo) and "Can I play GTA 6 on my ___" (Insider Gaming). No sound data (no vidIQ credits).
 Need from Rudi: a 10 s phone clip of any funny in-game moment; ideas/CLIPPING.md still missing, so no streamer clips.
+
+USED 2026-12-27: Did you know Mzansi is on the GTA 6 radio? (13:00) | POV: the days between Christmas and New Year (16:00) | Real Florida or GTA 6? R4 (19:00) — made + scheduled by daily run

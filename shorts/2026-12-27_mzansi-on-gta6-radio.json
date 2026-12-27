@@ -1,0 +1,70 @@
+{
+ "out": "videos/2026-12-27_mzansi-on-gta6-radio.mp4",
+ "music": "music/ncs_heroestonight.mp3",
+ "music_start": 70,
+ "credit": "Info: Arise News, RouteNote | Rockstar, Pixabay | NCS",
+ "shots": [
+  {
+   "src": "footage/people_dancing_car_2.mp4",
+   "start": 1,
+   "beats": 9,
+   "text": [
+    "Did you know",
+    "Mzansi is in GTA 6? 🇿🇦"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 3,
+   "text": [
+    "Radio station:",
+    "AfroBank FM 📻"
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "footage/concert_crowd_lights_3.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "DJ Lag + Kamo Mphela",
+    "'Shay'sana' 🔥"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "footage/miami_night_neon_2.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "Gqom in Vice City 😮‍💨",
+    "Who's next? 👇"
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Which SA artist should be next?",
+  "seconds": 2.0
+ }
+}
