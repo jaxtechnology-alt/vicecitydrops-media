@@ -1,11 +1,22 @@
 {
  "channel": {
   "viewCount": "37512",
-  "subscriberCount": "11",
+  "subscriberCount": "12",
   "hiddenSubscriberCount": false,
-  "videoCount": "79"
+  "videoCount": "80"
  },
  "videos": [
+  {
+   "videoId": "aBq1mhbNTB8",
+   "title": "Did you know Mzansi is on the GTA 6 radio? 🇿🇦 #shorts",
+   "publishedAt": "2026-12-27T11:00:34Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT16S",
+   "views": 41,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "videoId": "vFj-2NiYvM4",
    "title": "Real Florida or GTA 6? Bet you can't get 3/3 🌴 #shorts",
@@ -29,24 +40,13 @@
    "comments": 0
   },
   {
-   "videoId": "aBq1mhbNTB8",
-   "title": "Did you know Mzansi is on the GTA 6 radio? 🇿🇦 #shorts",
-   "publishedAt": "2026-12-27T06:26:45Z",
-   "publishAt": "2026-12-27T11:00:00Z",
-   "privacy": "private",
-   "duration": "PT16S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "videoId": "WBXr0YFN4vg",
    "title": "Cape Town or GTA 6? Round 2 🇿🇦 #shorts",
    "publishedAt": "2026-12-26T17:00:36Z",
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 175,
+   "views": 191,
    "likes": 1,
    "comments": 1
   },
@@ -57,8 +57,8 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 546,
-   "likes": 16,
+   "views": 568,
+   "likes": 17,
    "comments": 1
   },
   {
@@ -68,7 +68,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 314,
+   "views": 320,
    "likes": 7,
    "comments": 1
   },
@@ -101,8 +101,8 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 965,
-   "likes": 25,
+   "views": 979,
+   "likes": 24,
    "comments": 3
   },
   {
@@ -959,7 +959,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT19S",
-   "views": 1374,
+   "views": 1378,
    "likes": 27,
    "comments": 1
   },
@@ -1080,7 +1080,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT11S",
-   "views": 2612,
+   "views": 2623,
    "likes": 16,
    "comments": 2
   },
