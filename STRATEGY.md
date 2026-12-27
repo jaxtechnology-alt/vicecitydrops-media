@@ -35,8 +35,8 @@ NCS/Mixkit music with credit. Never call AI-looking Pixabay clips "real footage"
 ## Posting
 - RUDI'S RULE (21 Nov, until he says stop): 3 Shorts EVERY day on ALL networks (YouTube, Instagram, Facebook, TikTok).
   Weekly review may change topics/times but not drop below 3/day. Never swap a Short for a text post.
-- TIMES (SAST): 13:00, 16:00, 19:00 (= 11:00Z, 14:00Z, 17:00Z) — unchanged. 21-26 Dec the 13:00 slot won on YT (4 of the top 4 incl. 2 at
-  13:00) and FB; 16:00 was weakest on YT (avg ~300). Put the strongest idea (numbers lane) at 13:00, quiz at 19:00, third slot at 16:00.
+- TIMES (SAST): 13:00, 16:00, 19:00 (= 11:00Z, 14:00Z, 17:00Z) — unchanged. 21-26 Dec the 13:00 slot won on YT (3 of the top 4 Shorts) and FB; 16:00 was weakest on YT (avg ~240). Put
+  the strongest idea (numbers lane) at 13:00, quiz at 19:00, third slot at 16:00.
   31 Dec: keep 13/16/19 (no midnight post). 1 Jan holiday: same times.
 - YouTube: push yt-uploads/<new>.json ONCE (publishAt UTC) and do NOT dispatch the workflow (tools/README.md 4b).
   FB/IG/TikTok: vidIQ social posting with publishAt (free; 63/63 completed or scheduled 21-27 Dec, 0 failed). Metricool = backup only.
