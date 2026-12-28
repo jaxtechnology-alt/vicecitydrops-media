@@ -1,35 +1,33 @@
-# Ideas — Sun 27 Dec 2026 ("dead week" Sunday; launch +38; run ~05:40 SAST)
+# Ideas — Mon 28 Dec 2026 (New Year week; launch +39; run ~05:40 SAST)
 vidIQ: 0 credits (resets 14 Jan) -> skipped. Windsor/Metricool not checked -> no post data. Research = web only. Slots per STRATEGY: 13:00 / 16:00 / 19:00.
-USED (don't repeat): 26 Dec 869-vs-21 record race, can-I-play-on-my search meme, CT or GTA 6 R2; 25 Dec 11% stat poll, Christmas lunch POV, asked-vs-got; 24 Dec confirmed checklist, everyone-except-me, pick your Christmas.
-Formats today: "Did you know?" SA fact (NEW), "what day is it?" dead-week POV (NEW), Real Florida or GTA 6? quiz R4 (quiz lane; last Real-or-GTA was 23 Dec) -> 2 of 3 new. No Leonida-vs-CT side-by-side.
+USED (don't repeat): 27 Dec Mzansi-on-the-radio, what-day-is-it POV, Real Florida R4; 26 Dec 869-vs-21, can-I-play-on-my, CT or GTA 6 R2; 25 Dec 11% poll, Christmas lunch POV, asked-vs-got.
+Formats today: "2026 in 3 numbers" reverse countdown (NEW), "2002 me vs 2026 me" nostalgia POV (NEW), Real city or GTA 6? R5 night (quiz lane) -> 2 of 3 new.
 
 ## News today
-- VERIFIED (GTA Playbook, Rockstar Support log): still no GTA 6 patch after 1.003.001 on 8 Dec; earlier patches 23 Nov + 30 Nov. Nothing official from Rockstar/Take-Two dated 24-27 Dec. [GTA Playbook](https://gtaplaybook.com/gta6/official-news/)
-- SPECULATION (Game Rant, 26 Dec): "4 January" is only Game Rant's guess for the next patch (past patches landed Mon/Tue); "Rockstar hasn't stuck to an official GTA 6 update schedule". Say "maybe", never "confirmed". [Game Rant](https://gamerant.com/gta-6-future-updates-release-january-4-2027/)
-- REPORTED (Arise News 23 Nov; RouteNote 18 Nov, from Rockstar's radio preview): AfroBank FM is hosted by Burna Boy + Palms Trax and plays DJ Lag & Robot Boii feat. Kamo Mphela "Shay'sana"; Arise also lists Uncle Waffles "Wadibusa" and Major League DJz. Only "Shay'sana" is double-sourced -> name only that one on screen. [Arise](https://www.arise.tv/south-african-djs-uncle-waffles-dj-lag-others-feature-on-gta-6-soundtrack/) · [RouteNote](https://routenote.com/radar/gta-6-afrobank-fm-tracklist-every-confirmed-song-and-artist/)
-- VERIFIED (Take-Two, 20 Nov): 32.5M sold before launch, $3.79B day-one retail — still the only official sales figures. SA RRP still R1,499 / R1,899 Ultimate (TechCentral). No new SA deal found. [TechCentral](https://techcentral.co.za/gta-6-retail-price-locked-in/283006/)
-- DON'T USE (VGTimes 23-26 Dec): fan PC ports (VODKA, Tequila, Redline, takedowns), SixM mod, GTA 5-map mod, "aged-up Jason/Lucia clones", missing-vehicle datamine, Lucia hairstyle claim, actor death threats.
+- VERIFIED (no change): nothing official from Rockstar/Take-Two dated 24-28 Dec; newest patch still TU 930.087.001 / PS5 1.003.001 on 8 Dec. [GTA Playbook](https://gtaplaybook.com/gta6/official-news/) · [GTA6 Times](https://gta6times.com/gta-6/updates)
+- VERIFIED (Take-Two, 20 Nov): 32.5M sold before launch, $3.79B day-one retail — still the only official sales numbers. [Gizbot year review](https://www.gizbot.com/gaming/news/gta-6-2026-year-in-review-biggest-moments-sales-game-awards-130347.html)
+- VERIFIED (The Game Awards, 10 Dec): GTA 6 won Game of the Year + 8 awards in total; Manni L. Perez (Lucia) won Best Performance. [The Loadout](https://theloadout.com/gta-6-wins-game-of-the-year-and-8-awards-at-the-game-awards-2026) · [IBTimes](https://www.ibtimes.co.uk/gta-vi-wins-game-year-game-awards-2026-1838245)
+- COMPANY CLAIM (Akamai blog 22 Dec, via GTA6 Times 25 Dec): ~1,990 PB (nearly 2 exabytes) delivered to consoles 9-19 Nov, 70% before unlock; launch-week DDoS peak 471 Gbps, downloads not interrupted. Say "Akamai says". [GTA6 Times](https://gta6times.com/news/gta-6-launch-week-ddos-attacks-akamai-downloads)
+- Circana (via Gizbot 19 Dec): best US sales start of any game ever — no unit figures published. SA: no new local deal/news found; RRP R1,499 / R1,899 Ultimate (TechCentral). DON'T USE: fan PC ports (CNF, VIPT, Redline, VODKA), GTA 5-map mod, Jason clothes glitch, vignette datamine, SixM trademark, Xbox handheld mod, "aged-up clones" (VGTimes 25-27 Dec).
 
 ## Top 5 Short ideas
-1. PICK 13:00 — "Mzansi is IN GTA 6 🇿🇦📻" (news/facts, "Did you know?") ~13.5 s
-   Shots/cards: 1) people_dancing_car_2 (person) 0-2.6s "Did you know Mzansi is in GTA 6? 🇿🇦"; 2) T1 32.7-34.0 neon strip 2.6-5.4s "Radio: AfroBank FM 📻 (host: Burna Boy)"; 3) concert_crowd_lights_1 5.4-8.6s "DJ Lag + Kamo Mphela: 'Shay'sana' 🔥"; 4) johannesburg_skyline_1 8.6-11.6s "Gqom in Vice City 😮‍💨 Who's next? 👇"; FOLLOW 11.6-13.5s.
-   Title: Did you know Mzansi is on the GTA 6 radio? 🇿🇦 #shorts | Q: "Which SA artist should be on GTA 6 radio next? 👇" | credit "Tracklist: Arise News, RouteNote". Music: NCS (never the actual song).
-   Why: "Did you know about this in GTA 6?" hook ~249K for @gamewithtoro (ShortsIntel 23 Dec); SA pride + name-an-artist question = easy comments; nothing new official to report today.
-2. PICK 16:00 — "POV: 27 December. What day is it? 🤷" (POV meme, SA family) ~13 s
-   Shots/cards: 1) man_sleeping_couch_1 (person) 0-2.6s "POV: 27 Dec. What day is it? 🤷"; 2) T1 23.4-24.7 speedboat 2.6-5.2s "Breakfast: GTA 6"; 3) T1 31.3-32.5 night aerial 5.2-8.2s "Lunch: leftovers + GTA 6"; 4) grandmother_laughing_2 8.2-11.2s "Ouma: 'Aren't you going back to work?' 😭 👇"; FOLLOW 11.2-13s.
-   Title: POV: the days between Christmas and New Year 🇿🇦 #shorts | Q: "What day do YOU go back to work? 👇"
-   Why: family lane + Ouma = our best (TT 694); "between Christmas and New Year" feeling is universal this week; answerable question.
-3. PICK 19:00 — "Real Florida or GTA 6? 1, 2 or 3? 🌴" (comparison quiz R4) ~13 s
-   Shots/cards: 1) beach_people_summer_1 (people) 0-2.6s "Real Florida or GTA 6? 🌴"; 2) T1 3.0-5.0 marina aerial 2.6-5.0s "1️⃣"; 3) florida_keys_bridge_2 (Sunshine Skyway, Tampa Bay per Pixabay id-135808) 5.0-7.4s "2️⃣"; 4) T1 32.7-34.0 neon 7.4-9.8s "3️⃣ 👀"; 5) florida_keys_bridge_1 9.8-11.4s "1 GTA · 2 REAL · 3 GTA — score? 👇"; FOLLOW 11.4-13s (ends on Pixabay).
-   Title: Real Florida or GTA 6? Bet you can't get 3/3 🌴 #shorts | Q: "How many did you get? 0-3 👇"
-   Why: quiz lane = most likes (CT-or-GTA6 31 TT likes; Real-or-GTA R2 137 IG); score question drives comments. "Real" claim sourced to the Pixabay tag.
-4. "When is the next GTA 6 update? 📅" (tip/facts) — BANK for Mon 28 Dec. Cards: loading_progress_bar_1 "Next GTA 6 update: when? 📅" / T1 30.6+ city "23 Nov · 30 Nov · 8 Dec ✅" / phone_notification_1 "Since then: nothing. Rockstar: no date" / frustrated_gamer_2 "Guess: 4 Jan? (Game Rant) 👇". Label guess clearly.
-5. "New Year's Eve: braai or Vice City? 🎆🇿🇦" (POV/pick, SA) — BANK for 31 Dec. Cards: barbecue_fire_3 "NYE: braai with the family 🍖" / T1 32.7 neon "or midnight in Vice City 🌃" / grandmother_laughing_1 "Ouma: 'Both. Pass the controller' 😂" / "Braai or GTA? 👇".
+1. PICK 13:00 — "GTA 6's 2026 in 3 numbers 🏆" (news/facts, reverse countdown 3-2-1) ~13.5 s
+   Shots/cards: 1) senior_playing_video_game (person) 0-2.6s "GTA 6's 2026 in 3 numbers 🏆"; 2) loading_progress_bar_1 2.6-5.4s "3️⃣ ~2 exabytes downloaded in 10 days*"; 3) T1 31.3-32.5 night aerial + T1 32.7-34.0 neon 5.4-8.2s "2️⃣ 32.5M sold BEFORE launch"; 4) concert_crowd_lights_1 8.2-11.4s "1️⃣ Game of the Year + 8 awards 🏆 Your 2026 GTA moment? 👇"; FOLLOW 11.4-13.5s.
+   Title: GTA 6's 2026 in 3 numbers 🏆 #shorts | Q: "What was YOUR best GTA 6 moment of 2026? 👇" | credit "*Akamai (22 Dec); Take-Two (20 Nov); The Game Awards (10 Dec)".
+   Why: numbers lane won 21-26 Dec (3 numbers YT 1,072; what's confirmed YT 1,012); Volume (27 Dec) "reverse countdown with one-line verdicts" ~41x usual reach; year-end recap fits the week.
+2. PICK 16:00 — "Vice City 2002 me vs GTA 6 2026 me 🇿🇦" (POV meme, SA nostalgia) ~13 s
+   Shots/cards: 1) old_video_game_1 (person/hands) 0-2.6s "2002 me vs 2026 me 🇿🇦"; 2) retro_tv_1 2.6-5.2s "2002: Vice City on a borrowed PS2 📺"; 3) T1 23.4-24.7 speedboat + T1 27.5-29.0 lowriders 5.2-8.2s "2026: Vice City in 4K on PS5 🌴"; 4) man_sleeping_couch_1 8.2-11.2s "Still saying 'just 1 more mission' 😭 Since when? 👇"; FOLLOW 11.2-13s.
+   Title: Vice City 2002 me vs GTA 6 2026 me 🇿🇦 #shorts | Q: "What year did YOU first play Vice City? 👇"
+   Why: STRATEGY third-slot "2002 vs 2026" nostalgia (not used yet); year question = easy comment; no family character (POV lane cap).
+3. PICK 19:00 — "Real city or GTA 6 at night? Round 5 🌃" (comparison quiz) ~13 s
+   Shots/cards: 1) city_skyline_night_1 (real skyline, opener) 0-2.6s "Real city or GTA 6? Round 5 🌃"; 2) T1 31.3-32.5 night aerial 2.6-5.0s "1️⃣"; 3) miami_night_neon_1 (Pixabay tag: Seoul neon street) 5.0-7.4s "2️⃣"; 4) T1 32.7-34.0 neon strip 7.4-9.8s "3️⃣ 👀"; 5) city_skyline_night_3 (real bridge at night) 9.8-11.4s "1 GTA · 2 REAL (Seoul) · 3 GTA — score? 👇"; FOLLOW 11.4-13s (ends on Pixabay).
+   Title: Real city or GTA 6 at night? Round 5 🌃 #shorts | Q: "How many did you get? 0-3 👇"
+   Why: quiz lane = numbered series (R3 YT 1,003); night/neon is new vs R4 daytime Florida. NOT "Miami": footage/miami_night_neon_1 is tagged Seoul; skip sports_car_night (AI-generated tags).
+4. "When is the next GTA 6 update? 📅" (tip/facts) — BANK (strong for Tue 29 Dec if still no patch). Cards: loading_progress_bar_2 "Next GTA 6 update: when? 📅" / T1 30.6+ "23 Nov · 30 Nov · 8 Dec ✅" / phone_notification_1 "Since then: nothing. No date from Rockstar" / frustrated_gamer_2 "Game Rant guesses 4 Jan. You? 👇".
+5. "NYE: braai or Vice City? 🎆🇿🇦" (POV/pick, SA) — BANK for 31 Dec. Cards: barbecue_fire_3 "NYE: braai with the family 🍖" / T1 32.7 neon "or midnight in Vice City 🌃" / grandmother_laughing_1 "Ouma: 'Both. Pass the controller' 😂" / "Braai or GTA? 👇".
 
 ## Trending formats spotted (web only)
-- #gta6 TikTok (ShortsIntel, 23 Dec): "Did you know about this in GTA 6?" @gamewithtoro ~249K; "Don't Believe Everything in GTA 6" @jaywayygaming ~274K; "Im so bad at this game" @banana.man611 ~478K. [ShortsIntel](https://www.shortsintel.com/trending/hashtags/gta6)
-- News cycle this week = modded snow + fan PC ports (VGTimes): audiences want "is it real?" answers -> quiz/fact formats, never mod footage.
-- Holiday templates still live: "In this town everyone … except me" (Virlo) and "Can I play GTA 6 on my ___" (Insider Gaming). No sound data (no vidIQ credits).
+- Volume gaming (27 Dec, 298 posts): "Headline card, then one proof screenshot" ~71x usual (@gamesdotgg 53K TT, 71x); "Flash the payoff first" ~17x (@nixstahh 237K IG, 38x); "IM DONE HELPING NPCS IN GTA 6" @jozzoh12 85K TT 270x. [Volume](https://tryvolume.app/working/gaming)
+- Same page: evergreen tip hooked to GTA hype ~10x (@cap_labss 138K IG "how to get your PS5 ready", 36x) -> idea 4 tip.
+- "In this town everyone plays GTA 6 except me" (grunklyxd sound) is now FADING: 0 new posts 21-27 Dec (Virlo) -> stop using. No sound data (no vidIQ credits). [Virlo](https://virlo.ai/trends/in-this-town-everyone-plays-gta-6-except)
 Need from Rudi: a 10 s phone clip of any funny in-game moment; ideas/CLIPPING.md still missing, so no streamer clips.
-
-USED 2026-12-27: Did you know Mzansi is on the GTA 6 radio? (13:00) | POV: the days between Christmas and New Year (16:00) | Real Florida or GTA 6? R4 (19:00) — made + scheduled by daily run
