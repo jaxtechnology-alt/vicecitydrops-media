@@ -1,0 +1,83 @@
+{
+ "out": "videos/2026-12-28_real-city-or-gta6-r5-night.mp4",
+ "music": "music/mixkit_synthwave_173.mp3",
+ "music_start": 40,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/city_skyline_night_1.mp4",
+   "start": 3,
+   "beats": 4,
+   "text": [
+    "Real or GTA 6?",
+    "🌃"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 2,
+   "text": [
+    "1"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.8,
+   "beats": 1,
+   "hold": true
+  },
+  {
+   "src": "footage/miami_night_neon_1.mp4",
+   "start": 1,
+   "beats": 3,
+   "text": [
+    "2"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 2,
+   "text": [
+    "3 👀"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 29.05,
+   "beats": 1,
+   "hold": true
+  },
+  {
+   "src": "footage/city_skyline_night_3.mp4",
+   "start": 2,
+   "beats": 6,
+   "text": [
+    "1 GTA · 2 REAL · 3 GTA",
+    "Score? 👇"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ff3caa"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "How many did you get? 0-3",
+  "seconds": 2.0
+ }
+}

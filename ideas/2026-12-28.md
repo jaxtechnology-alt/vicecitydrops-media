@@ -31,3 +31,5 @@ Formats today: "2026 in 3 numbers" reverse countdown (NEW), "2002 me vs 2026 me"
 - Same page: evergreen tip hooked to GTA hype ~10x (@cap_labss 138K IG "how to get your PS5 ready", 36x) -> idea 4 tip.
 - "In this town everyone plays GTA 6 except me" (grunklyxd sound) is now FADING: 0 new posts 21-27 Dec (Virlo) -> stop using. No sound data (no vidIQ credits). [Virlo](https://virlo.ai/trends/in-this-town-everyone-plays-gta-6-except)
 Need from Rudi: a 10 s phone clip of any funny in-game moment; ideas/CLIPPING.md still missing, so no streamer clips.
+
+USED 2026-12-28: GTA 6's 2026 in 3 numbers (13:00) | Vice City 2002 me vs GTA 6 2026 me (16:00) | Real city or GTA 6 at night? Round 5 (19:00) — made + scheduled by the daily run

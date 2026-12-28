@@ -1,0 +1,70 @@
+{
+ "out": "videos/2026-12-28_vice-city-2002-vs-2026-me.mp4",
+ "music": "music/mixkit_hip-hop_260.mp3",
+ "music_start": 60,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/old_video_game_3.mp4",
+   "start": 2,
+   "beats": 4,
+   "text": [
+    "2002 me",
+    "vs 2026 me 🇿🇦"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/retro_tv_1.mp4",
+   "start": 2,
+   "beats": 5,
+   "text": [
+    "2002: Vice City",
+    "on a borrowed PS2 📺"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 2,
+   "text": [
+    "2026: Vice City",
+    "on PS5 🌴"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.5,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/man_sleeping_couch_1.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "Still saying",
+    "'just 1 more mission' 😭"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "What year did YOU first play Vice City?",
+  "seconds": 2.0
+ }
+}
