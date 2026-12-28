@@ -1002,5 +1002,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-28_gta6-2026-in-3-numbers.mp4",
+  "ok": true,
+  "videoId": "SY3QQAuO5Gg",
+  "url": "https://www.youtube.com/shorts/SY3QQAuO5Gg",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-28T11:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-28_vice-city-2002-vs-2026-me.mp4",
+  "ok": true,
+  "videoId": "DT4gAXIwdz0",
+  "url": "https://www.youtube.com/shorts/DT4gAXIwdz0",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-28T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-28_real-city-or-gta6-r5-night.mp4",
+  "ok": true,
+  "videoId": "x-XdRmmOC-4",
+  "url": "https://www.youtube.com/shorts/x-XdRmmOC-4",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-28T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
