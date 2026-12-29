@@ -1,11 +1,33 @@
 {
  "channel": {
-  "viewCount": "39678",
+  "viewCount": "40794",
   "subscriberCount": "13",
   "hiddenSubscriberCount": false,
-  "videoCount": "83"
+  "videoCount": "85"
  },
  "videos": [
+  {
+   "videoId": "x-XdRmmOC-4",
+   "title": "Real city or GTA 6 at night? Round 5 🌃 #shorts",
+   "publishedAt": "2026-12-28T17:00:26Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT16S",
+   "views": 472,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "videoId": "DT4gAXIwdz0",
+   "title": "Vice City 2002 me vs GTA 6 2026 me 🇿🇦 #shorts",
+   "publishedAt": "2026-12-28T14:00:37Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT16S",
+   "views": 458,
+   "likes": 3,
+   "comments": 0
+  },
   {
    "videoId": "SY3QQAuO5Gg",
    "title": "GTA 6's 2026 in 3 numbers 🏆 #shorts",
@@ -13,29 +35,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 133,
-   "likes": 2,
-   "comments": 0
-  },
-  {
-   "videoId": "x-XdRmmOC-4",
-   "title": "Real city or GTA 6 at night? Round 5 🌃 #shorts",
-   "publishedAt": "2026-12-28T06:25:55Z",
-   "publishAt": "2026-12-28T17:00:00Z",
-   "privacy": "private",
-   "duration": "PT16S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "videoId": "DT4gAXIwdz0",
-   "title": "Vice City 2002 me vs GTA 6 2026 me 🇿🇦 #shorts",
-   "publishedAt": "2026-12-28T06:25:53Z",
-   "publishAt": "2026-12-28T14:00:00Z",
-   "privacy": "private",
-   "duration": "PT16S",
-   "views": 0,
+   "views": 137,
    "likes": 0,
    "comments": 0
   },
@@ -57,7 +57,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 3,
+   "views": 6,
    "likes": 0,
    "comments": 1
   },
@@ -68,7 +68,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 618,
+   "views": 648,
    "likes": 0,
    "comments": 1
   },
@@ -79,7 +79,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 252,
+   "views": 280,
    "likes": 1,
    "comments": 1
   },
@@ -90,7 +90,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 689,
+   "views": 693,
    "likes": 19,
    "comments": 1
   },
@@ -101,7 +101,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 351,
+   "views": 356,
    "likes": 7,
    "comments": 1
   },
@@ -112,7 +112,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT14S",
-   "views": 489,
+   "views": 490,
    "likes": 3,
    "comments": 1
   },
@@ -981,7 +981,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT19S",
-   "views": 1381,
+   "views": 1380,
    "likes": 27,
    "comments": 1
   },
@@ -1102,7 +1102,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT11S",
-   "views": 2649,
+   "views": 2663,
    "likes": 16,
    "comments": 2
   },
