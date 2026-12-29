@@ -1,0 +1,76 @@
+{
+ "out": "videos/2026-12-29_3-weeks-no-gta6-update.mp4",
+ "music": "music/ncs_royalty.mp3",
+ "music_start": 40,
+ "credit": "Patch dates: Rockstar Support | Rockstar, Pixabay | NCS",
+ "shots": [
+  {
+   "src": "footage/frustrated_gamer_1.mp4",
+   "start": 1,
+   "beats": 9,
+   "text": [
+    "3 weeks.",
+    "Zero GTA 6 updates 📅"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/loading_progress_bar_2.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "Last patch:",
+    "8 Dec ✅"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 3,
+   "text": [
+    "Since 8 Dec: nothing.",
+    "No date from Rockstar"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 4,
+   "hold": true
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 65.7,
+   "beats": 4,
+   "hold": true
+  },
+  {
+   "src": "footage/phone_notification_1.mp4",
+   "start": 1,
+   "beats": 10,
+   "text": [
+    "Next one before 2027?",
+    "YES or NO 👇"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#3cf0ff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Update before 1 Jan? YES or NO",
+  "seconds": 2.0
+ }
+}

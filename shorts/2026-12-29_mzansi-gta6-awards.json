@@ -1,0 +1,70 @@
+{
+ "out": "videos/2026-12-29_mzansi-gta6-awards.mp4",
+ "music": "music/mixkit_hip-hop_257.mp3",
+ "music_start": 30,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/concert_crowd_lights_1.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "Mzansi GTA 6",
+    "Awards 2026 🏆🇿🇦"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 27.5,
+   "beats": 4,
+   "text": [
+    "Best driving:",
+    "taxi on the N2 energy 🚐"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.4,
+   "beats": 4,
+   "hold": true
+  },
+  {
+   "src": "footage/man_sleeping_couch_1.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "Best excuse:",
+    "'Ek is siek, boss' 🤒"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/grandmother_laughing_3.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "Best snack: Ouma's cake 😋",
+    "Your award? 👇"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#3cf0ff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Add a category: Best ___ of 2026",
+  "seconds": 2.0
+ }
+}
