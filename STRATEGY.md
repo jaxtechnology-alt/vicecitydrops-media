@@ -27,8 +27,8 @@ NCS/Mixkit music with credit. Never call AI-looking Pixabay clips "real footage"
 - RUDI 29 Dec: "KEEP THEM ENGAGED! ... we need to get better" -> every run (morning + 20:37 evening): reply to EVERY genuine comment, use the
   commenter's own point, end with a question; if a fan answers our reply, answer again. Same-evening question comment on each of TODAY's
   Shorts once public (evening run), yesterday's in the morning run. 1 Short per week answers a real fan comment on screen ("You asked: ...").
-  Windsor (29 Dec): free plan reads 1 account but 5 are connected (VCD IG + Jax Tech IG/FB/GBP + read-only YT) -> reads paused; the VCD Facebook
-  Page is NOT connected in Windsor (only Jax Tech). Rudi to decide which to keep.
+  Windsor (29 Dec, Rudi approved): Jax Tech IG/FB/GBP + read-only YT DESELECTED -> only VCD IG 17841458818578846 selected, reads WORK again
+  (IG reach ~100-110 per reel 23-28 Dec). VCD Facebook Page is NOT in Windsor (FB replies need it connected). Comments table was empty on 29 Dec.
 - YouTube (free, tools/README.md 7): git pull, read comments/youtube.json, reply to EVERY genuine comment with weReplied=false and not in
   replies/done.json (queue file replies/queue-YYYYMMDD-HHMM.json). Reply within the day, short, friendly, SA slang ok, end with a question
   so they come back. Skip blank, insults, spam and political/culture-war bait (no arguing, no agreeing) — just leave those.
