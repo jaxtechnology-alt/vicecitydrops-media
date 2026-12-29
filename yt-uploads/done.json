@@ -1047,5 +1047,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-29_3-weeks-no-gta6-update.mp4",
+  "ok": true,
+  "videoId": "YpfIOdBzYbs",
+  "url": "https://www.youtube.com/shorts/YpfIOdBzYbs",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-29T11:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-29_mzansi-gta6-awards.mp4",
+  "ok": true,
+  "videoId": "ANUDwzvYRiE",
+  "url": "https://www.youtube.com/shorts/ANUDwzvYRiE",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-29T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-29_cape-town-or-gta6-r3.mp4",
+  "ok": true,
+  "videoId": "Ici3DJWubVU",
+  "url": "https://www.youtube.com/shorts/Ici3DJWubVU",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-29T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
