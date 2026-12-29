@@ -74,6 +74,10 @@ The `youtube-comments` workflow refreshes `comments/youtube.json` every 3 hours 
 text, published, likes, weReplied). To reply: `git pull`, pick threads with weReplied=false that are genuine,
 write `replies/queue-YYYYMMDD-HHMM.json` = [{"parentId": "<threadId>", "text": "<reply>"}], commit, push.
 The workflow posts each once and logs results in `replies/done.json` (never re-queue a parentId listed there).
+Question comments: queue {"videoId": "<id>", "text": "<question>"} (logged as parentId "video:<id>"). Rudi 29 Dec "keep them engaged":
+EVERY run that reads this section (morning + evening) also posts our question comment on each of today's Shorts whose publishAt has passed
+(ids in yt-uploads/done.json, question = end_card.question in shorts/<date>_<slug>.json), skipping ids already in replies/done.json,
+and answers fans who reply to our replies.
 Quota: ~198 replies/day max; keep it under 30 per run. To refresh comments immediately, push any queue file
 (even `[]`). Secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN live only in GitHub.
 

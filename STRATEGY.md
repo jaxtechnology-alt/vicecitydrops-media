@@ -24,6 +24,11 @@ Keep: Rudi 24 Nov FOLLOW end card + caption format (hook+emoji / question 👇 /
 NCS/Mixkit music with credit. Never call AI-looking Pixabay clips "real footage"; a "real Florida" claim needs a source in the run notes.
 
 ## Reply + interact (Rudi 20 Dec: "we need to answer the people that reply on our posts") — EVERY daily run, after scheduling
+- RUDI 29 Dec: "KEEP THEM ENGAGED! ... we need to get better" -> every run (morning + 20:37 evening): reply to EVERY genuine comment, use the
+  commenter's own point, end with a question; if a fan answers our reply, answer again. Same-evening question comment on each of TODAY's
+  Shorts once public (evening run), yesterday's in the morning run. 1 Short per week answers a real fan comment on screen ("You asked: ...").
+  Windsor (29 Dec): free plan reads 1 account but 5 are connected (VCD IG + Jax Tech IG/FB/GBP + read-only YT) -> reads paused; the VCD Facebook
+  Page is NOT connected in Windsor (only Jax Tech). Rudi to decide which to keep.
 - YouTube (free, tools/README.md 7): git pull, read comments/youtube.json, reply to EVERY genuine comment with weReplied=false and not in
   replies/done.json (queue file replies/queue-YYYYMMDD-HHMM.json). Reply within the day, short, friendly, SA slang ok, end with a question
   so they come back. Skip blank, insults, spam and political/culture-war bait (no arguing, no agreeing) — just leave those.
