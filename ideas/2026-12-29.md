@@ -32,3 +32,5 @@ Formats today: "3 weeks, no patch" tip/facts (NEW), "Mzansi GTA 6 Awards" vote-i
 - "Huss Huss Huss" dance/chant is the big general sound (21.8K new videos/day, peak, 22 Dec) — Roblox brainrot, not GTA; skip unless Rudi wants it on TikTok in-app. [ViralRemix](https://viralremix.org/huss-huss-huss-dance)
 - "In this town everyone plays GTA 6 except me" (grunklyxd): 0 new creators 21-27 Dec -> dead, stay off. [Virlo](https://virlo.ai/trends/in-this-town-everyone-plays-gta-6-except)
 Need from Rudi: a 10 s phone clip of any funny in-game moment; ideas/CLIPPING.md still missing, so no streamer clips.
+
+USED 2026-12-29: "3 weeks and no GTA 6 update. Before 2027?" (13:00), "Mzansi GTA 6 Awards 2026" (16:00), "Cape Town or GTA 6? Round 3" (19:00) — made + scheduled on YT/FB/IG/TT.
