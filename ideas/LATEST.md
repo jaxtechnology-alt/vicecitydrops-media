@@ -31,3 +31,5 @@ Formats today: "What's confirmed for 2027?" R2 (facts; last confirmed-list 24 De
 - Virlo Dec list: "What's Your Wish for 2027?" and "2026 Travel Wrapped" = New Year formats (no stats) -> ideas 5 / resolutions. "Everyone plays GTA 6 except me" still listed but dead (0 new creators 21-27 Dec). [Virlo](https://virlo.ai/trends/2026-12)
 - Sounds: year-in-review/recap and New Year countdown audio are the late-Dec categories (Kompozy, 19 Dec, sponsored); "Nostalgic POV" with "The Night We Met" instrumental peaking. TikTok in-app only; our files keep NCS/Mixkit. [Kompozy](https://kompozy.io/roundups/trending-tiktok-songs-december-2026)
 Need from Rudi: a 10 s phone clip of any funny in-game moment; ideas/CLIPPING.md still missing, so no streamer clips.
+
+USED 2026-12-30: "GTA 6 in 2027: what's actually confirmed?" (13:00), "South Africans playing GTA 6 be like" (16:00), "Real or GTA 6? Round 6: The Keys" (19:00) - made + scheduled by the 08:13 run.
