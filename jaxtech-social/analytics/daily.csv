@@ -135,3 +135,7 @@ date,platform,followers,follower_change,reach,impressions_or_views,engagements,p
 2026-12-28,instagram,,,,,,,,,"no data: Windsor reads still paused (Free plan allows 1 account, 5 connected), tried 29 Dec 07:23 SAST; account check could not run"
 2026-12-28,google_business,,,,,,,,,"no data: Windsor reads still paused (Free plan allows 1 account, 5 connected), tried 29 Dec 07:23 SAST"
 2026-12-28,tiktok,,,,,,,,,"not connected in Windsor"
+2026-12-29,facebook,,,,,,,,,"no data: Jax Tech FB page not connected in Windsor (Free plan 1 account, used by rudster000), checked 30 Dec 07:23 SAST; account check failed"
+2026-12-29,instagram,,,,,,,,,"no data: jaxtech.co.za not available in Windsor, only rudster000 connected (not used), checked 30 Dec 07:23 SAST; account check failed"
+2026-12-29,google_business,,,,,,,,,"not connected in Windsor (Free plan 1-account limit reached)"
+2026-12-29,tiktok,,,,,,,,,"not connected in Windsor"
