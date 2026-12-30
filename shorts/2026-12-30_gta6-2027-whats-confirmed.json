@@ -1,0 +1,64 @@
+{
+ "out": "videos/2026-12-30_gta6-2027-whats-confirmed.mp4",
+ "music": "music/ncs_invincible.mp3",
+ "music_start": 15,
+ "credit": "Footage: Rockstar, Pixabay | Music: NCS",
+ "shots": [
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 6,
+   "text": [
+    "GTA 6 in 2027:",
+    "what's confirmed? 🤔"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/phone_notification_1.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "Online mode:",
+    "NOT announced ❌"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "footage/loading_progress_bar_2.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "Next patch: no date",
+    "Last one: 8 Dec 📅"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "footage/miami_night_neon_1.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "Online or a patch",
+    "first? 👇"
+   ],
+   "colors": [
+    "#ffffff",
+    "#3cf0ff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Online or a patch first?",
+  "seconds": 2.0
+ }
+}

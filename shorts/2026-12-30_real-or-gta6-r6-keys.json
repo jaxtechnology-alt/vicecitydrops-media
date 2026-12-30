@@ -1,0 +1,78 @@
+{
+ "out": "videos/2026-12-30_real-or-gta6-r6-keys.mp4",
+ "music": "music/mixkit_synthwave_131.mp3",
+ "music_start": 30,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/florida_keys_bridge_2.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "Real or GTA 6?",
+    "Round 6 🌴"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/ltc.mp4",
+   "start": 4.6,
+   "crop": "1920:960:0:60",
+   "beats": 3,
+   "text": [
+    "1"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "footage/pelican_pier_2.mp4",
+   "start": 1,
+   "beats": 3,
+   "text": [
+    "2"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.8,
+   "beats": 2,
+   "text": [
+    "3 👀"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 13.0,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/speedboat_ocean_1.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "1 GTA · 2 Real · 3 GTA",
+    "Score? 👇"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "How many did you get? 0-3",
+  "seconds": 2.0
+ }
+}
