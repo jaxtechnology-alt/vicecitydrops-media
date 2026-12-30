@@ -3,9 +3,20 @@
   "viewCount": "41819",
   "subscriberCount": "13",
   "hiddenSubscriberCount": false,
-  "videoCount": "88"
+  "videoCount": "89"
  },
  "videos": [
+  {
+   "videoId": "FAXVUfZz33U",
+   "title": "GTA 6 in 2027: what's actually confirmed? 🤔 #shorts",
+   "publishedAt": "2026-12-30T11:00:22Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT16S",
+   "views": 20,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "videoId": "wXHkSpfipC8",
    "title": "Real or GTA 6? Round 6: The Keys. 3/3? 🌴 #shorts",
@@ -29,24 +40,13 @@
    "comments": 0
   },
   {
-   "videoId": "FAXVUfZz33U",
-   "title": "GTA 6 in 2027: what's actually confirmed? 🤔 #shorts",
-   "publishedAt": "2026-12-30T06:26:40Z",
-   "publishAt": "2026-12-30T11:00:00Z",
-   "privacy": "private",
-   "duration": "PT16S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "videoId": "Ici3DJWubVU",
    "title": "Cape Town or GTA 6? Round 3. Get 3/3? 🇿🇦 #shorts",
    "publishedAt": "2026-12-29T17:00:30Z",
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 252,
+   "views": 254,
    "likes": 1,
    "comments": 1
   },
@@ -68,7 +68,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 160,
+   "views": 161,
    "likes": 2,
    "comments": 1
   },
@@ -79,7 +79,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 722,
+   "views": 756,
    "likes": 3,
    "comments": 1
   },
@@ -90,7 +90,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 610,
+   "views": 625,
    "likes": 3,
    "comments": 1
   },
@@ -145,7 +145,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 280,
+   "views": 281,
    "likes": 1,
    "comments": 1
   },
@@ -739,7 +739,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT17S",
-   "views": 281,
+   "views": 282,
    "likes": 1,
    "comments": 0
   },
@@ -1157,7 +1157,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT11S",
-   "views": 2673,
+   "views": 2676,
    "likes": 16,
    "comments": 2
   },
