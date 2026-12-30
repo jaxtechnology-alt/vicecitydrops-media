@@ -1092,5 +1092,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-30_gta6-2027-whats-confirmed.mp4",
+  "ok": true,
+  "videoId": "FAXVUfZz33U",
+  "url": "https://www.youtube.com/shorts/FAXVUfZz33U",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-30T11:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-30_sa-players-gta6-be-like.mp4",
+  "ok": true,
+  "videoId": "bxPcl0QeWKw",
+  "url": "https://www.youtube.com/shorts/bxPcl0QeWKw",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-30T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-30_real-or-gta6-r6-keys.mp4",
+  "ok": true,
+  "videoId": "wXHkSpfipC8",
+  "url": "https://www.youtube.com/shorts/wXHkSpfipC8",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-30T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
