@@ -1137,5 +1137,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2026-12-31_gta6-49-hours-of-work-sa.mp4",
+  "ok": true,
+  "videoId": "3vi4hcgzl3U",
+  "url": "https://www.youtube.com/shorts/3vi4hcgzl3U",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-31T11:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-31_nye-braai-or-vice-city.mp4",
+  "ok": true,
+  "videoId": "jUoXkYR2OJE",
+  "url": "https://www.youtube.com/shorts/jUoXkYR2OJE",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-31T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2026-12-31_real-city-or-gta6-r7.mp4",
+  "ok": true,
+  "videoId": "QzclrLoGpEs",
+  "url": "https://www.youtube.com/shorts/QzclrLoGpEs",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-31T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
