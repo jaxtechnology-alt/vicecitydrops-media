@@ -1,0 +1,70 @@
+{
+ "out": "videos/2026-12-31_nye-braai-or-vice-city.mp4",
+ "music": "music/mixkit_hip-hop_262.mp3",
+ "music_start": 30,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/fireworks_night_3.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "NYE: braai or",
+    "Vice City? 🎆"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/barbecue_fire_3.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "Family: \"Come braai,",
+    "it's New Year!\" 🍖"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 4,
+   "text": [
+    "Me: midnight in",
+    "Vice City 🌃"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "footage/grandmother_laughing_3.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "Ouma: \"Both.",
+    "Pass the controller\" 😂"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Midnight: braai or GTA?",
+  "seconds": 2.0
+ }
+}

@@ -31,3 +31,5 @@ Formats today: "hours of work to buy it" SA numbers (NEW), NYE braai-or-Vice-Cit
 - games.gg: AI "GTA 6" slop clips pulling millions of views -> stay honest, never fake gameplay. [games.gg](https://games.gg/news/ai-gta6-slop-millions-views-social/)
 - New Year: year-recap / countdown sounds are the late-Dec category (Kompozy, 19 Dec); "everyone plays GTA 6 except me" still dead. TikTok sounds in-app only.
 Need from Rudi: is AfroBank FM with Uncle Waffles/DJ Lag in your game? (unlocks idea 4); a 10 s phone clip of a funny moment; ideas/CLIPPING.md still missing.
+
+USED 2026-12-31: GTA 6 costs 49.6 hours of work in SA (13:00) · New Year's Eve: braai or Vice City? (16:00) · Real city or GTA 6? Round 7 (19:00) — made + scheduled by the daily run.

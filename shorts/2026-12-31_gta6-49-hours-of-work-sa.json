@@ -1,0 +1,70 @@
+{
+ "out": "videos/2026-12-31_gta6-49-hours-of-work-sa.mp4",
+ "music": "music/ncs_mortals.mp3",
+ "music_start": 50,
+ "credit": "Source: IOL / PlayCasino | Rockstar, Pixabay | NCS",
+ "shots": [
+  {
+   "src": "footage/office_worker_2.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "GTA 6 = 49.6",
+    "work hours 🇿🇦"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/frustrated_gamer_1.mp4",
+   "start": 1,
+   "beats": 4,
+   "text": [
+    "R1,499 at R30.23/h",
+    "minimum wage"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 3,
+   "text": [
+    "UK 5.5h · US 11h",
+    "SA 49.6h 😳"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 2,
+   "hold": true
+  },
+  {
+   "src": "footage/man_sleeping_couch_1.mp4",
+   "start": 1,
+   "beats": 5,
+   "text": [
+    "Worth the hours?",
+    "YES / NO 👇"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Worth the hours? YES or NO",
+  "seconds": 2.0
+ }
+}
