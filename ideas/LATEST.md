@@ -1,35 +1,33 @@
-# Ideas — Thu 31 Dec 2026 (New Year's Eve; launch +42; run ~05:40 SAST)
+# Ideas — Fri 1 Jan 2027 (New Year's Day, SA public holiday; launch +43; run ~05:40 SAST)
 vidIQ: 0 credits (resets 14 Jan) -> skipped. Windsor/Metricool not checked -> no post data. Research = web only. Slots per STRATEGY: 13:00 / 16:00 / 19:00.
-USED (don't repeat): 30 Dec 2027-what's-confirmed R2, SA-players-be-like, Real or GTA 6 R6 Keys; 29 Dec 3-weeks-no-update, Mzansi Awards, CT or GTA 6 R3; 28 Dec 2026-in-3-numbers, 2002-vs-2026, Real city night R5.
-Formats today: "hours of work to buy it" SA numbers (NEW), NYE braai-or-Vice-City pick (NEW, banked 3 days), Real city or GTA 6? R7 (quiz lane) -> 2 of 3 new.
+USED (don't repeat): 31 Dec 49.6-hours-of-work, NYE braai-or-Vice-City, Real city R7; 30 Dec 2027-what's-confirmed R2, SA-players-be-like, Real or GTA 6 R6 Keys; 29 Dec 3-weeks-no-update, Mzansi Awards, CT or GTA 6 R3.
+Formats today: "Christmas week in numbers" (facts, NEW), "2027 resolutions" POV (NEW, banked since 29 Dec), Real or GTA 6? R8 New Year night (quiz lane) -> 2 of 3 new.
 
 ## News today
-- VERIFIED (IOL, 27 Dec, PlayCasino calc): at SA's minimum wage R30.23/h, the R1,499 standard edition = 49.6 hours of work; UK 5.5 h, US 11 h, Australia 4.9 h, Mexico 32.5 h; SA ranks 20th. [IOL](https://iol.co.za/technology/2026-12-27-cost-of-gta-6-in-south-africa-the-number-of-hours-needed-to-work-at-minimum-wage-to-afford-the-game/)
-- VERIFIED (no change): newest patch still 8 Dec (1.003.001); none since = 23 days. NoobFeed (19 Dec) expects nothing before January (author's guess, not Rockstar). [Techloy](https://www.techloy.com/gta-6-update-patch-notes-december-2026/) · [NoobFeed](https://www.noobfeed.com/news/gta-6-sideshow-collectibles-cast-comments-dlc)
-- VERIFIED (NoobFeed 18 Dec): Sideshow Collectibles official GTA 6 partnership (6th-scale figures, no product/price/date); no DLC announced. Platypus "April 2028"/Liberty City talk = speculation, DON'T USE.
-- REPORTED (ARISE, 23 Nov, not Rockstar-sourced): SA artists on in-game radio, e.g. DJ Lag + Uncle Waffles (AfroBank FM), Major League DJz (Government), Focalistic. Rudi can confirm in-game -> idea 4. [ARISE](https://www.arise.tv/south-african-djs-uncle-waffles-dj-lag-others-feature-on-gta-6-soundtrack/)
-- Nothing official from Rockstar/Take-Two dated 28-31 Dec found. DON'T USE: mods, PC ports, glitches, datamines, leak "gameplay".
+- REPORTED ESTIMATE (Wccftech 29 Dec, Alinea Analytics, NOT Take-Two): "2.5M copies across PlayStation and Xbox between Dec 22 and 28" ($203.9M); est. total 65.4M / $5.7B. Always say "estimate" on screen. [Wccftech](https://wccftech.com/grand-theft-auto-vi-sold-65-4-million-copies-outselling-3-6x-combined/) · TweakTown: "Take-Two and Rockstar have not confirmed updated sales figures" [TweakTown](https://tweaktown.com/news/115211/gta-6-hits-60-million-sales-in-a-month-it-took-gta-5-over-800-days-to-do-the-same)
+- VERIFIED (VICE 29 Dec; tbreak upd. 29 Dec): last patch still 1.003.001 (8 Dec); "Rockstar Games has not announced a release date for the next GTA 6 update." Today = 24 days. [VICE](https://www.vice.com/en/article/gta-6-update-leak-new-graphics-settings/) · [tbreak](https://tbreak.com/gta-6-update/)
+- VERIFIED (official Take-Two, still the latest): 32.5M pre-orders, $3.79B pre-orders + day one (per TweakTown). No official sales update since.
+- DON'T USE: relationship-points "nerf" (GamingBible 30 Dec, RockstarINTEL 29 Dec — dataminer Tez2/Tex2, "Rockstar hasn't confirmed"), leaked vignette/yellow-filter settings, lawsuit stories, fan PC recompilation (GamingBible 31 Dec), mods/PC ports/glitches.
+- SA: no new local news found; RRP still R1,499 / R1,899 Ultimate. [TechCentral](https://techcentral.co.za/gta-6-retail-price-locked-in/283006/)
 
 ## Top 5 Short ideas
-1. PICK 13:00 — "49.6 hours of work for GTA 6 🇿🇦" (news/facts, numbers lane, SA) ~13.5 s
-   Shots/cards: 1) office_worker_2 0-2.6s "49.6 hours of work for GTA 6 🇿🇦"; 2) frustrated_gamer_2 2.6-5.6s "R1,499 at R30.23/h minimum wage"; 3) T1 31.3-32.5 night aerial + T1 32.7-34.0 neon 5.6-8.6s "UK: 5.5 h · US: 11 h · SA: 49.6 h 😳"; 4) man_sleeping_couch_1 8.6-11.6s "Worth every hour? YES / NO 👇"; FOLLOW 11.6-13.5s (ends on Pixabay).
-   Title: GTA 6 costs 49.6 hours of work in SA 🇿🇦 #shorts | Q: "Was GTA 6 worth the hours? YES or NO 👇" | credit "Source: IOL / PlayCasino, 27 Dec".
-   Why: one big sourced number on card 1 + a question about the viewer = 21-26 Dec winning formula (YT 1,072 / 1,012, FB 966); fresh SA-only stat from IOL this week.
-2. PICK 16:00 — "NYE: braai or Vice City? 🎆🇿🇦" (POV/pick, SA) ~13 s
-   Shots/cards: 1) barbecue_fire_3 0-2.6s "NYE: braai or Vice City? 🎆"; 2) christmas_family_dinner_2 2.6-5.2s "Family: 'Come braai, it's New Year!' 🍖"; 3) T1 32.7-34.0 neon strip 5.2-7.8s "Me: midnight in Vice City 🌃"; 4) grandmother_laughing_2 7.8-11.0s "Ouma: 'Both. Pass the controller' 😂 You? 👇"; FOLLOW 11.0-13s.
-   Title: New Year's Eve: braai or Vice City? 🎆🇿🇦 #shorts | Q: "Where are YOU at midnight: braai or GTA? 👇"
-   Why: only works today; 2-option pick = easy comment; SA humour slot; Ouma = cameo, not a family-POV plot. Optional: Pixabay "fireworks night" for shot 1 if the daily run can fetch it.
-3. PICK 19:00 — "Real city or GTA 6? Round 7 🌇" (comparison quiz) ~13 s
-   Shots/cards: 1) johannesburg_skyline_1 (Pixabay tag: Dubai sunset skyline, opener) 0-2.6s "Real city or GTA 6? Round 7 🌇"; 2) T1 30.6-32.5 night city aerial 2.6-5.0s "1️⃣"; 3) johannesburg_skyline_2 (tag: Seoul night aerial) 5.0-7.4s "2️⃣"; 4) T1 35.8-37.3 bridge aerial 7.4-9.8s "3️⃣ 👀"; 5) city_skyline_night_2 9.8-11.4s "1 GTA · 2 REAL (Seoul) · 3 GTA. Score? 👇"; FOLLOW 11.4-13s (ends on Pixabay).
-   Title: Real city or GTA 6? Round 7. Get 3/3? 🌇 #shorts | Q: "How many did you get? 0-3 👇"
-   Why: quiz lane at 19:00, numbered series (R3 YT 1,003). NOT "Joburg": the johannesburg_skyline_* files are tagged Dubai / Seoul / generic bridge, so no Joburg quiz until real Joburg clips are fetched (Pixabay "Johannesburg skyline", check tags). Don't reuse miami_night_neon_1 (R5).
-4. "SA DJs on the GTA 6 radio 🇿🇦🎧" (news/facts, SA) — BANK until Rudi confirms in-game (station names from ARISE). Cards: concert_crowd_lights_2 "Mzansi is ON the GTA 6 radio 🇿🇦" / T1 27.5-29.0 lowriders "Uncle Waffles + DJ Lag: AfroBank FM 🎧" / people_dancing_car_1 "Major League DJz: Government" / "Your station? 👇". No music from the tracks in the file.
-5. "My GTA 6 resolutions for 2027 📝" (POV meme) — BANK for Fri 1 Jan (cards in ideas/2026-12-29.md #5).
+1. PICK 13:00 — "2.5 million got GTA 6 at Christmas 🎁" (news/facts, numbers lane, SA) ~13.5 s
+   Shots/cards: 1) christmas_gift_opening_2 0-2.6s "2.5 million got GTA 6 at Christmas 🎁"; 2) T1 30.6-32.5 night city aerial (start 31.3) 2.6-5.6s "22-28 Dec, PS5 + Xbox (estimate)"; 3) frustrated_gamer_2 5.6-8.6s "Total so far: ~65 million (est.) 😳"; 4) christmas_family_dinner_1 8.6-11.6s "Under YOUR tree? R1,499 🇿🇦 YES / NO 👇"; FOLLOW 11.6-13.5s (ends on Pixabay).
+   Title: 2.5 million got GTA 6 for Christmas. Did you? 🎁 #shorts | Q: "Did you get GTA 6 for Christmas? YES or NO 👇" | credit "Estimate: Alinea Analytics via Wccftech. Not official Take-Two figures."
+   Why: 21-26 Dec formula = one big sourced number on card 1 + a question about the viewer (YT 1,072 / 1,012, FB 966); fresh number from 29 Dec; holiday timing.
+2. PICK 16:00 — "My GTA 6 resolutions for 2027 📝" (POV meme, SA) ~13 s
+   Shots/cards: 1) fireworks_night_2 0-2.4s "My GTA 6 resolutions for 2027 📝"; 2) T1 23.4-24.7 speedboat 2.4-5.2s "1. Finish the story (for real) 🎯"; 3) T1 65.7-66.6 dirt bikes 5.2-7.8s "2. Obey traffic rules 🚦 (lol)"; 4) man_sleeping_couch_2 7.8-11.0s "3. Sleep before 2am ❌ Yours? 👇"; FOLLOW 11.0-13s (ends on Pixabay).
+   Title: My GTA 6 resolutions for 2027 📝😂 #shorts | Q: "Drop YOUR GTA 6 resolution for 2027 👇"
+   Why: New Year format only works today/this weekend; Virlo Dec list had "What's Your Wish for 2027?"; fill-in-the-blank = easy comment. Optional SA swap for card 4: "3. Stop saying 'just one more mission, bru' ❌".
+3. PICK 19:00 — "Real or GTA 6? Round 8: New Year night 🎆" (comparison quiz) ~13 s
+   Shots/cards: 1) fireworks_night_1 0-2.4s "Real or GTA 6? Round 8 🎆"; 2) T1 32.7-34.0 neon strip 2.4-4.8s "1️⃣"; 3) city_skyline_night_3 4.8-7.2s "2️⃣"; 4) T1 30.6-32.5 night aerial 7.2-9.6s "3️⃣ 👀"; 5) miami_night_neon_2 9.6-11.2s "1 GTA · 2 Real · 3 GTA. Score? 👇"; FOLLOW 11.2-13s (ends on Pixabay).
+   Title: Real or GTA 6? Round 8: New Year night. 3/3? 🎆 #shorts | Q: "How many did you get? 0-3 👇"
+   Why: quiz lane at 19:00, numbered series (R3 YT 1,003); new clips vs R5/R7 (don't reuse miami_night_neon_1 or city_skyline_night_2). Say "Real", not a city name, unless the Pixabay tag names it.
+4. "Day 1 of 2027. Still no patch 📅" (tip/facts) — BANK for ~4 Jan only if still true (27 days); re-check Rockstar Support first. phone_notification_1 / loading_progress_bar_2 / "Next update: January? YES / NO 👇". Don't claim a January date.
+5. "SA DJs on the GTA 6 radio 🇿🇦🎧" (news/facts, SA) — still BANKED until Rudi confirms in-game (cards in ideas/2026-12-31.md #4; ARISE report, not Rockstar).
 
-## Trending formats spotted (web only, thin today)
-- No new outlier data (vidIQ 0 credits; no fresh Virlo/Volume page found). Last seen: Volume (27 Dec) "headline card + one proof" ~71x (@gamesdotgg 53K TT) -> idea 1. [Volume](https://tryvolume.app/working/gaming)
-- games.gg: AI "GTA 6" slop clips pulling millions of views -> stay honest, never fake gameplay. [games.gg](https://games.gg/news/ai-gta6-slop-millions-views-social/)
-- New Year: year-recap / countdown sounds are the late-Dec category (Kompozy, 19 Dec); "everyone plays GTA 6 except me" still dead. TikTok sounds in-app only.
-Need from Rudi: is AfroBank FM with Uncle Waffles/DJ Lag in your game? (unlocks idea 4); a 10 s phone clip of a funny moment; ideas/CLIPPING.md still missing.
-
-USED 2026-12-31: GTA 6 costs 49.6 hours of work in SA (13:00) · New Year's Eve: braai or Vice City? (16:00) · Real city or GTA 6? Round 7 (19:00) — made + scheduled by the daily run.
+## Trending formats spotted (web only, thin on the holiday)
+- Virlo data stops 25 Dec: all GTA 6 topics "steady or fading" on 24 Dec; top clips still Nov (@gameforensics TT 21.4M, 19 Nov; @legends6k TT 5.7M, 1 Dec). Hype is gone -> own angle (numbers, quiz, SA) matters. [Virlo](https://virlo.ai/trending/gta-6-memes) · [Virlo](https://virlo.ai/trending/is-gta-6-out)
+- New Year "wish/resolution for 2027" fill-in format (Virlo Dec list) -> idea 2. [Virlo](https://virlo.ai/trends/2026-12)
+- No fresh outlier/sound data today (vidIQ 0 credits). Keep NCS/Mixkit in files; New Year countdown sounds TikTok in-app only.
+Need from Rudi: is AfroBank FM with Uncle Waffles/DJ Lag in your game? (unlocks idea 5); a 10 s phone clip of a funny moment; ideas/CLIPPING.md still missing.
