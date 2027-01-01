@@ -31,3 +31,5 @@ Formats today: "Christmas week in numbers" (facts, NEW), "2027 resolutions" POV 
 - New Year "wish/resolution for 2027" fill-in format (Virlo Dec list) -> idea 2. [Virlo](https://virlo.ai/trends/2026-12)
 - No fresh outlier/sound data today (vidIQ 0 credits). Keep NCS/Mixkit in files; New Year countdown sounds TikTok in-app only.
 Need from Rudi: is AfroBank FM with Uncle Waffles/DJ Lag in your game? (unlocks idea 5); a 10 s phone clip of a funny moment; ideas/CLIPPING.md still missing.
+
+USED 2027-01-01: 2.5 million got GTA 6 for Christmas (13:00) / My GTA 6 resolutions for 2027 (16:00) / Real or GTA 6? Round 8 New Year night (19:00) — made + scheduled by the daily run.

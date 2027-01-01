@@ -1,0 +1,19 @@
+{
+ "out": "videos/2027-01-01_gta6-resolutions-2027.mp4",
+ "music": "music/mixkit_hip-hop_260.mp3",
+ "music_start": 60,
+ "credit": "Footage: Rockstar, Pixabay | Music: Mixkit",
+ "shots": [
+  {"src": "footage/fireworks_night_2.mp4", "start": 1, "beats": 5,
+   "text": ["My GTA 6 resolutions", "for 2027 📝"], "colors": ["#ffffff", "#ffd65a"]},
+  {"src": "/tmp/tr/t1c.mp4", "start": 23.4, "beats": 2,
+   "text": ["1. Finish the story", "(for real) 🎯"], "colors": ["#3cf0ff", "#ffffff"]},
+  {"src": "/tmp/tr/t1c.mp4", "start": 35.8, "beats": 2, "hold": true},
+  {"src": "/tmp/tr/t1c.mp4", "start": 27.5, "beats": 2,
+   "text": ["2. Obey traffic rules", "🚦 (lol)"], "colors": ["#ffd65a", "#ffffff"]},
+  {"src": "/tmp/tr/t1c.mp4", "start": 70.4, "beats": 2, "hold": true},
+  {"src": "footage/man_sleeping_couch_2.mp4", "start": 1, "beats": 5,
+   "text": ["3. No more 'just one", "more mission, bru' ❌"], "colors": ["#ff3caa", "#ffffff"]}
+ ],
+ "end_card": {"question": "Drop YOUR GTA 6 resolution for 2027", "seconds": 2.0}
+}

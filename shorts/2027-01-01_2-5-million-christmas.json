@@ -1,0 +1,70 @@
+{
+ "out": "videos/2027-01-01_2-5-million-christmas.mp4",
+ "music": "music/ncs_royalty.mp3",
+ "music_start": 40,
+ "credit": "Est.: Alinea via Wccftech | Rockstar, Pixabay | NCS",
+ "shots": [
+  {
+   "src": "footage/christmas_family_dinner_3.mp4",
+   "start": 1,
+   "beats": 10,
+   "text": [
+    "2.5 MILLION got",
+    "GTA 6 at Christmas 🎁"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 6,
+   "text": [
+    "22-28 Dec, PS5 + Xbox",
+    "(estimate)"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "footage/frustrated_gamer_3.mp4",
+   "start": 1,
+   "beats": 9,
+   "text": [
+    "Total so far:",
+    "~65 million (est.) 😳"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "footage/christmas_family_dinner_2.mp4",
+   "start": 1,
+   "beats": 10,
+   "text": [
+    "Under YOUR tree?",
+    "R1,499 🇿🇦 YES / NO"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#3cf0ff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Did you get GTA 6 for Christmas? YES or NO",
+  "seconds": 2.0
+ }
+}
