@@ -1,0 +1,70 @@
+{
+ "out": "videos/2027-01-02_boxing-day-beat-christmas.mp4",
+ "music": "music/ncs_cradles.mp3",
+ "music_start": 15,
+ "credit": "Est.: Alinea via VICE | Rockstar, Pixabay | NCS",
+ "shots": [
+  {
+   "src": "footage/christmas_gift_opening_1.mp4",
+   "start": 0.5,
+   "beats": 8,
+   "text": [
+    "Boxing Day beat",
+    "Christmas Day 😳"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/christmas_family_dinner_2.mp4",
+   "start": 1,
+   "beats": 10,
+   "text": [
+    "25 Dec: $24.3M",
+    "on GTA 6 (est.)"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 31.3,
+   "beats": 4,
+   "text": [
+    "26 Dec: $61.7M",
+    "2.5x more 💸"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.4,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "footage/frustrated_gamer_3.mp4",
+   "start": 1,
+   "beats": 8,
+   "text": [
+    "Christmas money",
+    "on GTA 6? YES/NO 🇿🇦"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#3cf0ff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "Did your Christmas money go on GTA 6? YES or NO",
+  "seconds": 2.0
+ }
+}

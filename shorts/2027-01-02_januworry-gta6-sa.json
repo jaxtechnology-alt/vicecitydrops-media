@@ -1,0 +1,83 @@
+{
+ "out": "videos/2027-01-02_januworry-gta6-sa.mp4",
+ "music": "music/mixkit_hip-hop_258.mp3",
+ "music_start": 20,
+ "credit": "Rockstar Games, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/phone_notification_1.mp4",
+   "start": 0.5,
+   "beats": 9,
+   "text": [
+    "Januworry, but",
+    "make it GTA 6 🇿🇦"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "footage/office_worker_2.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "Payday: 25 Jan",
+    "Balance: R12.50 💸"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "footage/barbecue_fire_2.mp4",
+   "start": 1,
+   "beats": 6,
+   "text": [
+    "Braai? Petrol?",
+    "Sorry bru ❌"
+   ],
+   "colors": [
+    "#ffd65a",
+    "#ffffff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 70.4,
+   "beats": 4,
+   "text": [
+    "Vice City petrol:",
+    "FREE 😎"
+   ],
+   "colors": [
+    "#ff3caa",
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 32.7,
+   "beats": 3,
+   "hold": true
+  },
+  {
+   "src": "footage/frustrated_gamer_1.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "Days to YOUR",
+    "payday? 👇"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "How many days until YOUR payday?",
+  "seconds": 2.0
+ }
+}

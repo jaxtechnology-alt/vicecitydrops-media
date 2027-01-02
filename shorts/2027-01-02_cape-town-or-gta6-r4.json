@@ -1,0 +1,77 @@
+{
+ "out": "videos/2027-01-02_cape-town-or-gta6-r4.mp4",
+ "music": "music/mixkit_synthwave_173.mp3",
+ "music_start": 40,
+ "credit": "Rockstar Games, Pixabay | Music: Mixkit",
+ "shots": [
+  {
+   "src": "footage/cape_town_beach_3.mp4",
+   "start": 0.5,
+   "beats": 5,
+   "text": [
+    "Cape Town or",
+    "GTA 6? Round 4 🇿🇦"
+   ],
+   "colors": [
+    "#ffffff",
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 11.0,
+   "beats": 3,
+   "text": [
+    "#1"
+   ],
+   "colors": [
+    "#3cf0ff"
+   ]
+  },
+  {
+   "src": "footage/cape_town_aerial_2.mp4",
+   "start": 1,
+   "beats": 3,
+   "text": [
+    "#2"
+   ],
+   "colors": [
+    "#ff3caa"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 35.8,
+   "beats": 2,
+   "text": [
+    "#3 👀"
+   ],
+   "colors": [
+    "#ffd65a"
+   ]
+  },
+  {
+   "src": "/tmp/tr/t1c.mp4",
+   "start": 23.5,
+   "beats": 1,
+   "hold": true
+  },
+  {
+   "src": "footage/table_mountain_2.mp4",
+   "start": 1,
+   "beats": 7,
+   "text": [
+    "1 GTA · 2 CPT · 3 GTA",
+    "Your score? 👇"
+   ],
+   "colors": [
+    "#3cf0ff",
+    "#ffffff"
+   ]
+  }
+ ],
+ "end_card": {
+  "question": "How many did you get? 0, 1, 2 or 3",
+  "seconds": 2.0
+ }
+}
