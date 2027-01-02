@@ -1,11 +1,22 @@
 {
  "channel": {
   "viewCount": "45508",
-  "subscriberCount": "17",
+  "subscriberCount": "16",
   "hiddenSubscriberCount": false,
-  "videoCount": "97"
+  "videoCount": "98"
  },
  "videos": [
+  {
+   "videoId": "hECjCdTTCRk",
+   "title": "Boxing Day beat Christmas for GTA 6 sales 😳 #shorts",
+   "publishedAt": "2027-01-02T11:00:38Z",
+   "publishAt": null,
+   "privacy": "public",
+   "duration": "PT15S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "videoId": "ZLUIsuSDhUw",
    "title": "Cape Town or GTA 6? Round 4. Can you get 3/3? 🇿🇦 #shorts",
@@ -29,24 +40,13 @@
    "comments": 0
   },
   {
-   "videoId": "hECjCdTTCRk",
-   "title": "Boxing Day beat Christmas for GTA 6 sales 😳 #shorts",
-   "publishedAt": "2027-01-02T06:23:50Z",
-   "publishAt": "2027-01-02T11:00:00Z",
-   "privacy": "private",
-   "duration": "PT15S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "videoId": "OzaANCZ36R4",
    "title": "Real or GTA 6? Round 8: New Year night 🎆 #shorts",
    "publishedAt": "2027-01-01T17:00:25Z",
    "publishAt": null,
    "privacy": "public",
    "duration": "PT17S",
-   "views": 95,
+   "views": 96,
    "likes": 1,
    "comments": 1
   },
@@ -57,8 +57,8 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT17S",
-   "views": 258,
-   "likes": 10,
+   "views": 263,
+   "likes": 11,
    "comments": 1
   },
   {
@@ -68,7 +68,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT17S",
-   "views": 139,
+   "views": 141,
    "likes": 3,
    "comments": 1
   },
@@ -79,9 +79,9 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT16S",
-   "views": 431,
+   "views": 459,
    "likes": 5,
-   "comments": 4
+   "comments": 5
   },
   {
    "videoId": "jUoXkYR2OJE",
@@ -90,7 +90,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 26,
+   "views": 27,
    "likes": 0,
    "comments": 1
   },
@@ -101,7 +101,7 @@
    "publishAt": null,
    "privacy": "public",
    "duration": "PT15S",
-   "views": 499,
+   "views": 503,
    "likes": 1,
    "comments": 1
   },
