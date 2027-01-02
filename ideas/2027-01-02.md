@@ -31,3 +31,4 @@ Formats today: "Boxing Day beat Christmas" numbers (NEW angle), "Januworry" SA P
 - Top formats there need gameplay (challenges, pranks, "the right way to" tips) or rumour bait ("Secret Chapter 6" @yuwu7605 138k) -> we take the question-hook, not the clip; rumour bait stays off.
 - No trending-sound data today (vidIQ 0 credits). Keep NCS/Mixkit in files; pick a trending sound in-app on TikTok only.
 Need from Rudi: OK for a "rumour check: not confirmed" Short (idea 5)? A 10 s phone clip of any funny in-game moment (unlocks challenge/prank formats); ideas/CLIPPING.md still missing.
+USED 2027-01-02: Boxing Day beat Christmas for GTA 6 sales (13:00) | Januworry in SA, but make it GTA 6 (16:00) | Cape Town or GTA 6? Round 4 (19:00)
