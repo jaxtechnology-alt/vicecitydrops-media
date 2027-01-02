@@ -1227,5 +1227,50 @@
    "publicStatsViewable": true,
    "selfDeclaredMadeForKids": false
   }
+ },
+ {
+  "file": "videos/2027-01-02_boxing-day-beat-christmas.mp4",
+  "ok": true,
+  "videoId": "hECjCdTTCRk",
+  "url": "https://www.youtube.com/shorts/hECjCdTTCRk",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2027-01-02T11:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2027-01-02_januworry-gta6-sa.mp4",
+  "ok": true,
+  "videoId": "8o96NTr_ujE",
+  "url": "https://www.youtube.com/shorts/8o96NTr_ujE",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2027-01-02T14:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
+ },
+ {
+  "file": "videos/2027-01-02_cape-town-or-gta6-r4.mp4",
+  "ok": true,
+  "videoId": "ZLUIsuSDhUw",
+  "url": "https://www.youtube.com/shorts/ZLUIsuSDhUw",
+  "status": {
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2027-01-02T17:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": true,
+   "selfDeclaredMadeForKids": false
+  }
  }
 ]
